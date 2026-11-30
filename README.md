@@ -2,7 +2,7 @@
 
 Personal Adaptive Fitness & Volleyball Training — Android and iOS.
 
-Status: Discovery, baseline v0.2.1; Training Domain v0.3 draft. Documentation only; no app implementation, build, or test execution yet.
+Status: Discovery, baseline v0.2.1; Training Domain v0.3 and Exercise Knowledge v0.4 drafts. Documentation only; no app implementation, build, or test execution yet.
 
 Athletic Lab is a local-only workout system with offline exercise guidance, equipment-aware logging and adaptive recommendations under user control. No server, online account, telemetry, advertising, cloud AI or automatic cloud sync.
 
@@ -13,6 +13,9 @@ Athletic Lab is a local-only workout system with offline exercise guidance, equi
 - [Evidence register](docs/discovery/EVIDENCE_REGISTER.md)
 - [Candidate seed program](docs/discovery/SEED_PROGRAM.md)
 - [Training domain acceptance tests](docs/qa/TRAINING_DOMAIN_ACCEPTANCE.md)
+- [Exercise knowledge governance](docs/discovery/EXERCISE_KNOWLEDGE_GOVERNANCE.md)
+- [Exercise catalog](docs/discovery/EXERCISE_CATALOG.md)
+- [Exercise knowledge acceptance tests](docs/qa/EXERCISE_KNOWLEDGE_ACCEPTANCE.md)
 - [Decision register](docs/discovery/DECISIONS.md)
 - [Acceptance test plan](docs/qa/ACCEPTANCE_TESTS.md)
 - [Roadmap and contribution workflow](docs/ROADMAP.md)

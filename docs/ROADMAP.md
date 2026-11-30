@@ -7,8 +7,8 @@ Current phase: Discovery. Approved decisions: cross-platform, local-only, Adapti
 | Product requirements | Draft consolidated |
 | Intelligence governance | Model approved; details proposed |
 | Training domain and program governance | v0.3 draft ready for owner review |
-| Exercise knowledge base and evidence governance | Next after domain review |
-| Data lifecycle, backup and privacy | Pending detailed review |
+| Exercise knowledge base and evidence governance | v0.4 draft, 79 candidates; review/media pending |
+| Data lifecycle, backup and privacy | Next; DC-003/004 pending explicit approval |
 | Scope and release strategy | Pending |
 | Final PRD and discovery sign-off | Pending |
 | System architecture, schema, threat model, ADRs | Pending |

@@ -1,4 +1,4 @@
-# Decision register — baseline v0.2.1 + v0.3 proposals
+# Decision register — baseline v0.2.1 + v0.3/v0.4 proposals
 
 | ID | Decision | Status |
 |---|---|---|
@@ -10,7 +10,8 @@
 | Governance | Human-in-the-loop and safety-first | Derived baseline |
 | Technical stack | Flutter/Dart, SQLite/Drift, deterministic rule engine, modular layers | Proposed |
 | Training parameters | v0.3 conservative seed and dose/phase rules; explicit approval for significant changes | Proposed; pending DC-003 |
-| DC-003 | Conservative adaptive program: staged dose, capped optional jumps, time-aware accessory removal, distinct dose buckets | Pending owner decision |
+| DC-003 | Conservative adaptive program: staged dose, capped optional jumps, time-aware accessory removal, distinct dose buckets | Assumed for v0.4 only; explicit approval pending |
+| DC-004 | Original-first hybrid offline media | Proposed; pending owner decision |
 | UX | Indonesian UI; international exercise names; proposed dark athletic style and five tabs | Proposed |
 | Distribution | Android release APK; iOS route, signing and device support pending | Open |
 | License | Public visibility only; select license separately | Open |
