@@ -1,4 +1,6 @@
 # Training Domain & Program Governance — v0.3 draft
+
+**Decision update 2026-12-01:** DC-003 and DC-004 options B approved by product owner; this document is a discovery baseline, with individual content/safety validation, equipment and release review still required. DECISIONS.md is authoritative; earlier provisional approval wording is historical.
 Review date: 2026-12-01. Applies to Android/iOS local-only Adaptive Personal Trainer under approved Balanced Approval Governance (DC-001/002). Extends PRD v0.1 and TIG v0.2.1; no code or clinical validation. All numeric prescriptions below are proposed product defaults, not universal biological limits. See EVIDENCE_REGISTER.md, SEED_PROGRAM.md and ../qa/TRAINING_DOMAIN_ACCEPTANCE.md. Until sign-off, existing approved governance prevails; conflicts are resolved conservatively.
 
 ## 1. Domain scope and priorities
@@ -149,4 +151,4 @@ All Must unless stated; tests in TD acceptance.
 | TBR-030 | Full-body coverage gaps shown, not solved by forced volume | E01/E04/E-P03 |
 
 ## 12. Pending decisions and release gates
-Training Domain v0.3 is a proposal, not approved numerical policy. Product owner to approve conservative adaptive seed and aggregation/caps; professional content review, actual equipment specs and injury constraints collected privately, time estimates tested, evidence claims verified to full-text where needed, exercise library reviewed with asset licenses. No implementation, benchmark, APK/IPA or completed QA. Next: Exercise Knowledge Base Governance (stable catalog, per-exercise instructions/media and review workflow).
+Training Domain v0.3 approved as discovery baseline; numerical policies are conservative product defaults, not clinical validation; professional content review, actual equipment specs and injury constraints collected privately, time estimates tested, evidence claims verified to full-text where needed, exercise library reviewed with asset licenses. No implementation, benchmark, APK/IPA or completed QA. Next: Exercise Knowledge Base Governance (stable catalog, per-exercise instructions/media and review workflow).

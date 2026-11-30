@@ -1,4 +1,6 @@
 # Candidate seed program — v0.3
+
+**Decision update 2026-12-01:** DC-003 and DC-004 options B approved by product owner; this document is a discovery baseline, with individual content/safety validation, equipment and release review still required. DECISIONS.md is authoritative; earlier provisional approval wording is historical.
 Draft to approve, not a prescription for an individual or medical clearance. Public synthetic scenario: adult beginner, adjustable dumbbell pair, compatible kettlebell, push-up board, bodyweight, 60-minute session budget, weekly Saturday volleyball. Real profile, available plate combinations, board capacity and injury history must be entered privately. Initial kettlebell weight unknown; no default swing. No bench or pull-up bar assumed. All loads start via light familiarization and RIR/form, never from body mass. No personal data.
 
 ## Core template

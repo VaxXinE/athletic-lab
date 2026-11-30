@@ -1,6 +1,8 @@
 # Exercise Knowledge Base Governance — v0.4 draft, 2026-12-01
 
-DC-001/002 approved. DC-003 B assumed for this discovery only; explicit approval pending. 79 draft variants; minimum 60 candidate target met, zero release-reviewed. No media created, no code, no clinical validation. Data remains local.
+**Decision update 2026-12-01:** DC-003 and DC-004 options B approved by product owner; this document is a discovery baseline, with individual content/safety validation, equipment and release review still required. DECISIONS.md is authoritative; earlier provisional approval wording is historical.
+
+DC-001/002 approved. DC-003 and DC-004 approved as discovery baselines. 79 draft variants; minimum 60 candidate target met, zero release-reviewed. No media created, no code, no clinical validation. Data remains local.
 
 ## Record contract
 Immutable family and variant IDs, revision, bilingual names/aliases, purpose, pattern/joint actions, anatomy roles/unknown, equipment/space/support, execution mode/laterality, skill/prerequisites, safety/restriction tags, dose by goal/phase, rest, start/execution/finish/breathing, errors, guarded relationships, evidence/claim scope, review status, media manifest. Candidate slugs stable; final family mappings and aliases pending. Editorial change preserves ID; material variation changes comparability key. Retired ID remains readable. Distinguish grip, support height, tempo, load mode and static/walking carry; no silent equivalent performance. Per-side logs and partial states per TD. No fictitious external load for BW, no mixed metrics. Conditioning participation != direct hypertrophy.
@@ -47,4 +49,4 @@ Existing E01–E22 retained. Catalog links are domain context, not exercise-spec
 
 Rules KBR-001 draft blocked; KBR-002 safety before scoring; KBR-003 unresolved edge blocks release; KBR-004 progression cycle blocked; KBR-005 new baseline; KBR-006 no false anatomical precision; KBR-007 participation != direct sets; KBR-008 unknown gear blocks; KBR-009 missing rights blocks; KBR-010 no remote media; KBR-011 version match; KBR-012 no executable assets; KBR-013 retired IDs resolve; KBR-014 missing media blocks release; KBR-015 no self-modifying policy; KBR-016 DC-002 approval.
 
-Pending DC-004 original-first hybrid media, reviewer, exact gear, individual evidence and mapping, media/rights and device budget. Next Data Lifecycle & Backup Governance.
+DC-004 approved; pending reviewer, exact gear, individual evidence and mapping, media/rights and device budget. Next Data Lifecycle & Backup Governance.

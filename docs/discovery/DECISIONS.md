@@ -1,4 +1,4 @@
-# Decision register — baseline v0.2.1 + v0.3/v0.4 proposals
+# Decision register — baselines v0.2.1/v0.3/v0.4 + v0.5 proposal
 
 | ID | Decision | Status |
 |---|---|---|
@@ -9,9 +9,10 @@
 | Repository | VaxXinE/athletic-lab, public; supersedes workout-planner | Approved |
 | Governance | Human-in-the-loop and safety-first | Derived baseline |
 | Technical stack | Flutter/Dart, SQLite/Drift, deterministic rule engine, modular layers | Proposed |
-| Training parameters | v0.3 conservative seed and dose/phase rules; explicit approval for significant changes | Proposed; pending DC-003 |
-| DC-003 | Conservative adaptive program: staged dose, capped optional jumps, time-aware accessory removal, distinct dose buckets | Assumed for v0.4 only; explicit approval pending |
-| DC-004 | Original-first hybrid offline media | Proposed; pending owner decision |
+| Training parameters | v0.3 conservative seed and dose/phase rules; explicit approval for significant changes | Discovery baseline approved; safety/content validation pending |
+| DC-003 | Conservative adaptive program: staged dose, capped optional jumps, time-aware accessory removal, distinct dose buckets | Approved 2026-12-01 |
+| DC-004 | Original-first hybrid offline media | Approved 2026-12-01 |
+| DC-005 | Durable local data, encrypted manual portable backup, reminders and protected maintenance rollback (B) | Proposed; owner decision pending |
 | UX | Indonesian UI; international exercise names; proposed dark athletic style and five tabs | Proposed |
 | Distribution | Android release APK; iOS route, signing and device support pending | Open |
 | License | Public visibility only; select license separately | Open |
