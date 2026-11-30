@@ -1,6 +1,6 @@
-# Data Lifecycle & Backup Governance — v0.5 draft (2026-12-01)
+# Data Lifecycle & Backup Governance — v0.5 discovery baseline (2026-12-01)
 
-DC-001–004 approved, including Conservative Adaptive Program and Original-First Hybrid Media. v0.3/v0.4 are discovery baselines, not clinical validation or release approval. DC-005 is proposed. Extends DATA-001–015, BK-001–014, SEC-001–018, OFF-001–012 and TIG. No implementation or software tests.
+DC-001–004 approved, including Conservative Adaptive Program and Original-First Hybrid Media. v0.3/v0.4 are discovery baselines, not clinical validation or release approval. DC-005 B Balanced Data Protection approved 2026-12-01; technical details remain subject to validation. Extends DATA-001–015, BK-001–014, SEC-001–018, OFF-001–012 and TIG. No implementation or software tests.
 
 ## Ownership, scope and data classification
 One local profile and one primary writable device (proposed v1); installations independent, no automatic sync, no server recovery, no online accounts, telemetry or cloud export. User controls external copies. Public repository synthetic data only; never real profile, measurements, history, notes, backup, signing or keys. Collect only necessary fields, health notes optional, unknown is not absence of symptoms.
@@ -112,4 +112,4 @@ All Must except indicated Should. New stable IDs extend prior requirements.
 | DBR-029 | No automatic cloud/OS transfer; warn about provider |
 | DBR-030 | No primary-device merge or last-write-wins |
 
-DC-005 B recommended: durable local data, manual encrypted portable backup, local reminders, protected maintenance rollback; user-controlled retention, no automatic external sync or merge. Exact cryptographic integration, limits, cadence, expiry, device matrix and benchmarks still proposed. See PORTABLE_BACKUP_SPEC.md, DATA_LIFECYCLE_REFERENCES.md and ../qa/DATA_LIFECYCLE_ACCEPTANCE.md. Next Phase VI Security & Privacy Governance.
+DC-005 B approved: durable local data, manual encrypted portable backup, local reminders, protected maintenance rollback; user-controlled retention, no automatic external sync or merge. Exact cryptographic integration, limits, cadence, expiry, device matrix and benchmarks still proposed. See PORTABLE_BACKUP_SPEC.md, DATA_LIFECYCLE_REFERENCES.md and ../qa/DATA_LIFECYCLE_ACCEPTANCE.md. See SECURITY_PRIVACY_GOVERNANCE.md for Phase VI extension.

@@ -1,4 +1,4 @@
-# Decision register — baselines v0.2.1/v0.3/v0.4 + v0.5 proposal
+# Decision register — baselines v0.2.1/v0.3/v0.4/v0.5 + v0.6 proposal
 
 | ID | Decision | Status |
 |---|---|---|
@@ -12,7 +12,8 @@
 | Training parameters | v0.3 conservative seed and dose/phase rules; explicit approval for significant changes | Discovery baseline approved; safety/content validation pending |
 | DC-003 | Conservative adaptive program: staged dose, capped optional jumps, time-aware accessory removal, distinct dose buckets | Approved 2026-12-01 |
 | DC-004 | Original-first hybrid offline media | Approved 2026-12-01 |
-| DC-005 | Durable local data, encrypted manual portable backup, reminders and protected maintenance rollback (B) | Proposed; owner decision pending |
+| DC-005 | Durable local data, encrypted manual portable backup, reminders and protected maintenance rollback (B) | Approved 2026-12-01 |
+| DC-006 | Balanced Local Security: encrypted persistence, optional native app lock, sensitive step-up, zero runtime networking, secure supply chain (B) | Proposed; owner decision pending |
 | UX | Indonesian UI; international exercise names; proposed dark athletic style and five tabs | Proposed |
 | Distribution | Android release APK; iOS route, signing and device support pending | Open |
 | License | Public visibility only; select license separately | Open |

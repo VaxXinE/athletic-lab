@@ -2,7 +2,7 @@
 
 Personal Adaptive Fitness & Volleyball Training — Android and iOS.
 
-Status: Discovery, baselines v0.2.1, v0.3 and v0.4 (DC-001–004 approved); Data Lifecycle v0.5 draft. Documentation only; no app implementation, build, or test execution yet.
+Status: Discovery, baselines v0.2.1, v0.3, v0.4 and v0.5 (DC-001–005 approved); Security & Privacy v0.6 draft. Documentation only; no app implementation, build, or test execution yet.
 
 Athletic Lab is a local-only workout system with offline exercise guidance, equipment-aware logging and adaptive recommendations under user control. No server, online account, telemetry, advertising, cloud AI or automatic cloud sync.
 
@@ -20,6 +20,14 @@ Athletic Lab is a local-only workout system with offline exercise guidance, equi
 - [Portable backup contract](docs/discovery/PORTABLE_BACKUP_SPEC.md)
 - [Data lifecycle references](docs/discovery/DATA_LIFECYCLE_REFERENCES.md)
 - [Data lifecycle acceptance tests](docs/qa/DATA_LIFECYCLE_ACCEPTANCE.md)
+- [Security and privacy governance](docs/discovery/SECURITY_PRIVACY_GOVERNANCE.md)
+- [STRIDE threat model](docs/discovery/THREAT_MODEL_STRIDE.md)
+- [Key management and app lock](docs/discovery/KEY_MANAGEMENT_AND_APP_LOCK.md)
+- [Supply-chain and release security](docs/discovery/SUPPLY_CHAIN_RELEASE_SECURITY.md)
+- [MASVS control applicability](docs/discovery/MASVS_CONTROL_MAPPING.md)
+- [Security reporting policy](SECURITY.md)
+- [Security references](docs/discovery/SECURITY_REFERENCE_REGISTER.md)
+- [Security acceptance tests](docs/qa/SECURITY_PRIVACY_ACCEPTANCE.md)
 - [Decision register](docs/discovery/DECISIONS.md)
 - [Acceptance test plan](docs/qa/ACCEPTANCE_TESTS.md)
 - [Roadmap and contribution workflow](docs/ROADMAP.md)

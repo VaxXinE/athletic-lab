@@ -1,6 +1,6 @@
-# Portable backup contract — v0.5 proposed
+# Portable backup contract — v0.5 baseline contract; technical parameters proposed
 
-Discovery only, not final byte protocol or crypto implementation. Finalize exact serialization, library, test vectors and independent review in architecture/security. One primary device, full replace only, no merge, arbitrary SQLite/SQL/ZIP import.
+DC-005 B approved 2026-12-01. Discovery only, not final byte protocol or crypto implementation. Finalize exact serialization, library, test vectors and independent review in architecture/security. One primary device, full replace only, no merge, arbitrary SQLite/SQL/ZIP import.
 
 ## Logical payload
 Strict UTF-8 JSON candidate (RFC8259): stable IDs, explicit units, schema version; include profile, gear, preferences except secrets, plan versions, actual history/revisions/partial session, recovery/restrictions, sport, measurements, decision events, historical exercise metadata and policy versions. Exclude user-deleted data, derived caches, logs, DB keys, passphrases, biometrics, install-specific identity/lock state, OS notification handles, bundled media/catalog binaries. Preserve retired variant history; hold unsupported active target. Timer semantic state may be restored paused, never stale notification. No personal metadata outside encrypted payload; generic filename .athleticbackup, extension not trust boundary.
