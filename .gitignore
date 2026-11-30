@@ -1,0 +1,30 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.p12
+*.mobileprovision
+key.properties
+# Private runtime data and exports
+*.athleticbackup
+*.sqlite
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+*.sqlite-wal
+*.sqlite-shm
+/backups/
+/private/
+/exports/
+# Generated Flutter outputs (future)
+.dart_tool/
+.flutter-plugins-dependencies
+/build/
+/coverage/
+/ios/Pods/
+/ios/Flutter/ephemeral/
+/android/.gradle/
+.DS_Store
