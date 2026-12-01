@@ -37,3 +37,6 @@ TF12 owner product scope approved: [exact slice decision](../feasibility/TF12_SC
 TF07 domain-first review authorized, [candidate v0.3](../feasibility/EG02_TF07_DOMAIN_GOVERNANCE.md) and [cross-contract reconciliation](../feasibility/EG02_TF07_SCHEMA_WIRE_RECONCILIATION.md) documented; DG01–08 owner/domain/QA review pending. All DD01–10, TF01–20, EC01–06 and R17 OPEN; TF12 product scope unchanged. No technical freeze.
 
 TF07 DG01–08 provisional owner direction approved, [record](../feasibility/TF07_PROVISIONAL_DIRECTION_APPROVAL.md). Exact [domain](../feasibility/EG02_TF07_EXACT_DOMAIN_CONTRACT.md) and [schema/wire](../feasibility/EG02_TF07_EXACT_SCHEMA_WIRE.md) candidates, [R17 focused review](../feasibility/EG02_R17_DOMAIN_SEMANTIC_REVIEW.md) 51 ARQ + 541 oracle references structurally located; no independent review closure. All TF01–20, DD01–10, EC01–06, R17 open; no freeze.
+
+
+2026-12-01: Integrated candidate review delivered, all TF01–20/DD01–10/EC01–06/R17 remain OPEN; no technical freeze. [Review](../feasibility/EG02_INTEGRATED_REVIEW_CHECKPOINT.md)

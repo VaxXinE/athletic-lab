@@ -1,0 +1,10 @@
+# Integrated contract and traceability review checkpoint
+2026-12-01. Owner chose C integrated TF06/08/11/13, strict parser and remaining R17 review under EA-READ/EA-CONTRACT, docs and push only. Input 5a155a66ca8405cdc50395fd6cfdb3ffa2440401. TF07 DG01–08 provisional direction and TF12 17 Must/8 included/4 deferred retained. No executable experiment, DDL, dependency install/resolution, app/UI, CI/build/signing/spend or technical freeze.
+| Workstream | Delivered | Remaining blocker |
+|---|---|---|
+| TF06/08 | 40 physical and35 portable explicit candidate field rows,15 portable nested locations, constraint/index/ownership/restore deltas | exact enum/type/field bounds, provider, deletion-aware budget/track representation and CV009 |
+| TF11 | 79 variant review queue,54 families,45 patterns; proposed profile-level snapshot uniqueness | individual exact profile/mode/role/edge/qualified rights review; 0 release-reviewed |
+| TF13 | all29 metric paper oracles reconciled | independent QA exact eligibility/denominator/RIR/PR/method and workload |
+| EG01 parser | source-based alternatives/strict lexical contract | actual tagged parser graph/implementation, bounds, independent fuzz/resource evidence |
+| R17 | 208 additional ARQ first-pass semantic screening + prior51 =259 | exhaustive source/rule/supplemental review and independent QA, not closure |
+New exact choices are candidate review decisions, not adopted technical details: profile-specific snapshot row identity, unconditional profile/week budget, local high-water exclusion, 15 nested J locations, strict token/event parser direction. All20 TF,10 DD,6 EC,14 EB remain open; EG01/02 partial; both encryption providers HOLD. No new requirement or test IDs, no new package, 950 planned checks unchanged. Device/Mac/lab/reviewer/budget evidence not supplied. Read by pinned SHA initially; intermittent GitHub 404 for pinned ref, subsequent default-branch document reads with HEAD checked before and after; no intentional mixing of revisions. No real personal data. Independent domain/QA/security review and owner technical decision required. 

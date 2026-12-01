@@ -175,3 +175,11 @@ Approved product decisions are binding. Approved program/media policies are disc
 Never commit real athlete profiles, body measurements, injury/recovery records, workout logs, backups, credentials or signing material. Use synthetic test data. App user data must remain in app-private storage. Review staged diffs before committing; .gitignore is defense in depth, not a guarantee.
 
 Public visibility does not itself grant an open-source license. License selection is pending.
+
+## Integrated contract review (candidate; no freeze)
+- [EG02 INTEGRATED SCHEMA WIRE REGISTRY](docs/feasibility/EG02_INTEGRATED_SCHEMA_WIRE_REGISTRY.md)
+- [EG02 TF11 EXECUTION PROFILE REVIEW](docs/feasibility/EG02_TF11_EXECUTION_PROFILE_REVIEW.md)
+- [EG02 TF13 METRIC ORACLE RECONCILIATION](docs/feasibility/EG02_TF13_METRIC_ORACLE_RECONCILIATION.md)
+- [EG01 STRICT BOUNDED PARSER REVIEW](docs/feasibility/EG01_STRICT_BOUNDED_PARSER_REVIEW.md)
+- [EG02 R17 REMAINING ARQ REVIEW](docs/feasibility/EG02_R17_REMAINING_ARQ_REVIEW.md)
+- [EG02 INTEGRATED REVIEW CHECKPOINT](docs/feasibility/EG02_INTEGRATED_REVIEW_CHECKPOINT.md)

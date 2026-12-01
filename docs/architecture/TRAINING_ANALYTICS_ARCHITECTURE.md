@@ -35,3 +35,6 @@ Taxonomy region -> group -> muscle (single reviewed parent tree candidate), mapp
 
 ## Phase VIII consistency clarification
 Unresolved current-day slot is pending, never prematurely missed. Candidate exclude pending from retrospective denominator until effective deadline/day close, disclose denominator and current pending count; exact slot timing semantics reviewed before freeze. No change to historical actuals. RC18/TF13.
+
+
+2026-12-01: TF13 all29 paper oracles reconciled with DG01–08 and TF12; exact RIR/adherence/PR/context review remains open. [Review](../feasibility/EG02_TF13_METRIC_ORACLE_RECONCILIATION.md)

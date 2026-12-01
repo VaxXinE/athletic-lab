@@ -22,3 +22,6 @@ TF12 follow-up: [targeted source evidence](TF12_SCOPE_EVIDENCE_AND_ACCEPTANCE.md
 [TF07 source follow-up](EG01_TF07_SOURCE_FOLLOWUP.md) reviews candidate Dart 3.14.0 tagged VM JSON listener statically; strict pre-map validation still blocked, no runtime claim, no parser/package admission. All 14 EB remain open.
 
 [TF07 approval read-only delta](EG01_TF07_APPROVAL_READ_ONLY_DELTA.md) reviews dependency impact and repo consistency, not new upstream audit or device evidence; all 14 EB open, no dependency admission.
+
+
+2026-12-01: Strict parser source/design review compares alternatives, no package admitted or runtime evidence. Both providers HOLD and all14 EB open. [Review](EG01_STRICT_BOUNDED_PARSER_REVIEW.md)

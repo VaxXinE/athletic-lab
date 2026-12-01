@@ -475,3 +475,6 @@ These rows establish candidate semantic links to relevant derived requirements, 
 
 ## R17 domain-focused review update (2026-12-01)
 [Focused semantic review](../feasibility/EG02_R17_DOMAIN_SEMANTIC_REVIEW.md) records 51 ARQ with specific existing oracle gaps and static verification of 541 oracle references (no missing ID/wrong file in that inspection). No rows/priorities/IDs or scenario counts changed. Remaining 208 ARQ and full source/rule/supplemental crosswalk and independent QA review pending; R17 remains open.
+
+
+2026-12-01: Remaining208 ARQ screened against actual oracle wording, plus prior51; exhaustive source/rule and independent QA remain open. No requirement/priority/test-count change. [Review](../feasibility/EG02_R17_REMAINING_ARQ_REVIEW.md)

@@ -75,3 +75,6 @@ Every record's event instant vs commit revision distinct. Workout set local day 
 
 ## TF12-approved scope / TF06 candidate refinement
 [TF06 v0.2 candidate delta](../feasibility/EG02_TF06_SCHEMA_REFINEMENT.md) covers measurement ownership, schedule occurrence, local draft identity, execution profile, priority revision, stable budget and set terminal states. This dictionary remains the 40-table baseline candidate; no columns silently changed or frozen. Actual provider and reviewers pending.
+
+
+2026-12-01: Integrated v0.5 registry records all 40 candidate rows and independent 35-collection projection; exact constraints, types and provider remain open. [Review](../feasibility/EG02_INTEGRATED_SCHEMA_WIRE_REGISTRY.md)

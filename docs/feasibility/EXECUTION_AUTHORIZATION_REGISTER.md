@@ -25,3 +25,6 @@ Owner chose B — Controlled Parallel Feasibility on 2026-12-01. EA-CONTRACT app
 2026-12-01: owner chose B — Domain-first refinement for TF07, including DD01–10, freshness/comparability/RIR/progression/budget/mixed escalation/interruption/deload/phase and TF06/08 reconciliation. Existing EA-READ/EA-CONTRACT and documentation push only. [Candidate review](EG02_TF07_DOMAIN_GOVERNANCE.md); no approval of new technical/numeric policy, no EA scope expansion, no executable experiment or technical freeze.
 
 2026-12-01: owner approved DG01–08 provisional domain direction, continued exact candidate domain, TF06/08 reconciliation and R17 review and documentation push in existing EA-READ/EA-CONTRACT only. [Approval](TF07_PROVISIONAL_DIRECTION_APPROVAL.md). No validated safety threshold, professional engagement, executable experiment, code/UI, dependency install/resolution, DDL, CI/build/signing/spend or technical freeze authorized. All executable scopes remain NOT AUTHORIZED.
+
+
+2026-12-01: Owner selected C integrated review under EA-READ/EA-CONTRACT, docs push only. No new execution authority, no experiment/DDL/code/CI/build/install/signing/spend/freeze. [Review](EG02_INTEGRATED_REVIEW_CHECKPOINT.md)

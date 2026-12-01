@@ -47,3 +47,6 @@ This map is a candidate logical allowlist, not automatic export of future physic
 
 ## TF12-approved scope / TF08 candidate refinement
 [TF08 v0.2 candidate delta](../feasibility/EG02_TF08_WIRE_REFINEMENT.md) specifies proposed logical changes and restore compatibility cases. 35 names retained conditionally; exact fields/enums and payload version not frozen. No automatic physical export, no loss of unsupported data.
+
+
+2026-12-01: Integrated v0.5 registry lists explicit candidate portable fields and 15 nested locations; no automatic physical dump, no CV009/freeze. [Review](../feasibility/EG02_INTEGRATED_SCHEMA_WIRE_REGISTRY.md)

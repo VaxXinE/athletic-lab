@@ -71,3 +71,6 @@ Native provider admission: verify actual linked SQLite source ID, patched WAL-re
 | DBREF-12 | [Drift migration tests](https://drift.simonbinder.eu/migrations/tests/) | schema and data tests |
 | DBREF-13 | [Drift encryption](https://drift.simonbinder.eu/platforms/encryption/) | provider candidate and upgrade caveats |
 Targeted docs review, not native source audit or version pin.
+
+
+2026-12-01: Integrated v0.5 proposes revised IX08 profile/week, IX24 exact profile/taxonomy identity and domain/ownership/consumption checks; no DDL or measured indexes. [Review](../feasibility/EG02_INTEGRATED_SCHEMA_WIRE_REGISTRY.md)
