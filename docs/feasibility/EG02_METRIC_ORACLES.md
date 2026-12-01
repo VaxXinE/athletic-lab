@@ -3,7 +3,7 @@
 | Metric | Synthetic input | Expected result / negative boundary |
 |---|---|---|
 | MET01 | complete resistance sets A,B; partial C; skip D; A corrected | 2 distinct effective complete sets, not 3 or 4 |
-| MET02 | one complete bilateral pair? use unilateral pair A both sides, B left only | paired=1, left exposure=2, right=1, partial sets=1; don't count partial as pair |
+| MET02 | unilateral set A complete on both sides; set B complete on left only | paired=1, left exposure=2, right=1, partial sets=1; don't count partial as pair |
 | MET03 | L=5000g R=6000g shared reps=8 | 88000 gram-reps =88 kg-reps; missing right -> undefined, not 40 |
 | MET04 | L=5000g x8, R=6000g x6 | 76000 gram-reps =76 kg-reps; partial only separate side work |
 | MET05 | shared 12000g x10 | 120000 gram-reps =120 kg-reps; never split into sides |
