@@ -40,3 +40,6 @@ TF07 DG01–08 provisional owner direction approved, [record](../feasibility/TF0
 
 
 2026-12-01: Integrated candidate review delivered, all TF01–20/DD01–10/EC01–06/R17 remain OPEN; no technical freeze. [Review](../feasibility/EG02_INTEGRATED_REVIEW_CHECKPOINT.md)
+
+
+2026-12-01: Closure candidate v0.6 and consolidated blocker assessment delivered. All TF01–20/DD01–10/EC01–06/EB01–14/R17 OPEN; no freeze. [Closure review](../feasibility/CONSOLIDATED_BLOCKERS_AND_EXIT_ASSESSMENT.md)

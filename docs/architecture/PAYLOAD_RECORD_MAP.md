@@ -50,3 +50,6 @@ This map is a candidate logical allowlist, not automatic export of future physic
 
 
 2026-12-01: Integrated v0.5 registry lists explicit candidate portable fields and 15 nested locations; no automatic physical dump, no CV009/freeze. [Review](../feasibility/EG02_INTEGRATED_SCHEMA_WIRE_REGISTRY.md)
+
+
+2026-12-01: Integrated registry correction retains six local_day fields. Explicit command/draft field exclusions only, preference key filtering separate; v0.6 candidate nested/bounds not frozen. CV009 blocked. [Closure review](../feasibility/EG02_CANDIDATE_NESTED_ENUM_BOUNDS.md)

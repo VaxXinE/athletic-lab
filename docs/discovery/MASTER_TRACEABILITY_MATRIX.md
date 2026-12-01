@@ -591,3 +591,5 @@ FR/UX/OFF/DATA/BK/SEC/NFR source: [historical PRD](PRD.md); TIG/GOV source: [int
 
 ## Verification status
 164/164 detailed requirement IDs linked to at least one planned test. 20/20 legacy range rows have grouped planning traces. No individual legacy ID coverage claim; no execution or adequacy guarantee. Existing cases without explicit trace are not silently dropped; retain scenario and refine exact mapping before implementation. Architecture/QA must add executable test design and concrete pass/fail oracles, native/device coverage, dependencies and independent reviews.
+
+2026-12-01: R17 product analyst reconciliation records each164 authoritative source rows, priorities, actual linked discovery oracles and residual notes. Independent review pending; no ID/count change. [Closure review](../feasibility/EG02_R17_PRODUCT_RECONCILIATION.md)

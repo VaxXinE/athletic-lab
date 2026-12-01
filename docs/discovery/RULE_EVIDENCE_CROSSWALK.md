@@ -125,3 +125,6 @@ TC-005 -> DL-003/009/SP-026; TC-007 -> TD-030/TBR-001; TC-008 -> TD-013/TBR-009;
 
 ## Precedence for authority
 DC-002 L1 minor rep adjustment is the only positive automatic planned change, within approved range and D2 conservative gate. No automatic actual entry; no load/sets/variant/phase/schedule change. L2 accept/modify then fresh revalidation; L3 safety hold immediate, O1 stop/reduce/skip allowed, O2 governed, O3 blocked. D1 hold/familiarize/reduce. Actuals outside policy may be logged factually, no endorsement or escalation. Safety is not waived by authentication, user approval, import, calendar or missing data. Batch evaluates aggregate dose. Clear older contradictory wording using the reconciled master PRD.
+
+
+2026-12-01: R17 rule analyst reconciliation records all116 actual authoritative rule texts and primary requirement/oracle links/residuals. No rule change, independent sign-off pending. [Closure review](../feasibility/EG02_R17_RULE_RECONCILIATION.md)

@@ -48,3 +48,6 @@ Master PRD forbids simultaneous load/set escalation. Until exact cross-exercise/
 [TF07 domain-first v0.3](../feasibility/EG02_TF07_DOMAIN_GOVERNANCE.md) refines candidate freshness, RIR representation, progression/evidence consumption, budget, mixed escalation, interruption/deload/phase and authority. Not a new approved policy; stronger proposals (profile/week cap interpretation, cross-request axis, 14-day maximum, rounding/duration) remain open pending owner and qualified review. No code or numerical safety validation.
 
 [Provisional TF07 direction approved](../feasibility/TF07_PROVISIONAL_DIRECTION_APPROVAL.md); [candidate v0.4](../feasibility/EG02_TF07_EXACT_DOMAIN_CONTRACT.md) defines precise input/evidence/epoch/budget/axis/phase/deload and authority semantics for review. No numeric threshold validated or exact detail frozen; unresolved gates hold escalation. TF12 scope retained.
+
+
+2026-12-01: Chronology clarification for TF07 provisional design: performance ordering uses original observation time/day, not correction commit revision; revision governs effective fact/current transaction. Ambiguous chronology holds escalation. Exact policy review remains pending. [Closure review](../feasibility/EG02_CONTRACT_CONSISTENCY_AUDIT.md)

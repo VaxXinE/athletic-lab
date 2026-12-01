@@ -17,3 +17,6 @@ These are feasibility blockers, not confirmed vulnerabilities. Existing 25 risks
 | EB13 | Repo protection unreadable / source license undecided | High | owner sanitized evidence, license decision; no admin changes | TF15/17,FE004 |
 | EB14 | R17, exact contracts and optional scope still open | High | EG02 separate permission, semantic review and provisional schema/wire | TF06/07/08/19,FE008 |
 No numeric risk reduction from this research. Resolve read-only evidence gaps or explicitly document permitted residual before requesting trial; never waive mandatory safety/privacy. Exact selected versions not approved. EG01 partial, EG02 separately authorized. No actual software tests, installed dependencies or code.
+
+
+2026-12-01: EB14 clarification: TF12 scope approved, DG01–08 provisional approved, 259 ARQ and164/116 product/rule analyst reviews delivered; exact registry and independent QA pending. All14 EB OPEN. [Closure review](CONSOLIDATED_BLOCKERS_AND_EXIT_ASSESSMENT.md)

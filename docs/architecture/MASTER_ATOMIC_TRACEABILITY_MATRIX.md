@@ -478,3 +478,6 @@ These rows establish candidate semantic links to relevant derived requirements, 
 
 
 2026-12-01: Remaining208 ARQ screened against actual oracle wording, plus prior51; exhaustive source/rule and independent QA remain open. No requirement/priority/test-count change. [Review](../feasibility/EG02_R17_REMAINING_ARQ_REVIEW.md)
+
+
+2026-12-01: R17 analyst source/rule reconciliation delivered for164/116, actual linked discovery oracle wording, 20 legacy group additions and14 supplemental links; prior259 ARQ screening retained. Independent QA, original legacy case text and exact source-to-atomic oracle adequacy still pending. No ID/priority/count change. [Closure review](../feasibility/EG02_R17_PRODUCT_RECONCILIATION.md)
