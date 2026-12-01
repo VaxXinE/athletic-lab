@@ -55,3 +55,6 @@ TF07 DG01–08 provisional owner direction approved, [record](../feasibility/TF0
 
 
 2026-12-01: Integrated candidate packet TC-D01–08 proposed only; all TF01–20/DD01–10/EC01–06/EB01–14/R17 OPEN. No technical freeze. [Decision review](../feasibility/INTEGRATED_TECHNICAL_CANDIDATE_DECISION_PACKET.md)
+
+
+2026-12-01: All TC-D01–08 provisional directions owner-approved, no exact technical decision closed. All TF/DD/EC/EB/R17 open, EG03 entry NOT READY. [Readiness review](../feasibility/GATE_EVIDENCE_READINESS_CHECKPOINT.md)

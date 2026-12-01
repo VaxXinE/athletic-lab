@@ -84,3 +84,6 @@ Owner private coarse hardware/OS/Mac/access, intended distribution feasibility, 
 
 
 2026-12-01: Decision packet prepared; exact metadata/anchor, v0.8 overlay and populated CV009 P1 paper input/P2 ledger; all blockers and independent gates open, EG01/02 NOT PASSED. [Decision review](INTEGRATED_TECHNICAL_CANDIDATE_DECISION_PACKET.md)
+
+
+2026-12-01: Gate readiness: all20 TF/14 EB/10 DD/6 EC/R17 OPEN; EG01/02 exits NOT PASSED, EG03 entry NOT READY. First bounded host preflight recommended, not execution. [Readiness review](GATE_EVIDENCE_READINESS_CHECKPOINT.md)

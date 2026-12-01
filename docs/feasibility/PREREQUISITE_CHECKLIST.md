@@ -3,7 +3,7 @@ No real device identifiers or credentials requested in public repository. Actual
 | ID | Prerequisite | Required evidence | Owner role | Gate | Status |
 |---|---|---|---|---|---|
 | PR01 | ARD-008 design sign-off | explicit owner instruction 2026-12-01 | Owner | EG00 | D |
-| PR02 | execution authorization | EA-READ approved only; host/build/cash scope for executable trials still pending | Owner | EG01+ | D (read-only only) |
+| PR02 | execution authorization | EA-READ/EA-CONTRACT approved; executable host/build scope pending; zero incremental cash ceiling | Owner | EG01+ | D (read-only/design-contract only) |
 | PR03 | intended Android device | OS/API, patch month, arm64, RAM range, page size, supported install route; private | Owner | EG01 | P |
 | PR04 | intended iPhone | model family, OS, patch support, RAM class, native credential availability; private | Owner | EG01 | P |
 | PR05 | available development computer | OS/arch, RAM/storage, available Mac/Xcode compatibility and access | Owner/architect | EG01 | P |
@@ -34,3 +34,6 @@ No real device identifiers or credentials requested in public repository. Actual
 Android model family and OS, iPhone model family and OS, development computer operating system and RAM/storage class, access to Mac/Xcode, existing developer program membership yes/no/unknown, spare test devices yes/no, available monthly/one-time spending ceiling, desired reviewer access. Do not supply IMEI, serial, UDID, PIN, passphrase, key or Apple/Google credentials. Unknown is valid and blocks only affected gate. No current questions repeated if already supplied with evidence; no actual capability verified in this planning turn. 
 
 EG01: PR11/12/23 partial source/metadata review, not verified actual inventory/settings; PR03–10 actual owner evidence pending. See DEVICE_PREREQUISITE_ASSESSMENT.md. No executable prerequisite considered passed.
+
+
+2026-12-01: EA-READ and EA-CONTRACT authorized; no executable scope. PR01/02/10/13/26 document design/scope/zero-cash/synthetic/release boundary only. Private actual facts not published; remaining PR evidence in matrix. [Readiness review](GATE_EVIDENCE_READINESS_MATRIX.md)

@@ -34,13 +34,13 @@ Hypothesis: native security boundaries and durability can be enforced independen
 | FE-013 | Create/open/wrong generation/key unavailable/enrollment changes -> separate DEK and auth key; ciphertext preserved, no auto reset |
 | FE-014 | Native prompt, scoped action/revision/destination/epoch, expiry/replay/late callback/lock/background -> wrong scope cannot authorize; no UI boolean |
 | FE-015 | Prepared/switch/control slot and independent deletion barrier interruption -> valid eligible generation or recovery only; no below-floor fallback |
-| FE-016 | Interrupted reset cleanup and key retirement, missing/ambiguous marker -> no silent onboarding or loss of sole usable copy; external process-kill evidence and explicit limits |
+| FE-016 | Interrupted reset cleanup and key retirement, missing/ambiguous marker -> no silent onboarding or loss of sole usable barrier-eligible copy; never restore below committed deletion floor; external process-kill evidence and explicit limits |
 Exit: TF04/05 and TF10 evidence, FI06–16/21–22; detailed native crash-durability proof on both platforms before freeze. Simulated fault is not proof of power-loss durability, complete authentic OS rollback remains residual. If safe marker lifecycle cannot be proven, block and redesign.
 ## FV05 — portable backup (FS-04)
 Hypothesis: independently reviewed implementations agree on exact candidate suite and logical payload. Entry EG02 provisional nested wire/schema review, EG03 approved libraries, EG04 cross-platform, PR15/20, FV03/04 for native restore. Candidate 64-byte header, suite1 Argon2id v19 65536KiB/t3/p4, 32-byte output, fresh 16-byte salt, IETF ChaCha20-Poly1305 12-byte nonce/full 16-byte tag, header AAD; <=256MiB total candidate cap. Exact Unicode scalar UTF-8 no normalization. No custom crypto, weaker KDF, ad hoc chunking, plaintext staging or real passphrase.
 | Case | Procedure / expected evidence |
 |---|---|
-| FE-017 | CV-001/002 known-answer incl full ciphertext and tag; CV-003/004/005 framing/Unicode; CV-009 independent full production-profile golden vector only after wire fixture frozen, two independent library implementations |
+| FE-017 | CV-001/002 known-answer incl full ciphertext and tag; CV-003/004/005 framing/Unicode; CV-009 independent full production-profile golden vector only after exact test-only fixture input independently reviewed and pinned (not project technical freeze), two independent library implementations |
 | FE-018 | Truncated/oversized/unknown header reject before KDF, tag failure before parsing; authenticated duplicate keys/IDs, unknown enum, invalid reference and local fields reject before activation; CV-006/010 |
 | FE-019 | Android->iOS and reverse logical replace with frozen targets/ordered revisions, new local generation, pending approvals held, draft review-only, timer paused; no device key transfer, no merge |
 | FE-020 | Consistent snapshot, readback verify or explicitly unverified; short write, stale preview, cancellation, independent backup and deletion resurrection warning; no live change before activation |
@@ -74,3 +74,6 @@ Hypothesis: supported native platform route and artifact evidence can be assembl
 Exit TF15/16/18 evidence by stage; no declaration of final distribution readiness from test-only artifact. Verify current official policy immediately before device/account action. No bypass of verification or OS protections.
 
 EG01 read-only evidence and blockers in EG01_READ_ONLY_REVIEW.md, FE001–008 partial/blocked. No FE case claimed fully passed.
+
+
+2026-12-01: Gate readiness review preserves FE-001–032; proposed H0–H4/N1–N4 navigation labels are NOT authorized and NOT RUN. FE-017 immutable reviewed test fixture input does not require project technical freeze; FE-016 old sole usable copy protected only if eligible under committed deletion floor. [Readiness review](PROPOSED_FEASIBILITY_EXPERIMENT_BOUNDARIES.md)

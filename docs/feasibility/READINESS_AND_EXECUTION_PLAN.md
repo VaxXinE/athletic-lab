@@ -30,3 +30,6 @@ No personal workout or medical facts, backup, keys, UDID, serial, account detail
 
 
 2026-12-01: Generic dual-host Android-first direction approved only as sequencing, no Android-only stable release. EG01/02 partial, later gates separately authorized; no execution. [Review](PROVISIONAL_DEVELOPMENT_DIRECTION.md)
+
+
+2026-12-01: Gate evidence matrix and proposed first-slice entry boundaries prepared; EG01/02 exits NOT PASSED, EG03 entry NOT READY. No staged entry waiver or executable authority. Later explicit scoped permission only after exact entry evidence and review. [Readiness review](GATE_EVIDENCE_READINESS_CHECKPOINT.md)
