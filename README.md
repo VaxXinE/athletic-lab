@@ -2,11 +2,19 @@
 
 Personal Adaptive Fitness & Volleyball Training — Android and iOS.
 
-Status: System Architecture Phase II design; Master PRD v0.8 final Discovery baseline, DC-001–008 approved. Documentation only; no app implementation, build, or test execution yet.
+Status: System Architecture Phase III design; Master PRD v0.8 final Discovery baseline, DC-001–008 approved. Documentation only; no app implementation, build, or test execution yet.
 
 Athletic Lab is a local-only workout system with offline exercise guidance, equipment-aware logging and adaptive recommendations under user control. No server, online account, telemetry, advertising, cloud AI or automatic cloud sync.
 
 ## Architecture documentation
+- [Database model](docs/architecture/DATABASE_MODEL.md)
+- [Data dictionary](docs/architecture/DATA_DICTIONARY.md)
+- [Constraints and indexes](docs/architecture/DATABASE_CONSTRAINTS_INDEXES.md)
+- [Persistence transactions](docs/architecture/PERSISTENCE_TRANSACTIONS.md)
+- [Migration, deletion and recovery](docs/architecture/MIGRATION_DELETION_RECOVERY.md)
+- [Persistence requirements](docs/architecture/PERSISTENCE_REQUIREMENTS.md)
+- [Persistence decisions](docs/architecture/PERSISTENCE_DECISION_REGISTER.md)
+- [Database acceptance plan](docs/qa/DATABASE_ACCEPTANCE.md)
 - [Domain model](docs/architecture/DOMAIN_MODEL.md)
 - [Training engine](docs/architecture/TRAINING_ENGINE.md)
 - [Equipment solver](docs/architecture/EQUIPMENT_SOLVER.md)
@@ -61,7 +69,7 @@ Athletic Lab is a local-only workout system with offline exercise guidance, equi
 - [Acceptance test plan](docs/qa/ACCEPTANCE_TESTS.md)
 - [Roadmap and contribution workflow](docs/ROADMAP.md)
 
-Approved product decisions are binding. Approved program/media policies are discovery baselines; content and safety validation and technical choices remain subject to release gates. The test plan lists 389 planned scenarios, not results; 164 detailed requirements and 20 legacy grouped ranges traced. DC-008 approved and architecture design explicitly authorized. ARD-001 approved, Phase II proposed domain design, no implementation or feasibility experiments executed.
+Approved product decisions are binding. Approved program/media policies are discovery baselines; content and safety validation and technical choices remain subject to release gates. The test plan lists 389 planned scenarios, not results; 164 detailed requirements and 20 legacy grouped ranges traced. DC-008 approved and architecture design explicitly authorized. ARD-001 and ARD-002 approved, Phase III proposed persistence design, no implementation or feasibility experiments executed.
 
 ## Public repository privacy
 Never commit real athlete profiles, body measurements, injury/recovery records, workout logs, backups, credentials or signing material. Use synthetic test data. App user data must remain in app-private storage. Review staged diffs before committing; .gitignore is defense in depth, not a guarantee.

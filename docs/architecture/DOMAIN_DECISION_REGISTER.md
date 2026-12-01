@@ -1,5 +1,5 @@
 # Phase II domain decision register
-ARD-001 B approved 2026-12-01: modular Flutter-first direction, pure Dart, feature-first, MVVM, native adapters. Dependency versions, provider and feasibility remain open. ARD-002 proposed deterministic safety-first domain with explicit aggregate/authority boundaries, conservative evidence and finite equipment solver. Thresholds from v0.8 unchanged; proposed technical refinements below need owner/qualified reviewer review.
+ARD-001 B approved 2026-12-01: modular Flutter-first direction, pure Dart, feature-first, MVVM, native adapters. Dependency versions, provider and feasibility remain open. ARD-002 approved 2026-12-01: deterministic safety-first domain with explicit aggregate/authority boundaries, conservative evidence and finite equipment solver. Thresholds from v0.8 unchanged; proposed technical refinements below need owner/qualified reviewer review.
 | ID | Clarification | Remaining gate |
 |---|---|---|
 | DD-01 | D2 2–3, D3>=4 comparable valid recent | Resolve missing three-session classification |
@@ -12,4 +12,4 @@ ARD-001 B approved 2026-12-01: modular Flutter-first direction, pure Dart, featu
 | DD-08 | Lower rep endpoint after load increase only explicit L2 candidate | Review before code |
 | DD-09 | L1 internal authority event, modifications new linked proposal | Transaction/replay validation |
 | DD-10 | Canonical reason order and observation states | Exact schema/bounds later |
-Open: exact readiness freshness/comparability tolerances, RIR upper bound, deload rounding/duration, review identity lifecycle, exact carry/time fields, reviewed catalog and private gear/device evidence. R17 partly refined, not closed; other risks retained. No independent clinical review or software test. Phase III persistence design only after owner approval.
+Open: exact readiness freshness/comparability tolerances, RIR upper bound, deload rounding/duration, review identity lifecycle, exact carry/time fields, reviewed catalog and private gear/device evidence. R17 partly refined, not closed; other risks retained. No independent clinical review or software test. Phase III persistence design authorized; see PERSISTENCE_DECISION_REGISTER.md. DD clarifications remain subject to review.

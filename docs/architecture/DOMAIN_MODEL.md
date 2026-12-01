@@ -1,5 +1,5 @@
 # Domain model — Architecture Phase II
-ARD-001 B approved; architecture design only. DC-001–008 and Master PRD v0.8 authoritative. Pure Dart direction; no code/schema/provider selected. Detailed contracts proposed pending ARD-002. Numeric training policies not clinical validation.
+ARD-001 B approved; architecture design only. DC-001–008 and Master PRD v0.8 authoritative. Pure Dart direction; no code/schema/provider selected. ARD-002 approved 2026-12-01; design baseline, DD clarifications subject to review; no physical DB instantiated. See DATABASE_MODEL.md. Numeric training policies not clinical validation.
 
 ## Aggregates and authority
 | Aggregate root | Owner | Owned entities/value records | Invariant |

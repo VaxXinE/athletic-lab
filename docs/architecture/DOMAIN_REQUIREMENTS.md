@@ -1,5 +1,5 @@
 # Atomic domain requirements — Phase II proposed
-57 derived IDs ARQ-001–057 across RF-001–007 and RF-015–020. Not reconstructed historical individual FR/GOV IDs. Preserve 164 product IDs, 389 product tests, 20 AF checks and 116 rules. RF-008–014 and cross-domain portions remain pending; R17 open. Must/Should preserved; no new medical thresholds. ARD-002 pending.
+57 derived IDs ARQ-001–057 across RF-001–007 and RF-015–020. Not reconstructed historical individual FR/GOV IDs. Preserve 164 product IDs, 389 product tests, 20 AF checks and 116 rules. RF-008–014 and cross-domain portions remain pending; R17 open. Must/Should preserved; no new medical thresholds. ARD-002 approved 2026-12-01 as design baseline; technical clarifications subject to review.
 | ID | Work package | Owner | Source | Requirement | Priority | Planned oracle |
 |---|---|---|---|---|---|---|
 | ARQ-001 | RF-001 | M01 | TD-030; TIG | Local editable profile; optional private inputs; no account | Must | DF-001 |
