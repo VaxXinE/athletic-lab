@@ -28,3 +28,6 @@ https://dart.dev/tools/pub/cmd/pub-get ; https://dart.dev/tools/hooks ; https://
 H0/H1 entry BLOCKED; no actual host or toolchain confirmed in public. Both encrypted DB providers HOLD; no unrelated graph work or package admitted.
 
 2026-12-01 follow-up: H0 limited owner-executed read-only diagnostics authorized; [generic status](H0_LIMITED_OWNER_DIAGNOSTIC_STATUS.md). Actual results and executable origin/provenance pending; H1 remains blocked/not authorized, no source archive acquisition, resolver or installation.
+
+
+[H2 source delta](H2_HOST_INDEPENDENT_SOURCE_DELTA.md): pinned subordinate implementation source inspected; pub.dev archive metadata still inaccessible and full closure unresolved. H1 not authorized.

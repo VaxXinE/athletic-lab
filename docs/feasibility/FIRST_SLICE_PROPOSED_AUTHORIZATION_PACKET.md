@@ -23,3 +23,6 @@ Owner approval fields remain blank: exact slice, permission, exclusions, source/
 Continue targeted metadata and independent review only where actual evidence can be obtained. No broad architecture iteration needed for H2. First resolve private host/tool availability and reviewer prerequisites; exact artifact/graph provenance and limits before any H1 request. H0/H1 may be unnecessary if reviewed tools already exist but not asserted. H2 remains blocked, EG03 entry NOT READY. Both providers HOLD. EG01/02 exits NOT PASSED; all20 TF/14 EB/10 DD/6 EC/R17 OPEN; 950 planned verification checks unchanged, zero executed.
 
 2026-12-01 update: H0 limited owner-side diagnostics now explicitly authorized, exact private results pending. [H0 status](H0_LIMITED_OWNER_DIAGNOSTIC_STATUS.md). Prior all-slices unauthorized wording historical; H1/H2 not authorized, host not admitted, EG03 entry not ready. No harness, build, resolver or crypto permission.
+
+
+[Host-independent follow-up](H2_HOST_INDEPENDENT_SOURCE_DELTA.md): H0 pending, source evidence expanded without executable activity; H1/H2 remain blocked/not authorized. No new authority.

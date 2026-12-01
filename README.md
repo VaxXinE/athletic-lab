@@ -230,3 +230,5 @@ Public visibility does not itself grant an open-source license. License selectio
 
 ## H0 limited owner diagnostics
 - [Authorization and generic status](docs/feasibility/H0_LIMITED_OWNER_DIAGNOSTIC_STATUS.md) — owner-side read-only only, results pending; no host admission or experiment.
+
+- [H2 host-independent source follow-up](docs/feasibility/H2_HOST_INDEPENDENT_SOURCE_DELTA.md) — additional pinned implementation evidence; H0 pending.
