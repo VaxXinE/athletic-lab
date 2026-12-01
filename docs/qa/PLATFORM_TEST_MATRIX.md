@@ -1,0 +1,16 @@
+# Platform and device verification matrix — candidates, not supported-device claim
+Baseline Android12/API31 arm64 and iOS18 arm64 proposed minimum, current supported OS at execution separately; confirm owner devices privately, actual models/patches, Mac/Xcode and credentials. No device UDID, account, serial or actual health values in repo. OS versions, SDK/target, ABI and patch policy distinct. No device verified now.
+| ID | Environment | Required coverage |
+|---|---|---|
+| PM01 | Android min API31 physical arm64, lower-memory 4GB candidate | Core parity, encryption/key/auth, backup/transfer, lifecycle, install/update, PB |
+| PM02 | Android current supported physical arm64, 16KiB page if available | Native ELF/ZIP alignment and actual page-size runtime, full critical suite |
+| PM03 | Android second OEM physical, OS 12–14 where supported | Biometric/fallback, lock/remove credential caveat, D2D/OEM rules, picker |
+| PM04 | iPhone oldest supported physical on min iOS18 candidate | Core parity, Keychain/protection, low memory, restore, UI/accessibility |
+| PM05 | iPhone current supported physical OS | Native Face ID/credential, install/renewal, full critical suite and PB |
+| PM06 | Android emulator API min/current 4/16KiB if supported | Fast UI/contract/integration supplemental; not actual Keystore/OEM/biometric proof |
+| PM07 | iOS simulator min/current where available | Shared UI/contract supplemental; not physical Keychain/signing/protection proof |
+| PM08 | Owner intended phones (private confirmation) | Actual signed personal route, offline runtime, independent backup and update/renewal |
+Cover every mandatory physical class; same device can satisfy several when evidenced; lack of 16KiB physical target means emulator supplemental and unresolved physical compatibility if target supported. No silent platform removal; Android-first engineering validation allowed, stable requires both. Security patch freshness policy proposed assess at release and maintenance, no guaranteed update from OEM; if unsupported risk review before real data, don't force wipe. 
+## Capability matrix
+Each physical platform: app lock enabled/disabled, strong biometric available/not enrolled, credential-only, lockout/cancel, enrollment/credential change, screen lock/short/long background, process death, reboot, clock change, first install vs existing missing key, OS backup/transfer and reinstall, local picker and explicitly chosen cloud provider readback unavailable, notification denied, airplane mode and connected egress test, low storage/memory, font scaling/TalkBack/VoiceOver, dark/light, Indonesian decimal, app update and signer/profile. Test protection state when locked before query. No credentials in public logs. Native OS screenshot restrictions differ; no universal iOS prevention. 
+Android 16KiB page alignment check all native libraries, not only Flutter; actual page size and ABI measured. [Official guidance](https://developer.android.com/guide/practices/page-sizes). iOS native release build/physical device required; simulator not signing evidence. Profile mode performance and release mode acceptance distinct. Device matrix and distribution policy rechecked before authorization and RC; no purchase or registration made.

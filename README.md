@@ -2,11 +2,23 @@
 
 Personal Adaptive Fitness & Volleyball Training — Android and iOS.
 
-Status: System Architecture Phase VI design draft; Master PRD v0.8 final Discovery baseline, DC-001–008 approved. Documentation only; no app implementation, build, or test execution yet.
+Status: System Architecture Phase VII design draft; Master PRD v0.8 final Discovery baseline, DC-001–008 approved. Documentation only; no app implementation, build, or test execution yet.
 
 Athletic Lab is a local-only workout system with offline exercise guidance, equipment-aware logging and adaptive recommendations under user control. No server, online account, telemetry, advertising, cloud AI or automatic cloud sync.
 
 ## Architecture documentation
+- [testing architecture](docs/architecture/TESTING_ARCHITECTURE.md)
+- [master verification plan](docs/qa/MASTER_VERIFICATION_PLAN.md)
+- [masvs mastg verification](docs/qa/MASVS_MASTG_VERIFICATION.md)
+- [fault migration verification](docs/qa/FAULT_MIGRATION_VERIFICATION.md)
+- [platform test matrix](docs/qa/PLATFORM_TEST_MATRIX.md)
+- [ci cd architecture](docs/architecture/CI_CD_ARCHITECTURE.md)
+- [dependency build provenance](docs/architecture/DEPENDENCY_BUILD_PROVENANCE.md)
+- [release signing distribution](docs/architecture/RELEASE_SIGNING_DISTRIBUTION.md)
+- [release quality gates](docs/architecture/RELEASE_QUALITY_GATES.md)
+- [release verification requirements](docs/architecture/RELEASE_VERIFICATION_REQUIREMENTS.md)
+- [release architecture acceptance](docs/qa/RELEASE_ARCHITECTURE_ACCEPTANCE.md)
+- [release architecture decisions](docs/architecture/RELEASE_ARCHITECTURE_DECISIONS.md)
 - [Exercise content architecture](docs/architecture/EXERCISE_CONTENT_ARCHITECTURE.md)
 - [Exercise family map](docs/architecture/EXERCISE_FAMILY_MAP.md)
 - [Offline content manifest](docs/architecture/OFFLINE_CONTENT_MANIFEST.md)
@@ -98,7 +110,7 @@ Athletic Lab is a local-only workout system with offline exercise guidance, equi
 - [Acceptance test plan](docs/qa/ACCEPTANCE_TESTS.md)
 - [Roadmap and contribution workflow](docs/ROADMAP.md)
 
-Approved product decisions are binding. Approved program/media policies are discovery baselines; content and safety validation and technical choices remain subject to release gates. The test plan lists 389 planned scenarios, not results; 164 detailed requirements and 20 legacy grouped ranges traced. DC-008 approved and architecture design explicitly authorized. ARD-001–005 approved design directions; Phase VI draft (ARD-006 proposed), technical freeze and native feasibility pending, no implementation or feasibility experiments executed.
+Approved product decisions are binding. Approved program/media policies are discovery baselines; content and safety validation and technical choices remain subject to release gates. The test plan lists 389 planned scenarios, not results; 164 detailed requirements and 20 legacy grouped ranges traced. DC-008 approved and architecture design explicitly authorized. ARD-001–006 approved design directions; Phase VII draft (ARD-007 proposed), technical freeze and native feasibility pending, no implementation or feasibility experiments executed.
 
 ## Public repository privacy
 Never commit real athlete profiles, body measurements, injury/recovery records, workout logs, backups, credentials or signing material. Use synthetic test data. App user data must remain in app-private storage. Review staged diffs before committing; .gitignore is defense in depth, not a guarantee.

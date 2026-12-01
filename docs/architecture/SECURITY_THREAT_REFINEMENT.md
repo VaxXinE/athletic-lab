@@ -1,5 +1,5 @@
 # Phase IV threat refinement — planned
-Extend, not replace, existing TH-001–020 and 24-control MASVS mapping. These are threat scenarios, not observed vulnerabilities. All open verification; no certification. STRIDE S spoofing/T tampering/R repudiation/I disclosure/D denial/E elevation. MASVS family mapping is planning, exact MASTG version/test IDs pinned Phase VII; MASVS-CODE-2 offline update gap remains.
+Extend, not replace, existing TH-001–020 and 24-control MASVS mapping. These are threat scenarios, not observed vulnerabilities. All open verification; no certification. STRIDE S spoofing/T tampering/R repudiation/I disclosure/D denial/E elevation. MASVS family mapping is planning, Phase VII current MASTG starting IDs mapped in ../qa/MASVS_MASTG_VERIFICATION.md; immutable catalog/profile freeze still required; MASVS-CODE-2 offline update gap remains.
 | ID | STRIDE | Scenario | Mitigation / residual | Source | MASVS family |
 |---|---|---|---|---|---|
 | TS01 | S | Forged local auth callback | Native crypto operation + scoped broker; service verifies | SP-011/014 | AUTH |

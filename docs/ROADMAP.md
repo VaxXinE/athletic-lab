@@ -1,6 +1,6 @@
 # Roadmap and repository workflow
 
-Current phase: System Architecture Phase VI draft (design only). Approved decisions: cross-platform, local-only, Adaptive Personal Trainer, Balanced Approval Governance, Conservative Adaptive Program, Original-First Hybrid Media, Balanced Data Protection, Balanced Local Security, Personal-First Production-Grade. No implementation until discovery sign-off and appropriate design decisions.
+Current phase: System Architecture Phase VII draft (design only). Approved decisions: cross-platform, local-only, Adaptive Personal Trainer, Balanced Approval Governance, Conservative Adaptive Program, Original-First Hybrid Media, Balanced Data Protection, Balanced Local Security, Personal-First Production-Grade. No implementation until discovery sign-off and appropriate design decisions.
 
 | Stage | Status |
 |---|---|
@@ -12,7 +12,7 @@ Current phase: System Architecture Phase VI draft (design only). Approved decisi
 | Security & privacy governance | v0.6 baseline approved (DC-006); verification pending |
 | Scope and release strategy | v0.7 baseline approved (DC-007); feasibility pending |
 | Final PRD and discovery sign-off | v0.8 approved; DC-008 and architecture authorization recorded |
-| System architecture, schema, threat model, ADRs | ARD-001–005 approved design baselines; Phase VI draft (ARD-006 proposed); physical schema, crypto protocol, dependencies and native feasibility open; [architecture roadmap](architecture/ROADMAP.md); no executable spikes or implementation authorized |
+| System architecture, schema, threat model, ADRs | ARD-001–006 approved design baselines; Phase VII draft (ARD-007 proposed); physical schema, crypto protocol, dependencies and native feasibility open; [architecture roadmap](architecture/ROADMAP.md); no executable spikes or implementation authorized |
 | UI/UX and prototype | Pending |
 | Foundation and implementation | Not started |
 | QA, native signing, release | Not started |

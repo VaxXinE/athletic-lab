@@ -23,4 +23,6 @@ Phase IV: [native security decisions](NATIVE_SECURITY_DECISIONS.md), ARD-004 app
 
 Phase V: [application decisions](APPLICATION_DECISION_REGISTER.md), ARD-005 approved 2026-12-01; state/navigation dependencies, lifecycle contracts and schema refinements subject to review; Riverpod/go_router not pinned. No implementation.
 
-Phase VI: [content/analytics decisions](CONTENT_ANALYTICS_DECISIONS.md), ARD-006 proposed. Distinct from ADR-006 encryption provider, which remains open. No implementation/spike.
+Phase VI: [content/analytics decisions](CONTENT_ANALYTICS_DECISIONS.md), ARD-006 approved 2026-12-01; exercise review, taxonomy, manifest, media rights, math, schema and budgets subject to review. Distinct from ADR-006 encryption provider, which remains open. No implementation/spike.
+
+Phase VII: [release architecture decisions](RELEASE_ARCHITECTURE_DECISIONS.md), ARD-007 proposed. No CI/build/spike or implementation authorization.
