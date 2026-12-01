@@ -49,3 +49,6 @@ Owner chose B — Controlled Parallel Feasibility on 2026-12-01. EA-CONTRACT app
 
 
 2026-12-01: Owner chose C first-slice entry closure in EA-READ/EA-CONTRACT; docs only, no diagnostics, acquisition, resolution, crypto, code, build, CI/signing/spend/freeze. H0/H1/H2 not authorized. [Review](FIRST_SLICE_ENTRY_CLOSURE_CHECKPOINT.md)
+
+
+2026-12-01: owner explicitly authorized H0 limited read-only host diagnostics through Terminal instructions executed by owner, private assessment and generic documentation push. [H0 status](H0_LIMITED_OWNER_DIAGNOSTIC_STATUS.md). Existing development environment availability owner-confirmed, exact results pending. This is a limited diagnostic exception, not EA-HOST harness/experiment approval or EG03 waiver. H1/H2 and all other executable scopes remain NOT AUTHORIZED; no install/update/config/resolver/code/build/CI/signing/spend/freeze. Earlier no-diagnostic statements superseded for this H0-only scope.

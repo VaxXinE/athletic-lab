@@ -26,3 +26,5 @@ Suggested H1 session <=2h, zero cash, separate disposable cache/workspace. Known
 ## References
 https://dart.dev/tools/pub/cmd/pub-get ; https://dart.dev/tools/hooks ; https://pub.dev/packages/cryptography/versions ; https://github.com/dint-dev/cryptography/tree/87f42fad6f7f120feb8e47854164016ceac3dfd0/cryptography ; https://github.com/P-H-C/phc-winner-argon2/tree/62358ba2123abd17fccf2a108a301d4b52c01a7c ; https://github.com/P-H-C/phc-winner-argon2/releases/tag/20190702 ; https://github.com/jedisct1/libsodium/tree/77e1ce5d6dee871c49ef211222ba18ef0c486bda ; https://github.com/jedisct1/libsodium/releases/tag/1.0.22-RELEASE ; https://github.com/jedisct1/libsodium/security . 
 H0/H1 entry BLOCKED; no actual host or toolchain confirmed in public. Both encrypted DB providers HOLD; no unrelated graph work or package admitted.
+
+2026-12-01 follow-up: H0 limited owner-executed read-only diagnostics authorized; [generic status](H0_LIMITED_OWNER_DIAGNOSTIC_STATUS.md). Actual results and executable origin/provenance pending; H1 remains blocked/not authorized, no source archive acquisition, resolver or installation.

@@ -227,3 +227,6 @@ Public visibility does not itself grant an open-source license. License selectio
 - [H2 CV001 CV002 ORACLE SPECIFICATION](docs/feasibility/H2_CV001_CV002_ORACLE_SPECIFICATION.md)
 - [FIRST SLICE PROPOSED AUTHORIZATION PACKET](docs/feasibility/FIRST_SLICE_PROPOSED_AUTHORIZATION_PACKET.md)
 - [FIRST SLICE ENTRY CLOSURE CHECKPOINT](docs/feasibility/FIRST_SLICE_ENTRY_CLOSURE_CHECKPOINT.md)
+
+## H0 limited owner diagnostics
+- [Authorization and generic status](docs/feasibility/H0_LIMITED_OWNER_DIAGNOSTIC_STATUS.md) — owner-side read-only only, results pending; no host admission or experiment.
