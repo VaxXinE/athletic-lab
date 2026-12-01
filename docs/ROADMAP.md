@@ -1,6 +1,6 @@
 # Roadmap and repository workflow
 
-Current phase: Feasibility Readiness & Execution Planning (design only). Approved decisions: cross-platform, local-only, Adaptive Personal Trainer, Balanced Approval Governance, Conservative Adaptive Program, Original-First Hybrid Media, Balanced Data Protection, Balanced Local Security, Personal-First Production-Grade. No implementation until discovery sign-off and appropriate design decisions.
+Current phase: EG01 read-only feasibility review (partial; no executable authority). Approved decisions: cross-platform, local-only, Adaptive Personal Trainer, Balanced Approval Governance, Conservative Adaptive Program, Original-First Hybrid Media, Balanced Data Protection, Balanced Local Security, Personal-First Production-Grade. No implementation until discovery sign-off and appropriate design decisions.
 
 | Stage | Status |
 |---|---|
@@ -23,3 +23,5 @@ Use focused, descriptive commits (docs:, feat:, fix:, test:, security:). Record 
 Phase VIII design review package: [Master System Architecture](architecture/MASTER_SYSTEM_ARCHITECTURE.md). ARD-008 approved 2026-12-01; no executable permission, technical freeze open.
 
 Next gate: [feasibility readiness](feasibility/READINESS_AND_EXECUTION_PLAN.md); explicit permission required before each execution scope.
+
+EA-READ approved 2026-12-01. [EG01 review](feasibility/EG01_READ_ONLY_REVIEW.md) delivered; FV01/FV02 partial, exit blocked. No technical freeze or executable permission.

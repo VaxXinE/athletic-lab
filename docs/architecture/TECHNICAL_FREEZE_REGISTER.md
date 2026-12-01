@@ -25,3 +25,5 @@ All OPEN. Owner direction approvals do not freeze details. Priority labels desig
 Freeze only affected contracts once evidence and review recorded; no global stack freeze until all applicable FZ decisions resolved. Do not use code to settle open safety policies without explicit approval; no real data in synthetic spikes. References rechecked 2026-12-01: [SQLite WAL](https://www.sqlite.org/wal.html), [MASTG tests](https://mas.owasp.org/MASTG/tests/), [Android verification](https://developer.android.com/developer-verification). No current version pinned, no device evidence.
 
 ARD-008 approved design direction 2026-12-01; all 20 TF entries remain open. [Freeze evidence matrix](../feasibility/FREEZE_EVIDENCE_MATRIX.md) maps scoped experiment evidence and release retests. No freeze closure or executable permission.
+
+EG01 read-only review approved and partial 2026-12-01. [14 planning blockers](../feasibility/EG01_BLOCKER_REGISTER.md); all TF01–20 remain open. No freeze decision, trial permission or implementation.

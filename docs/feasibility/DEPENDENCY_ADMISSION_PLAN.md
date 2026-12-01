@@ -22,3 +22,5 @@ Status transitions: candidate -> source-reviewed -> trial-approved -> trial-evid
 - [RFC9106](https://www.rfc-editor.org/rfc/rfc9106.html): memory-constrained recommended Argon2id profile; actual production profile interoperability and resource evidence pending.
 - [MASTG tests](https://mas.owasp.org/MASTG/tests/): living catalog; exact immutable revision/profile not selected.
 Other source links retained in baseline; no exhaustive source/license/advisory audit or versions selected in this turn. At execution recheck date and exact upstream commits; no download or run of suspicious script. 
+
+EG01: read-only review approved; see DEPENDENCY_ADMISSION_EVIDENCE.md, CANDIDATE_VERSION_MATRIX.md and NATIVE_BINARY_PROVENANCE_REVIEW.md. No package admitted or trial-authorized, full graph and advisories pending.

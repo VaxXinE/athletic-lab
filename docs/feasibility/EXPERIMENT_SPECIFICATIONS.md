@@ -1,5 +1,5 @@
 # Experiment specifications — FV01–08
-All NOT AUTHORIZED / NOT RUN. These are procedures to review, not runnable commands, harness source, generated fixture or build. Use exact source commit of approved spec, explicit scope, approved lab hosts, synthetic facts and test identity. Each case has independent expected oracle; record actual later, including blocked/failed. FE-001–032 are planning evidence IDs, not 32 additional executed tests or additions to 950 acceptance scenarios.
+FV01/FV02 read-only review approved and partial; all executable experiments NOT AUTHORIZED / NOT RUN. These are procedures to review, not runnable commands, harness source, generated fixture or build. Use exact source commit of approved spec, explicit scope, approved lab hosts, synthetic facts and test identity. Each case has independent expected oracle; record actual later, including blocked/failed. FE-001–032 are planning evidence IDs, not 32 additional executed tests or additions to 950 acceptance scenarios.
 ## FV01 — environment and route (FS-01)
 Hypothesis: the owner's intended Android/iPhone and available development host can support an approved Flutter-first trial without additional mandatory purchases. Entry EG01, PR02–10, PR23. Read-only capability inventory, no remote access, account creation or installation. Compare candidate Android API31/iOS18 minimum to actual OS/toolchain, reference physical classes and patch policy; Mac local/borrowed/approved cloud route alternatives. Confirm developer verification and provisioning terms; separate app runtime offline from development connectivity.
 | Case | Procedure / expected evidence |
@@ -72,3 +72,5 @@ Hypothesis: supported native platform route and artifact evidence can be assembl
 | FE-031 | A: compare pinned clean trial artifact inputs and native inventory, supported development install/upgrade/provisioning capability; no real signing key or actual release build |
 | FE-032 | B: actual final signed APK/iOS artifact, certificate/team/profile/expiry, SBOM/provenance, physical release matrix and G01–10; explicitly deferred until release permission |
 Exit TF15/16/18 evidence by stage; no declaration of final distribution readiness from test-only artifact. Verify current official policy immediately before device/account action. No bypass of verification or OS protections.
+
+EG01 read-only evidence and blockers in EG01_READ_ONLY_REVIEW.md, FE001–008 partial/blocked. No FE case claimed fully passed.

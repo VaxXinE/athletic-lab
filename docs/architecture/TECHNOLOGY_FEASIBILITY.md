@@ -69,3 +69,6 @@ All not run; no code or test artifacts created. Feasibility is a later authoriza
 | AFREF-17 | [Flutter platform channels](https://docs.flutter.dev/platform-integration/platform-channels) | native adapters |
 | AFREF-18 | [SQLCipher upstream](https://github.com/sqlcipher/sqlcipher) | native cryptographic provider candidate |
 Reference review is not package security audit. Verify pinned source, maintainer, licenses, transitive/native scripts and advisories before executing anything. No untrusted scripts run.
+
+## EG01 update 2026-12-01
+Read-only source review supersedes older observed version candidates where different: see [candidate matrix](../feasibility/CANDIDATE_VERSION_MATRIX.md) and [native comparison](../feasibility/NATIVE_PROVIDER_COMPARISON.md). Flutter3.50.1 exact template inspected; sqlite3 3.9.2 recipe says SQLite3MC 2.7.1 vs changelog 2.7.0, SQLCipher4.20.0/OpenSSL4.1.0; both provider paths held pending provenance/advisory evidence. No install, no pin, no executable test.
