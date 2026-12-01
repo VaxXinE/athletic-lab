@@ -16,3 +16,5 @@ Open: exact readiness freshness/comparability tolerances, RIR upper bound, deloa
 
 ## Domain-first refinement v0.3 (2026-12-01)
 Owner chose B for review only. [TF07 governance](../feasibility/EG02_TF07_DOMAIN_GOVERNANCE.md) records candidate DD01–10 details, DG01–08 decision queue, explicit policy vs evidence separation. All DD open; exact numerical/detail proposals not adopted, independent reviewer pending. [TF06/08 reconciliation](../feasibility/EG02_TF07_SCHEMA_WIRE_RECONCILIATION.md). No freeze/executable permission.
+
+2026-12-01: [DG01–08 provisional direction approval](../feasibility/TF07_PROVISIONAL_DIRECTION_APPROVAL.md) supersedes prior owner-direction pending language only. [Exact candidate v0.4](../feasibility/EG02_TF07_EXACT_DOMAIN_CONTRACT.md) awaits qualified reviewer, independent QA and technical decision approval. All DD01–10 open; no freeze.

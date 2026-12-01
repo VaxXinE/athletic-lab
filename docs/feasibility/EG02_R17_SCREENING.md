@@ -42,3 +42,5 @@ Existing supplemental links retained; concrete acceptance emphasis for owner/QA 
 | PS-003 | Should deferrals explicit, enabled features retain acceptance |
 | PS-006 | owner capability/route/cost actual evidence private, no inferred purchase |
 Remaining R17 procedure: per source obligation and rule compare actual wording, priority including mixed Must/Should, relevant ARQ behavior and positive/negative/boundary oracle text in cited QA, record exact source and test refs, unresolved gaps and stable supplemental IDs only if justified. Independent QA assesses sufficiency; owner signs scope and conflicts; implementation test mapping later. Screening is partial, not a replacement for this work. No numerical risk reduction or gate closure.
+
+[R17 domain semantic review v0.2](EG02_R17_DOMAIN_SEMANTIC_REVIEW.md) verifies 541 oracle links structurally and focuses 51 ARQ against oracle text; 208 ARQ and full product/rule/supplemental semantic review pending. No counts or priority changes, independent QA open.

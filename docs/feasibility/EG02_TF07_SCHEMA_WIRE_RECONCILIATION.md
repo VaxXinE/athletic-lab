@@ -24,3 +24,5 @@ Wire candidate closed typed additions: target_epoch ref, evidence_ref (logical s
 5. RIR above_range may affect MET12 median/coverage, so exact enum approval requires analytics and wire review; no RPE mixing.
 6. Phase/deload approval does not bypass dose/gear/recovery; record exact resulting plan not only percentage/reason. EC05 measurement ownership and EC06 stress workload still open.
 TF06/08 v0.2 candidate documents remain historical/current baseline until reviewed deltas accepted. No physical count or technical gate closed.
+
+[Exact v0.4 domain data delta](EG02_TF07_EXACT_SCHEMA_WIRE.md) refines target epoch, logical consumption, stable profile/week budget, typed deltas and restore semantics; not complete nested registry or frozen schema. Prior alternatives remain historical. 40/35 counts conditional.

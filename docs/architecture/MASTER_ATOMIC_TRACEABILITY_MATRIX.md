@@ -472,3 +472,6 @@ These rows establish candidate semantic links to relevant derived requirements, 
 | PS-002 | ARQ-210/245/259 | MASTER_ATOMIC_TRACEABILITY_MATRIX.md and RELEASE_QUALITY_GATES.md | PT-002/030; RAT-001/036 | Every F01–17 Must traced and executed on both platforms before stable |
 | PS-003 | ARQ-245/247 | RELEASE_QUALITY_GATES.md and IMPLEMENTATION_HANDOFF_BACKLOG.md WP14 | PT-003/031; RAT-036/097 | Explicit Should deferral and enabled-feature acceptance; no Must downgrade |
 | PS-006 | ARQ-228/239 | FEASIBILITY_VERIFICATION_PLAN.md FV01 and PLATFORM_TEST_MATRIX.md PM08 | PT-006; RAT-019/089 | Private owner device/Mac/route/cost capability confirmation; no identifiers in repo, no purchase inferred |
+
+## R17 domain-focused review update (2026-12-01)
+[Focused semantic review](../feasibility/EG02_R17_DOMAIN_SEMANTIC_REVIEW.md) records 51 ARQ with specific existing oracle gaps and static verification of 541 oracle references (no missing ID/wrong file in that inspection). No rows/priorities/IDs or scenario counts changed. Remaining 208 ARQ and full source/rule/supplemental crosswalk and independent QA review pending; R17 remains open.
