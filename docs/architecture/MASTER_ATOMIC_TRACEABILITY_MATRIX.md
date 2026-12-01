@@ -481,3 +481,6 @@ These rows establish candidate semantic links to relevant derived requirements, 
 
 
 2026-12-01: R17 analyst source/rule reconciliation delivered for164/116, actual linked discovery oracle wording, 20 legacy group additions and14 supplemental links; prior259 ARQ screening retained. Independent QA, original legacy case text and exact source-to-atomic oracle adequacy still pending. No ID/priority/count change. [Closure review](../feasibility/EG02_R17_PRODUCT_RECONCILIATION.md)
+
+
+[R17 independent QA preparation](../feasibility/R17_INDEPENDENT_QA_PREPARATION.md) now includes original oracle wording for20 legacy groups and14 supplemental links (126+43 reference occurrences located). Existing counts unchanged; exact per-clause independent source-to-atomic review and R17 closure pending.

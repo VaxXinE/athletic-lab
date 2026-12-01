@@ -25,3 +25,6 @@ TF12 follow-up: [targeted source evidence](TF12_SCOPE_EVIDENCE_AND_ACCEPTANCE.md
 
 
 2026-12-01: Strict parser source/design review compares alternatives, no package admitted or runtime evidence. Both providers HOLD and all14 EB open. [Review](EG01_STRICT_BOUNDED_PARSER_REVIEW.md)
+
+
+[Exact controlled readiness source delta](EG01_CONTROLLED_READINESS_SOURCE_REVIEW.md) records five additional manifests, selected crypto/auth/file source, license and vendor advisory recheck. Full provenance/graph/device proof pending; both providers HOLD; no admission.
