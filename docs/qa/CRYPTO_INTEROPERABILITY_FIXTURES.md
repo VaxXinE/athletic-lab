@@ -17,3 +17,6 @@ Sources: [RFC9106 section 5.3](https://www.rfc-editor.org/rfc/rfc9106.html#secti
 
 
 2026-12-01: CV-009 remains pending. Candidate empty-input and representative semantic subparts documented, no new test IDs or generated ciphertext/key/tag, independent implementations and exact wire review still required. [Review](../feasibility/TF08_TF09_CV009_SPECIFICATION.md)
+
+
+2026-12-01: CV-009 populated paper subparts P1/P2 added as specification, no new IDs, independent outputs or runtime tests; exact registry and P2 bytes remain pending. [Decision review](../feasibility/TF09_POPULATED_CV009_REVIEW_SPECIFICATION.md)

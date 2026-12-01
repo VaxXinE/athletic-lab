@@ -40,3 +40,6 @@ Owner chose B — Controlled Parallel Feasibility on 2026-12-01. EA-CONTRACT app
 
 
 2026-12-01: Owner authorized Technical Candidate Consolidation TF02/03/04/05/08/09/10 in EA-READ/EA-CONTRACT, docs only. No private inventory disclosure, install, diagnostics, experiment, coding, CI/build/signing/spend/freeze. [Review](TECHNICAL_CANDIDATE_CONSOLIDATION_CHECKPOINT.md)
+
+
+2026-12-01: Owner authorized integrated candidate decision review only, EA-READ/EA-CONTRACT and documentation push, no private details or new execution authority. Eight packet recommendations pending explicit owner decision. [Decision review](INTEGRATED_TECHNICAL_CANDIDATE_DECISION_PACKET.md)

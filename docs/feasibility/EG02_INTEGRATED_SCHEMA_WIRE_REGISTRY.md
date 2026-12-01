@@ -110,3 +110,6 @@ Framing bounds -> fresh verification auth -> full AEAD authentication -> bounded
 
 
 Closure audit 2026-12-01: corrected six portable local_day omissions; only five explicitly local command/draft fields excluded at field level, plus key-specific preference filtering. See [v0.6 nested registry](EG02_CANDIDATE_NESTED_ENUM_BOUNDS.md) and [audit](EG02_CONTRACT_CONSISTENCY_AUDIT.md). No freeze.
+
+
+2026-12-01: v0.8 overlay proposal: decision_effect.program_rev_id nullable only profile_only, 35/40 names unchanged, exact portable date and local exclusions retained. No field actually adopted, no wire version freeze. [Decision review](TF06_TF08_V08_RECONCILED_CONTRACT.md)

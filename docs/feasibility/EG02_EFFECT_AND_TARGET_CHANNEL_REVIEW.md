@@ -38,3 +38,6 @@ UC14/23 reschedule/substitute/target changes need before/after approved revision
 | UC41/42; ARQ080/253 | Authenticated wrong effect kind/null refs or mismatched required roster reject before activation; valid supported historical effects preserved, no replay, local_day retained. |
 | UC29; ARQ039/074 | Only rep effect L1, no profile goal or mode change; logical consumed exposure never reused after correction/restore. |
 QA examples for review, not independent expected fixture sign-off, no test count change. Validate all existing mode/profile/goal/UC semantics and exact dynamic enums before adopting v0.8, CV009 or provider experiments. All DD/TF/EC/EB/R17 open. No qualified review or freeze.
+
+
+2026-12-01: v0.8 overlay adds candidate nested version placement, typed planned vs observed context and exact effect/target field inventory. Remaining dynamic membership, history and QA open. [Decision review](TF06_TF08_V08_RECONCILED_CONTRACT.md)

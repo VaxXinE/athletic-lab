@@ -81,3 +81,6 @@ Owner private coarse hardware/OS/Mac/access, intended distribution feasibility, 
 
 
 2026-12-01: Technical candidate consolidation delivered; both providers HOLD, independent CV009 and native durability/authorization, exact graph and reviewer gates open; EG01/02 exits NOT PASSED. [Review](TECHNICAL_CANDIDATE_CONSOLIDATION_CHECKPOINT.md)
+
+
+2026-12-01: Decision packet prepared; exact metadata/anchor, v0.8 overlay and populated CV009 P1 paper input/P2 ledger; all blockers and independent gates open, EG01/02 NOT PASSED. [Decision review](INTEGRATED_TECHNICAL_CANDIDATE_DECISION_PACKET.md)
