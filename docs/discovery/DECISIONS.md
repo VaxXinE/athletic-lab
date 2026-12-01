@@ -8,7 +8,7 @@
 | Runtime | 100% local-only, no server or cloud AI | Approved |
 | Repository | VaxXinE/athletic-lab, public; supersedes workout-planner | Approved |
 | Governance | Human-in-the-loop and safety-first | Derived baseline |
-| Technical stack | Flutter/Dart, SQLite/Drift, deterministic rule engine, modular layers | Proposed |
+| Technical stack | Modular Flutter-first, pure deterministic Dart (ARD-001 B); dependencies/provider open | Direction approved 2026-12-01; feasibility pending |
 | Training parameters | v0.3 conservative seed and dose/phase rules; explicit approval for significant changes | Discovery baseline approved; safety/content validation pending |
 | DC-003 | Conservative adaptive program: staged dose, capped optional jumps, time-aware accessory removal, distinct dose buckets | Approved 2026-12-01 |
 | DC-004 | Original-first hybrid offline media | Approved 2026-12-01 |
