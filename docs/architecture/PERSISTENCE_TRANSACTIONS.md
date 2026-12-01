@@ -35,3 +35,6 @@ Proposed persistent review identity: program + target local calendar week (Mon-S
 
 ## Timer and read models
 Persist semantic timer state with set commit: trigger actual ID, planned seconds, state, wall anchor/deadline or paused remaining. Monotonic elapsed in process; on restart reconcile wall difference, reboot/timezone/clock anomaly -> uncertain/reset, not fabricated elapsed; optional local notification re-created only after commit, not authoritative. Timer correction never rewrites actual elapsed. Restore active session paused and timer paused/reset; no OS handle imported. Derived projection publishes only if generation/revision unchanged; stale worker discarded, privacy lock/deletion cancels and clears results. Use read token per query; no mixed generation. 
+
+
+2026-12-01: [candidate reconciliation](../feasibility/DATABASE_NATIVE_FEASIBILITY_DESK_REVIEW.md) flags stale program/week budget identity and goal-only transaction requiring plan rev. Closed effect branch and stable profile/week preferred candidate; no exact schema/transaction implementation frozen.

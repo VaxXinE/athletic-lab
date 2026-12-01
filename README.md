@@ -232,3 +232,7 @@ Public visibility does not itself grant an open-source license. License selectio
 - [Authorization and generic status](docs/feasibility/H0_LIMITED_OWNER_DIAGNOSTIC_STATUS.md) — owner-side read-only only, results pending; no host admission or experiment.
 
 - [H2 host-independent source follow-up](docs/feasibility/H2_HOST_INDEPENDENT_SOURCE_DELTA.md) — additional pinned implementation evidence; H0 pending.
+
+## Ordered feasibility before UI/UX
+- [Database and native desk review](docs/feasibility/DATABASE_NATIVE_FEASIBILITY_DESK_REVIEW.md)
+- [Ordered feasibility-to-UX handoff](docs/feasibility/ORDERED_FEASIBILITY_TO_UX_HANDOFF.md)

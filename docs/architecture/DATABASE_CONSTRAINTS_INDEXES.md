@@ -77,3 +77,6 @@ Targeted docs review, not native source audit or version pin.
 
 
 2026-12-01: Consistency review proposes stable profile/week C10/IX08 and profile/taxonomy IX24 uniqueness. Exact owner/lineage/deletion constraints remain candidate, no DDL or native evidence. [Closure review](../feasibility/EG02_CONTRACT_CONSISTENCY_AUDIT.md)
+
+
+2026-12-01: [candidate reconciliation](../feasibility/DATABASE_NATIVE_FEASIBILITY_DESK_REVIEW.md) flags IX08 stable profile/week and IX24 exact profile identity conflicts and exact-one current checks; existing index definitions historical proposals, no physical DDL adopted.
