@@ -25,3 +25,5 @@ R17 remains open. Historical ranges have no reliable individual original definit
 Acceptance for R17: every group decomposed to unambiguous behavior, crosswalk reviewed, all Must/Should/conditional distinctions preserved, one or more meaningful test oracles per derived requirement; no claim individual historical IDs reconstructed. Phase II: domain portions RF-001–007 and RF-015–020 decomposed into ARQ-001–057 (DOMAIN_REQUIREMENTS.md). RF-008–014 and cross-domain details remain pending; R17 open. No historical individual-ID reconstruction.
 
 Phase III: persistence portions RF-008/011/012/013/014 refined in PERSISTENCE_REQUIREMENTS.md (ARQ-058–093). RF-009/010 and remaining native/security/UX/NFR/cross-domain refinement open; no individual legacy ID reconstruction. R17 remains open.
+
+Phase IV: security portions RF-010/011/012/013/014 refined in NATIVE_SECURITY_REQUIREMENTS.md (ARQ-094–121); RF-009 and remaining cross-domain/NFR/UX details open. R17 remains open.

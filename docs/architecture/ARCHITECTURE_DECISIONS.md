@@ -18,3 +18,5 @@ Separate ADR namespace from DC product approvals. Earlier provisional ADR number
 For each later ADR record context, constraints, exact version/source/license, alternatives, decision, consequences, security and migration impact, test evidence, owner/reviewer/date, supersession link. ADR-006 remains open until both native providers and integration reviewed. Revisit ADR-002 if native feasibility fails, never weaken encryption. ADR-007 state/navigation evaluated Phase V. Architecture direction gate ARD-001 B approved: modular local Flutter-first with pure deterministic domain and native adapters; alternatives dual-native or KMP if blocking feasibility evidence. No implementation approval.
 
 Phase II: [domain decisions](DOMAIN_DECISION_REGISTER.md), ARD-002 approved 2026-12-01. Phase III: [persistence decisions](PERSISTENCE_DECISION_REGISTER.md), ARD-003 proposed; provider remains open. No implementation approval.
+
+Phase IV: [native security decisions](NATIVE_SECURITY_DECISIONS.md), ARD-004 proposed. ARD-003 remains proposed; continuation is not explicit approval. No implementation/spike or dependency freeze.
