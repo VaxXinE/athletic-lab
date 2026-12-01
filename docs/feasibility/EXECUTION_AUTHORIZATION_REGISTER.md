@@ -61,3 +61,6 @@ Owner chose B — Controlled Parallel Feasibility on 2026-12-01. EA-CONTRACT app
 
 
 2026-12-02: Owner authorizes UX01 public-source provisional research and generic docs push only. [UX01 research](../ux/UX01_RESEARCH_AND_BENCHMARKING.md), [source register](../ux/UX01_SOURCE_REGISTER.md), [principles](../ux/UX01_DESIGN_PRINCIPLES_AND_RECOMMENDATIONS.md). No UX02/other design phase, app code, production asset, experiment, install, CI/build/signing/spend/technical freeze. H0–H2 deferred; prior mandatory gates unchanged.
+
+
+2026-12-02: Owner authorizes provisional UX02 information architecture and generic docs push only; [UX02 information architecture](../ux/UX02_INFORMATION_ARCHITECTURE.md), [screen/UC trace](../ux/UX02_SCREEN_INVENTORY_AND_TRACEABILITY.md), [protected navigation](../ux/UX02_PROTECTED_NAVIGATION_AND_DISCOVERABILITY.md). No UX03/other design phase, wireframe, visual design, app code, asset, experiment, install, CI/build/signing/spend/freeze. Prior mandatory gates unchanged.

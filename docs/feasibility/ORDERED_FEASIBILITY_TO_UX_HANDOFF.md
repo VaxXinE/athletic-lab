@@ -23,3 +23,6 @@ Do not represent this sequence as passing EG01/02, EG03/04 or EG06; all20 TF/14 
 
 
 2026-12-02: Owner authorized provisional UX01 after Technical Decision Review. [UX01 research](../ux/UX01_RESEARCH_AND_BENCHMARKING.md), [source register](../ux/UX01_SOURCE_REGISTER.md), [principles](../ux/UX01_DESIGN_PRINCIPLES_AND_RECOMMENDATIONS.md). UX01 desk research completed; UX02 not begun, requires separate authorization. Existing actual gates, approved scope, zero-cost and H0–H2 deferred unchanged.
+
+
+2026-12-02: Owner authorized UX02 only after UX01; [UX02 information architecture](../ux/UX02_INFORMATION_ARCHITECTURE.md), [screen/UC trace](../ux/UX02_SCREEN_INVENTORY_AND_TRACEABILITY.md), [protected navigation](../ux/UX02_PROTECTED_NAVIGATION_AND_DISCOVERABILITY.md). UX02 desk deliverables completed; UX03 not begun, separate authorization required. Mandatory gates and H0–H2 deferred unchanged.

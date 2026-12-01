@@ -259,3 +259,9 @@ Public visibility does not itself grant an open-source license. License selectio
 - [Public source register](docs/ux/UX01_SOURCE_REGISTER.md)
 - [Design principles and recommendations](docs/ux/UX01_DESIGN_PRINCIPLES_AND_RECOMMENDATIONS.md)
 UX01 desk research completed; UX02 not started. No technical freeze or implementation permission.
+
+## UX02 — Information Architecture
+- [Information architecture](docs/ux/UX02_INFORMATION_ARCHITECTURE.md)
+- [Screen inventory and traceability](docs/ux/UX02_SCREEN_INVENTORY_AND_TRACEABILITY.md)
+- [Protected navigation and discoverability](docs/ux/UX02_PROTECTED_NAVIGATION_AND_DISCOVERABILITY.md)
+UX02 desk design delivered; UX03 awaits authorization. No freeze or implementation.
