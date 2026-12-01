@@ -57,3 +57,6 @@ Independent domain/QA/security review and owner scope decisions pending. EG02 ma
 
 ## TF12 selective review update (2026-12-01)
 Owner chose C — Selective Feature Scope for review only. [TF12 scope proposal](TF12_SELECTIVE_FEATURE_SCOPE.md) supersedes the earlier blanket deferral recommendation only; no feature/slice individually approved, no Must changes, no freeze. [Evidence and acceptance](TF12_SCOPE_EVIDENCE_AND_ACCEPTANCE.md) records targeted EG01 source review. EG01/EG02 partial, all blockers retained.
+
+## TF12 owner approval and contract refinement
+[Scope approval](TF12_SCOPE_APPROVAL.md) supersedes proposed slice disposition; 8 included/4 deferred. [TF06 schema](EG02_TF06_SCHEMA_REFINEMENT.md) and [TF08 wire](EG02_TF08_WIRE_REFINEMENT.md) candidate deltas refine EC01–06 without changing table count or executing schema. All EC remain open, TF12 product decision approved but technical freeze still open. EG01/02 partial.

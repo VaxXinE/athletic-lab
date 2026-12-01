@@ -72,3 +72,6 @@ Every record's event instant vs commit revision distinct. Workout set local day 
 
 ## Phase VIII physical review
 40 tables remain candidates, no DDL. Explicit concrete execution profile/taxonomy identity in reviewed snapshot or typed context, local draft sequence/stable operation intent, protected onboarding milestone, optional M06 jump fact and exact enum/bounds require TF06/08 review; no automatic export of added fields. Portable values enforce intersection of wire and domain bounds. No table count change or implementation.
+
+## TF12-approved scope / TF06 candidate refinement
+[TF06 v0.2 candidate delta](../feasibility/EG02_TF06_SCHEMA_REFINEMENT.md) covers measurement ownership, schedule occurrence, local draft identity, execution profile, priority revision, stable budget and set terminal states. This dictionary remains the 40-table baseline candidate; no columns silently changed or frozen. Actual provider and reviewers pending.

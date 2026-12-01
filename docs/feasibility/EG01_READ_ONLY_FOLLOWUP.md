@@ -16,3 +16,5 @@ GitHub branch metadata at input head reports main protected=false and no require
 Resolve exact candidate archive/source mapping, manifest/lock graph via static metadata, package-specific advisories, all hooks/generators and licenses, native build inputs, binary trust evidence and independent reviewer. Metadata only cannot prove build output or device feasibility. No EA-HOST/NATIVE/OPT approval; EG01 exit not passed.
 
 TF12 follow-up: [targeted source evidence](TF12_SCOPE_EVIDENCE_AND_ACCEPTANCE.md) on platform notification permissions, SDK feedback, file export, CSV risk and sqlite3 hook docs; no new admitted dependency or actual device/binary evidence. All 14 EB open, FE001–008 partial/blocked.
+
+[TF06/08 supporting source review](EG01_TF06_TF08_SOURCE_REVIEW.md) rechecked primary SQLite, Drift, Dart JSON, RFC and Flutter documentation; no exact candidate parser or native provider admitted, no device evidence. All 14 EB remain open.

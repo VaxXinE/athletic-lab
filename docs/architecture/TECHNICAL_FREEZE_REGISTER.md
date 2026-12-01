@@ -13,7 +13,7 @@ All OPEN. Owner direction approvals do not freeze details. Priority labels desig
 | TF09 | Crypto interoperability | CV-009 independent vectors, both native libs, bounded KDF/AEAD resource and no downgrade | Security | TF02/08 | FZ/PIL |
 | TF10 | State/navigation library | Scoped lifecycle proof, protected onboarding/draft recovery, package pin | App/native | TF02/04/06 | FZ |
 | TF11 | Catalog/taxonomy/manifest | 79 mapping candidates, concrete profiles, reviewed roles/rights, precise schema and bounds | Content reviewer | TF07/06 | FZ/PIL |
-| TF12 | Optional measurement/PR/CSV/editor | Explicit Should decisions, storage/payload review; no core removal | Owner | TF06/08/11 | FZ |
+| TF12 | Optional measurement/PR/CSV/editor | Owner scope decision approved (8 included/4 deferred); storage/payload/taxonomy/QA review and technical freeze pending; no core removal | Owner | TF06/08/11 | FZ |
 | TF13 | Mathematical metric oracle | Independently verify 29 metrics, adherence pending and unknown, exact rounding | QA/domain | TF07/11 | FZ |
 | TF14 | Stress dataset and performance | valid lifecycle fixture, 100k workload interpretation, query indexes/memory/PB evidence | QA/architect | TF03/06/08/13 | FZ/REL |
 | TF15 | Repository safeguards and CI | Actual settings/privilege review, owner-approved workflow/runner and secret boundary | Maintainer | TF01/02 | FZ |
@@ -31,3 +31,5 @@ EG01 read-only review approved and partial 2026-12-01. [14 planning blockers](..
 Controlled Parallel Feasibility option B approved 2026-12-01: EA-CONTRACT for EG02 and existing EA-READ for EG01 only. [Design contract review](../feasibility/EG02_DESIGN_CONTRACT_REVIEW.md) records candidate refinements and six open findings; all TF01–20 and R17 remain open. No technical freeze or executable authority.
 
 TF12: owner selected C for review only; [selective slice proposal](../feasibility/TF12_SELECTIVE_FEATURE_SCOPE.md) awaiting explicit owner scope decision. All TF01–20 and R17 remain open. Scope approval is not technical freeze.
+
+TF12 owner product scope approved: [exact slice decision](../feasibility/TF12_SCOPE_APPROVAL.md). Earlier pending scope note historical; technical TF12 and all TF01–20 remain OPEN. [TF06](../feasibility/EG02_TF06_SCHEMA_REFINEMENT.md) and [TF08](../feasibility/EG02_TF08_WIRE_REFINEMENT.md) refinements candidate only; R17 open. No executable authority.

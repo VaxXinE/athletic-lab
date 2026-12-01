@@ -44,3 +44,6 @@ Mapping policy: source revisions checked as consistent order <= snapshot revisio
 
 ## Phase VIII reconciliation
 This map is a candidate logical allowlist, not automatic export of future physical columns. Local draft operation identity/namespace, deletion epoch, local sequence, session capability and native handles excluded; import validated logical draft review-only, fresh local identity and revalidate base revision. Execution-profile/taxonomy fields and optional measurement ownership require explicit reviewed nested registry and wire version; exact portable preference keys remain pending. Enforce intersection of portable integer and domain bounds; no silent coercion. See ARCHITECTURE_RECONCILIATION.md.
+
+## TF12-approved scope / TF08 candidate refinement
+[TF08 v0.2 candidate delta](../feasibility/EG02_TF08_WIRE_REFINEMENT.md) specifies proposed logical changes and restore compatibility cases. 35 names retained conditionally; exact fields/enums and payload version not frozen. No automatic physical export, no loss of unsupported data.

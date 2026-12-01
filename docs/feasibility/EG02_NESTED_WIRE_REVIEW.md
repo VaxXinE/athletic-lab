@@ -33,3 +33,5 @@ Bound outer framing, require scoped step-up, authenticate, bounded strict lexica
 - no local receipt, operation namespace, deletion barrier or key transferred; new generation maps source revisions preserving order; budget unknown stays unknown. Deleted external backup resurrection warning remains mandatory.
 - CV-009 must use independently reviewed exact complete wire fixture and two independent primitive implementations; no golden vector generated, no KDF or encryption performed.
 TF06/08/09 remain open. No physical migration, runtime validation or independent security proof.
+
+[TF08 v0.2 refinement](EG02_TF08_WIRE_REFINEMENT.md) adds proposed selected-scope field deltas, measurement/priority unions, lifecycle and compatibility cases. Not a complete exact nested registry or wire freeze; CV009 remains pending.
