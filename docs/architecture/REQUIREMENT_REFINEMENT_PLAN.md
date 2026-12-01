@@ -29,3 +29,5 @@ Phase III: persistence portions RF-008/011/012/013/014 refined in PERSISTENCE_RE
 Phase IV: security portions RF-010/011/012/013/014 refined in NATIVE_SECURITY_REQUIREMENTS.md (ARQ-094–121); RF-009 and remaining cross-domain/NFR/UX details open. R17 remains open.
 
 Phase V: RF-009 UX and cross-domain application portions refined in APPLICATION_REQUIREMENTS.md (ARQ-122–ARQ-167). Remaining content/analytics/performance/release and final grouped coverage review open; R17 remains open.
+
+Phase VI: content, metrics and performance portions refined in CONTENT_ANALYTICS_REQUIREMENTS.md (ARQ-168–ARQ-209). Remaining release/NFR and final coverage review open; R17 remains open.

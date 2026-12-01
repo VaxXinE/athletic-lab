@@ -2,11 +2,22 @@
 
 Personal Adaptive Fitness & Volleyball Training — Android and iOS.
 
-Status: System Architecture Phase V design draft; Master PRD v0.8 final Discovery baseline, DC-001–008 approved. Documentation only; no app implementation, build, or test execution yet.
+Status: System Architecture Phase VI design draft; Master PRD v0.8 final Discovery baseline, DC-001–008 approved. Documentation only; no app implementation, build, or test execution yet.
 
 Athletic Lab is a local-only workout system with offline exercise guidance, equipment-aware logging and adaptive recommendations under user control. No server, online account, telemetry, advertising, cloud AI or automatic cloud sync.
 
 ## Architecture documentation
+- [Exercise content architecture](docs/architecture/EXERCISE_CONTENT_ARCHITECTURE.md)
+- [Exercise family map](docs/architecture/EXERCISE_FAMILY_MAP.md)
+- [Offline content manifest](docs/architecture/OFFLINE_CONTENT_MANIFEST.md)
+- [Visual asset architecture](docs/architecture/VISUAL_ASSET_ARCHITECTURE.md)
+- [Training analytics architecture](docs/architecture/TRAINING_ANALYTICS_ARCHITECTURE.md)
+- [Volleyball analytics architecture](docs/architecture/VOLLEYBALL_ANALYTICS_ARCHITECTURE.md)
+- [Query and projection architecture](docs/architecture/QUERY_PROJECTION_ARCHITECTURE.md)
+- [Performance benchmark plan](docs/architecture/PERFORMANCE_BENCHMARK_PLAN.md)
+- [Content/analytics requirements](docs/architecture/CONTENT_ANALYTICS_REQUIREMENTS.md)
+- [Content/analytics decisions](docs/architecture/CONTENT_ANALYTICS_DECISIONS.md)
+- [Content/analytics acceptance](docs/qa/CONTENT_ANALYTICS_ACCEPTANCE.md)
 - [Application state architecture](docs/architecture/APPLICATION_STATE_ARCHITECTURE.md)
 - [Navigation and security guards](docs/architecture/NAVIGATION_SECURITY_GUARDS.md)
 - [Application use case contracts](docs/architecture/APPLICATION_USE_CASE_CONTRACTS.md)
@@ -87,7 +98,7 @@ Athletic Lab is a local-only workout system with offline exercise guidance, equi
 - [Acceptance test plan](docs/qa/ACCEPTANCE_TESTS.md)
 - [Roadmap and contribution workflow](docs/ROADMAP.md)
 
-Approved product decisions are binding. Approved program/media policies are discovery baselines; content and safety validation and technical choices remain subject to release gates. The test plan lists 389 planned scenarios, not results; 164 detailed requirements and 20 legacy grouped ranges traced. DC-008 approved and architecture design explicitly authorized. ARD-001–004 approved design directions; Phase V draft (ARD-005 proposed), technical freeze and native feasibility pending, no implementation or feasibility experiments executed.
+Approved product decisions are binding. Approved program/media policies are discovery baselines; content and safety validation and technical choices remain subject to release gates. The test plan lists 389 planned scenarios, not results; 164 detailed requirements and 20 legacy grouped ranges traced. DC-008 approved and architecture design explicitly authorized. ARD-001–005 approved design directions; Phase VI draft (ARD-006 proposed), technical freeze and native feasibility pending, no implementation or feasibility experiments executed.
 
 ## Public repository privacy
 Never commit real athlete profiles, body measurements, injury/recovery records, workout logs, backups, credentials or signing material. Use synthetic test data. App user data must remain in app-private storage. Review staged diffs before committing; .gitignore is defense in depth, not a guarantee.
