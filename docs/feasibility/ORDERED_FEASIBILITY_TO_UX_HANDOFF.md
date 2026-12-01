@@ -14,3 +14,6 @@ Do not represent this sequence as passing EG01/02, EG03/04 or EG06; all20 TF/14 
 
 
 2026-12-01: FV06 targeted desk review completed ([review](FV06_PERFORMANCE_RESOURCE_FEASIBILITY_REVIEW.md), [acceptance](FV06_PERFORMANCE_ACCEPTANCE_CROSSWALK.md)); actual FV06 NOT RUN. Next Content & Platform Feasibility (FV07/FV08), then Technical Decision Review, then UI/UX. No roadmap change or gate waiver.
+
+
+2026-12-01: FV07 then FV08 desk reviews delivered; actual NOT RUN. [Content](FV07_EXERCISE_CONTENT_FEASIBILITY_REVIEW.md), [platform](FV08_PLATFORM_FEASIBILITY_REVIEW.md). Next Technical Decision Review, then UI/UX Design per unchanged roadmap. No freeze or waiver.

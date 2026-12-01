@@ -24,3 +24,6 @@ Owner may provide Android model/OS and patch month if known, iPhone model/OS, PC
 
 
 2026-12-01: Private prerequisite assessment is maintained outside the public repo; prior unknown inventory wording is historical, not a statement of current owner facts. Generic approved direction and criteria only; no actual device/host admission or published individual inventory. [Review](PROVISIONAL_DEVELOPMENT_DIRECTION.md)
+
+
+2026-12-01: [FV08](FV08_PLATFORM_FEASIBILITY_REVIEW.md) rechecks generic route policy; older FAQ20 vs newer50 limited distribution discrepancy noted, Apple Personal Team7-day limitation retained. No actual private inventory, account or device admission.

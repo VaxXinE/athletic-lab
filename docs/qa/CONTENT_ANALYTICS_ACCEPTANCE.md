@@ -120,3 +120,6 @@ PB01–15 and B01–10 protocol in PERFORMANCE_BENCHMARK_PLAN.md; not executed. 
 
 
 2026-12-01: [FV06 acceptance crosswalk](../feasibility/FV06_PERFORMANCE_ACCEPTANCE_CROSSWALK.md) reconciles existing B/PB/FE/CAT/FI/LT expectations, workload count interpretation and measurement boundaries. All114 CAT checks retained, not executed. No new IDs.
+
+
+2026-12-01: FV07/FV08 desk review retains all114 CAT cases and applicable platform/security gates; no content/assets approved or cases executed. [Review](../feasibility/FV07_EXERCISE_CONTENT_FEASIBILITY_REVIEW.md).

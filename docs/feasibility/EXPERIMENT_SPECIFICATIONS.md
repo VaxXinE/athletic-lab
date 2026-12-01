@@ -86,3 +86,6 @@ EG01 read-only evidence and blockers in EG01_READ_ONLY_REVIEW.md, FE001–008 pa
 
 
 2026-12-01: [FV06 desk review](FV06_PERFORMANCE_RESOURCE_FEASIBILITY_REVIEW.md) and [acceptance](FV06_PERFORMANCE_ACCEPTANCE_CROSSWALK.md) clarify FE021–024, exact correctness before latency, both workload interpretations and resource accounting; actual NOT RUN. No executable permission.
+
+
+2026-12-01: [FV07](FV07_EXERCISE_CONTENT_FEASIBILITY_REVIEW.md) and [FV08](FV08_PLATFORM_FEASIBILITY_REVIEW.md) refine FE025–032 acceptance and entry blockers, no new test IDs, actual NOT RUN.

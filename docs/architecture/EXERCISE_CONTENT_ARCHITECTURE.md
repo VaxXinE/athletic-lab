@@ -24,3 +24,6 @@ Draft -> anatomy/technical -> qualified exercise professional safety/technique -
 
 
 2026-12-01: TF11 profile review queues all 79 slugs and proposes exact-profile/taxonomy snapshot identity; no professional or content approval. [Review](../feasibility/EG02_TF11_EXECUTION_PROFILE_REVIEW.md)
+
+
+2026-12-01: [FV07](../feasibility/FV07_EXERCISE_CONTENT_FEASIBILITY_REVIEW.md) reviews all79 draft records and edge/seed inventory; broad region/unknown vs role distinctions and exact profile approval remain pending, zero release-reviewed.

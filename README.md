@@ -244,3 +244,8 @@ Public visibility does not itself grant an open-source license. License selectio
 ## FV06 — Performance & Resource Feasibility
 - [Desk review](docs/feasibility/FV06_PERFORMANCE_RESOURCE_FEASIBILITY_REVIEW.md)
 - [Acceptance crosswalk](docs/feasibility/FV06_PERFORMANCE_ACCEPTANCE_CROSSWALK.md)
+
+## Content & Platform Feasibility — FV07/FV08
+- [FV07 EXERCISE CONTENT FEASIBILITY REVIEW](docs/feasibility/FV07_EXERCISE_CONTENT_FEASIBILITY_REVIEW.md)
+- [FV07 CONTENT REVIEW QUEUE](docs/feasibility/FV07_CONTENT_REVIEW_QUEUE.md)
+- [FV08 PLATFORM FEASIBILITY REVIEW](docs/feasibility/FV08_PLATFORM_FEASIBILITY_REVIEW.md)

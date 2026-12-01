@@ -18,3 +18,6 @@ Validation at build: parse strict schema, resolve every reference, enforce versi
 5. Release reviewer checks complete version/hash, seed coverage >=60 approved variants, device budget, zero unreviewed enabled records, records signed build provenance. Owner approves scope; review independence maintained.
 6. Safety issue -> quarantine on next signed update; current installed offline copy cannot receive immediate revocation, explicit residual risk and user guidance/distribution process Phase VII. Deprecated historical read only. No remote self-update.
 Each gate evidence recorded; rejection stays draft/blocked, never promotion by AI or count threshold. Approval tied to bytes, material changes re-review. Public repo stores no private reviewer contact/consent documents or personal athlete data. License pending repo does not grant reuse rights.
+
+
+2026-12-01: [FV07](../feasibility/FV07_EXERCISE_CONTENT_FEASIBILITY_REVIEW.md) proposes media budget partition and record/asset digest review closure, no actual assets, manifest or rights approval.

@@ -64,3 +64,6 @@ TF07 DG01–08 provisional owner direction approved, [record](../feasibility/TF0
 
 
 2026-12-01: [FV06 review](../feasibility/FV06_PERFORMANCE_RESOURCE_FEASIBILITY_REVIEW.md) retains TF13/14 open and all other TF/DD/EB/EC/R17 open. No actual evidence or freeze.
+
+
+2026-12-01: FV07/FV08 review only; TF11/17 content/rights and TF15/16/18 platform evidence pending along with all other TF/DD/EB/EC/R17. [Review](../feasibility/FV08_PLATFORM_FEASIBILITY_REVIEW.md).

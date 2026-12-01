@@ -16,3 +16,6 @@ Error contract: canceled, permission_denied, credential_missing, auth_failed/exp
 
 
 2026-12-01: [native desk review](../feasibility/DATABASE_NATIVE_FEASIBILITY_DESK_REVIEW.md) clarifies lock-time file protection and key binding rotation; actual native proof/durability pending, no exact platform class or provider selected.
+
+
+2026-12-01: [FV08](../feasibility/FV08_PLATFORM_FEASIBILITY_REVIEW.md) reconciles permission minimization, deferred notifications, backup/D2D, privacy manifest and distribution policy; no native implementation or physical evidence.

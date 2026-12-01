@@ -96,3 +96,6 @@ Owner private coarse hardware/OS/Mac/access, intended distribution feasibility, 
 
 
 2026-12-01: FV06 desk review completed, actual metrics/valid fixtures/physical performance/caps and independent evidence pending; all gates unchanged. [Review](FV06_PERFORMANCE_RESOURCE_FEASIBILITY_REVIEW.md). Next FV07/FV08.
+
+
+2026-12-01: FV07/FV08 desk review delivered; all technical/feasibility blockers remain open, actual content, rights, device/artifact and distribution validation pending. Next Technical Decision Review, not freeze. [FV08](FV08_PLATFORM_FEASIBILITY_REVIEW.md).
