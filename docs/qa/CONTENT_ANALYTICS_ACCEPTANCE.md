@@ -117,3 +117,6 @@
 | CAT-113 | Quarantine on new signed bundle | Historical read preserved; future hold; no instant remote revocation | ARQ-208 |
 | CAT-114 | Stale worker after lock or generation change | No publish; clear private result | ARQ-209 |
 PB01–15 and B01–10 protocol in PERFORMANCE_BENCHMARK_PLAN.md; not executed. No exercise release review, rights approval, generated assets or software testing. Structural linkage does not establish sufficiency.
+
+
+2026-12-01: [FV06 acceptance crosswalk](../feasibility/FV06_PERFORMANCE_ACCEPTANCE_CROSSWALK.md) reconciles existing B/PB/FE/CAT/FI/LT expectations, workload count interpretation and measurement boundaries. All114 CAT checks retained, not executed. No new IDs.

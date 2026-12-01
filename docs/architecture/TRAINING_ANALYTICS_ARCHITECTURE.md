@@ -38,3 +38,6 @@ Unresolved current-day slot is pending, never prematurely missed. Candidate excl
 
 
 2026-12-01: TF13 all29 paper oracles reconciled with DG01–08 and TF12; exact RIR/adherence/PR/context review remains open. [Review](../feasibility/EG02_TF13_METRIC_ORACLE_RECONCILIATION.md)
+
+
+2026-12-01: [FV06 review](../feasibility/FV06_PERFORMANCE_RESOURCE_FEASIBILITY_REVIEW.md) proposes indexed direct reads first, scoped immutable projection only after full independent recompute parity, checked exact arithmetic and bounded history. No metric or query executed.

@@ -83,3 +83,6 @@ EG01 read-only evidence and blockers in EG01_READ_ONLY_REVIEW.md, FE001–008 pa
 
 
 2026-12-01: [FV05 desk review](FV05_BACKUP_RESTORE_FEASIBILITY_REVIEW.md) and [existing acceptance crosswalk](FV05_BACKUP_RESTORE_ACCEPTANCE_CROSSWALK.md) clarify FE017–020/024 oracles, no new IDs or execution. Actual FV05 NOT RUN.
+
+
+2026-12-01: [FV06 desk review](FV06_PERFORMANCE_RESOURCE_FEASIBILITY_REVIEW.md) and [acceptance](FV06_PERFORMANCE_ACCEPTANCE_CROSSWALK.md) clarify FE021–024, exact correctness before latency, both workload interpretations and resource accounting; actual NOT RUN. No executable permission.

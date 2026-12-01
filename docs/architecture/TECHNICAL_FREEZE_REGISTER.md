@@ -61,3 +61,6 @@ TF07 DG01–08 provisional owner direction approved, [record](../feasibility/TF0
 
 
 2026-12-01: [FV05 desk review](../feasibility/FV05_BACKUP_RESTORE_FEASIBILITY_REVIEW.md) retains all TF open, no crypto/protocol/schema/provider freeze or runtime evidence; next FV06.
+
+
+2026-12-01: [FV06 review](../feasibility/FV06_PERFORMANCE_RESOURCE_FEASIBILITY_REVIEW.md) retains TF13/14 open and all other TF/DD/EB/EC/R17 open. No actual evidence or freeze.

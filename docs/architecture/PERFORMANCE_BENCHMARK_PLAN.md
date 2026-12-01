@@ -39,3 +39,6 @@ References: [Flutter performance best practices](https://docs.flutter.dev/perf/b
 
 ## Phase VIII stress fixture clarification (candidate)
 Replace illustrative 2,000 resumable drafts with at most 20 in one active 20-intent session; 1,980 become terminal skipped/unconfirmed intents subject to exact lifecycle semantics. 85,000 complete +8,000 partial +6,980 nonactual +20 draft =100,000 intents; 93,000 actual-bearing +15,000 revisions =108,000. Validate fixture invariants and explicit skipped-row policy before generation. If requirement interpreted as 100k actual-bearing, add separate workload; no scope reduction. RC17/19 and TF14 open. No dataset generated.
+
+
+2026-12-01: [FV06 reconciliation](../feasibility/FV06_PERFORMANCE_RESOURCE_FEASIBILITY_REVIEW.md) clarifies both100k workload interpretations, candidate roster packing, PB10/11 timing and whole-app resource accounting. All PB01–15/B01–10 targets unchanged; no fixture, index or runtime measurement adopted. Earlier 2000 draft distribution historical; exact legal retention still open.

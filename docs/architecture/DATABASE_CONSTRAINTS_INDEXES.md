@@ -80,3 +80,6 @@ Targeted docs review, not native source audit or version pin.
 
 
 2026-12-01: [candidate reconciliation](../feasibility/DATABASE_NATIVE_FEASIBILITY_DESK_REVIEW.md) flags IX08 stable profile/week and IX24 exact profile identity conflicts and exact-one current checks; existing index definitions historical proposals, no physical DDL adopted.
+
+
+2026-12-01: [FV06 review](../feasibility/FV06_PERFORMANCE_RESOURCE_FEASIBILITY_REVIEW.md) proposes compare IX13 ordering/partial index and actual query plans/selectivity/write cost, no DDL or index selection. IX08/24 and exact FK/ownership remain open.

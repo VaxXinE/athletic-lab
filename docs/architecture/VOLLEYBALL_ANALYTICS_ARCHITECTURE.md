@@ -16,3 +16,6 @@ Storage refinement candidate: optional manual jump measurement under M06 (UC34),
 
 
 2026-12-01: TF13 reconciles sport metrics and optional manual jump context; no automatic progression authority or validated threshold. [Review](../feasibility/EG02_TF13_METRIC_ORACLE_RECONCILIATION.md)
+
+
+2026-12-01: [FV06 review](../feasibility/FV06_PERFORMANCE_RESOURCE_FEASIBILITY_REVIEW.md) preserves MET21–29 exact units/coverage and observed vs estimated/unknown, bounded indexed access and no chart authority. No measured performance or independent sign-off.
