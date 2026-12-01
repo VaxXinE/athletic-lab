@@ -1,0 +1,25 @@
+# Unresolved technical decisions and freeze boundaries
+All OPEN. Owner direction approvals do not freeze details. Priority labels design blockers, not vulnerabilities. Gate FZ before applicable production implementation, PIL before real data, REL before stable. No executable activity authorized now.
+| ID | Decision / conflict | Candidate / required evidence | Owner role | Dependency | Gate |
+|---|---|---|---|---|---|
+| TF01 | Actual devices/OS/Mac/build route | FS-01 private capability, patch and cost review | Owner/architect | none | FZ |
+| TF02 | Flutter/Dart/native build versions | DA01–09 pinned source, ABI/16KiB, licenses and build compatibility | Architect | TF01 | FZ |
+| TF03 | Encrypted provider ADR-006 | SQLCipher vs sqlite3mc, actual source/patch, key/wrong key/sidecars/WAL FULL | Data/security | TF02 | FZ |
+| TF04 | Native key hierarchy and auth | Scoped proof, credential fallback/OS lock, separate DEK and metadata key | Security | TF01–03 | FZ/PIL |
+| TF05 | Durable control and barrier format | Exact record/chain/slot/metadata and reset cleanup, fault evidence | Data/native | TF03/04 | FZ/PIL |
+| TF06 | Physical schema and enums | 40 table candidate, ID/FK/constraints/typed unions/checked bounds, draft seq/intent | Data/domain | TF03/07 | FZ |
+| TF07 | Domain DD-01–10 | Freshness/comparability, RIR bounds, batch mixed changes, review reset, deload rounding/phase | Domain/qualified reviewer | product policy | FZ/PIL |
+| TF08 | Backup wire | 64-byte candidate header, 35 collection allowlist, nested registry/UTF-8/limits, local fields excluded | Data/security | TF06/07 | FZ |
+| TF09 | Crypto interoperability | CV-009 independent vectors, both native libs, bounded KDF/AEAD resource and no downgrade | Security | TF02/08 | FZ/PIL |
+| TF10 | State/navigation library | Scoped lifecycle proof, protected onboarding/draft recovery, package pin | App/native | TF02/04/06 | FZ |
+| TF11 | Catalog/taxonomy/manifest | 79 mapping candidates, concrete profiles, reviewed roles/rights, precise schema and bounds | Content reviewer | TF07/06 | FZ/PIL |
+| TF12 | Optional measurement/PR/CSV/editor | Explicit Should decisions, storage/payload review; no core removal | Owner | TF06/08/11 | FZ |
+| TF13 | Mathematical metric oracle | Independently verify 29 metrics, adherence pending and unknown, exact rounding | QA/domain | TF07/11 | FZ |
+| TF14 | Stress dataset and performance | valid lifecycle fixture, 100k workload interpretation, query indexes/memory/PB evidence | QA/architect | TF03/06/08/13 | FZ/REL |
+| TF15 | Repository safeguards and CI | Actual settings/privilege review, owner-approved workflow/runner and secret boundary | Maintainer | TF01/02 | FZ |
+| TF16 | Security test standard | Exact immutable MASTG revision/profile/status and internal oracles, independent reviewer | Security QA | TF04/09 | PIL/REL |
+| TF17 | Code license/media/legal | Owner explicit license/rights/privacy review, no assumed open source | Owner/rights | TF11 | PIL/REL |
+| TF18 | Android/iOS identity and signing | APK/Ad Hoc actual route, stable IDs, expiry/renewal, owner custody | Release | TF01/02/15 | REL |
+| TF19 | R17 semantic trace | Review 259 ARQ, 20 RF, 164 product IDs, 116 rules, priority/coverage and implementation mappings | Product/QA | all relevant | FZ |
+| TF20 | Reviewer and maintenance capacity | Independent professional/security reviewer, owner cost and support/incident ownership | Owner | none | PIL/REL |
+Freeze only affected contracts once evidence and review recorded; no global stack freeze until all applicable FZ decisions resolved. Do not use code to settle open safety policies without explicit approval; no real data in synthetic spikes. References rechecked 2026-12-01: [SQLite WAL](https://www.sqlite.org/wal.html), [MASTG tests](https://mas.owasp.org/MASTG/tests/), [Android verification](https://developer.android.com/developer-verification). No current version pinned, no device evidence.

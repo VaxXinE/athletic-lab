@@ -33,3 +33,5 @@ Phase V: RF-009 UX and cross-domain application portions refined in APPLICATION_
 Phase VI: content, metrics and performance portions refined in CONTENT_ANALYTICS_REQUIREMENTS.md (ARQ-168–ARQ-209). Remaining release/NFR and final coverage review open; R17 remains open.
 
 Phase VII: release, testing, security and NFR verification portions refined in RELEASE_VERIFICATION_REQUIREMENTS.md (ARQ-210–ARQ-249). R17 remains open until Phase VIII group-level reconciliation and review; no original individual IDs reconstructed.
+
+Phase VIII: [master atomic trace](MASTER_ATOMIC_TRACEABILITY_MATRIX.md), ARQ-250–259 added, 259 derived requirements across all 20 RF groups with 950 cumulative planned checks. R17 remains open pending semantic coverage/priority and owner/QA review; no individual legacy reconstruction or test execution.

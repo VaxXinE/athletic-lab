@@ -1,5 +1,5 @@
-# Phase VII — testing architecture (design draft, 2026-12-01)
-ARD-006 approved by owner as Phase VI design baseline; exercise content review, taxonomy, manifest schema, media rights, math verification, physical schema and performance budgets remain reviewable. ARD-007 proposed Evidence-Gated Quality & Secure Release Architecture. Source 77de06ace1df46ce9df94b06c214143a3c5d67e8. DC-001–008 and ARD-001–006 binding. No executable spike, code, workflow, CI run, build, installation, keys, artifact, or software test executed. This is a plan, not verification of app behavior.
+# Phase VII — testing architecture (approved design baseline, 2026-12-01)
+ARD-006 approved by owner as Phase VI design baseline; exercise content review, taxonomy, manifest schema, media rights, math verification, physical schema and performance budgets remain reviewable. ARD-007 approved 2026-12-01: Evidence-Gated Quality & Secure Release Architecture direction; technical refinements subject to review. Source 77de06ace1df46ce9df94b06c214143a3c5d67e8. DC-001–008 and ARD-001–007 binding. No executable spike, code, workflow, CI run, build, installation, keys, artifact, or software test executed. This is a plan, not verification of app behavior.
 ## Verification model
 | Layer | Subject and oracle | Tools candidate / boundary |
 |---|---|---|

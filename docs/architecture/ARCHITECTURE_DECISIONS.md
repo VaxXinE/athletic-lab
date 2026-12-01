@@ -25,4 +25,6 @@ Phase V: [application decisions](APPLICATION_DECISION_REGISTER.md), ARD-005 appr
 
 Phase VI: [content/analytics decisions](CONTENT_ANALYTICS_DECISIONS.md), ARD-006 approved 2026-12-01; exercise review, taxonomy, manifest, media rights, math, schema and budgets subject to review. Distinct from ADR-006 encryption provider, which remains open. No implementation/spike.
 
-Phase VII: [release architecture decisions](RELEASE_ARCHITECTURE_DECISIONS.md), ARD-007 proposed. No CI/build/spike or implementation authorization.
+Phase VII: [release architecture decisions](RELEASE_ARCHITECTURE_DECISIONS.md), ARD-007 approved 2026-12-01; technical details remain subject to review. No CI/build/spike or implementation authorization.
+
+Phase VIII: [consolidated register](FINAL_ADR_REGISTER.md), ARD-008 proposed conditional design sign-off; no executable permission.
