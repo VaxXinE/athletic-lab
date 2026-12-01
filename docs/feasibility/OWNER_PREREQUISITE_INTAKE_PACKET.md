@@ -1,0 +1,15 @@
+# Owner prerequisite intake — private coarse facts only
+2026-12-01; EA-READ approved, no diagnostics or device access, no spend. This public document is an empty intake and assessment rubric, not a user inventory. Actual values not supplied; all unknown. User may reply privately in chat, omit unknown fields; do not publish identifying details or actual model/host facts without explicit consent. No serial/IMEI/UDID, credentials, PIN, keys, backups, screenshots of account details, raw paths, medical/workout facts. Never ask to disable protection or change settings.
+| Intake item | Current | Candidate readiness assessment |
+|---|---|---|
+| Android model/OS/patch month if known | unknown | compare candidate min API31, arm64 and patch support; actual 4/16KiB proof later; no command |
+| iPhone model/iOS if owned | unknown | compare candidate iOS18+, arm64 and credential support; actual physical validation later |
+| Development laptop/PC OS, CPU architecture, RAM, free storage | unknown | practical 16GB/100GB free planning recommendation, not official min or verified capacity; 32GB helpful |
+| Mac access: own/borrow/trusted shared/none | unknown | compatible Mac/Xcode needed for native iOS; host OS/model category, not serial; no purchase recommendation without evidence |
+| Spare synthetic lab devices / minimum+current physical classes | unknown | Android second OEM and min/current iOS classes, lower-memory candidate, 16KiB actual evidence later; personal device not automatically lab |
+| Intended distribution route | unknown | personal Android signed APK and iOS Personal Team/Ad Hoc candidate; eligibility and expiry/renewal official recheck when known; no registration or signing |
+| Apple developer membership yes/no/unknown | unknown | coarse only, no account identity/credential |
+| Available time and cost ceiling | unknown | zero spend authorized; no procurement or quote request; distinguish estimate from actual approval |
+| Qualified domain / independent QA / security / rights reviewer availability | unknown | availability only; no names or contact details needed, no engagement authorized |
+| Repository owner policy / source license | unknown | sanitized policy confirmation and separate license decision, no admin change |
+FE001/004 blocked; FE002/003 partial; no environmental suitability determination possible. No device inference from location/client/account. Android-first planning may continue but cross-platform Must cannot be waived. If no Mac, document blocker and consider trusted borrowed/remote option later only with explicit authorization; don't assume fees. Next after intake: assess exact OS/host/device/route compatibility using official current sources, publish only consented coarse pass/partial/unknown and blocker status. A statement of available budget is not permission to spend. No diagnostic scripts, install, account, CI, build, signing, freeze.

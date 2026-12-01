@@ -18,3 +18,6 @@ Official Flutter3.50 deployment support Android24–37 / iOS15–27, iOS CI test
 2026-12-01 GitHub rulesets API returned []; branch protection API returned 403 (integration not authorized to read). Cannot conclude no branch protection, MFA, secret scanning or permission settings. Owner-provided sanitized confirmation or explicitly granted read-only evidence needed; no admin changes.
 ## Intake (private/coarse, no secrets)
 Owner may provide Android model/OS and patch month if known, iPhone model/OS, PC/laptop OS/CPU architecture/RAM/free storage, Mac access (own/borrow/none/unknown), spare test devices, current Apple developer membership yes/no, budget ceiling and reviewers available/unknown. No serial/IMEI/UDID, credentials, PIN, keys or actual backup. Record only coarse capability status in public repo after owner consent; no real private profile. If no Mac, consider borrowed trusted Mac or approved remote route later; no cloud procurement now. FV01 FE001/004 blocked, FE002/003 partial. 
+
+
+[Private coarse intake packet](OWNER_PREREQUISITE_INTAKE_PACKET.md) prepared; all actual facts still unknown. FE001/004 blocked, FE002/003 partial; no procurement, diagnostic or device validation.

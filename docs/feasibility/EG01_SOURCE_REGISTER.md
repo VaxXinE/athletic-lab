@@ -21,3 +21,6 @@ Primary sources and exact tagged file references; not exhaustive external link o
 | ER17 | [local_auth](https://pub.dev/packages/local_auth), [file_selector](https://pub.dev/packages/file_selector), [drift_dev](https://pub.dev/packages/drift_dev), [build_runner](https://pub.dev/packages/build_runner/versions) | candidate plugin/dev package versions; full source deferred |
 | ER18 | [RFC9106](https://www.rfc-editor.org/rfc/rfc9106.html), [RFC8439](https://www.rfc-editor.org/rfc/rfc8439.html), [MASTG catalog](https://mas.owasp.org/MASTG/tests/) | baseline reference, immutable MASTG revision still open |
 | ER19 | [GitHub rulesets API](https://api.github.com/repos/VaxXinE/athletic-lab/rulesets) | [] returned; branch protection API 403; actual settings not established |
+
+
+[Controlled readiness source delta](EG01_CONTROLLED_READINESS_SOURCE_REVIEW.md) adds precise tag/blob refs and vendor advisory recheck; no binary verification.

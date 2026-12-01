@@ -40,3 +40,6 @@ Exact observed versions are candidates; latest tags may change. No resolver run,
 | flutter/packages go_router-v18.1.5 | fe573ec21fea7002da893964bec02025f7535c23 | 2026-11-30 |
 | dint-dev/cryptography cryptography-v2.9.0 | 87f42fad6f7f120feb8e47854164016ceac3dfd0 | 2025-11-21 |
 Release activity is a maintenance signal, not maintainer vetting, independent audit or security warranty. PointyCastle last observed package 4.0.0 (older release), no inference of abandonment. Resolve exact tags and publisher archive/source correspondence, hashes, NOTICE and full transitive licenses for all rows before trial. No project source license selected.
+
+
+2026-12-01: five additional exact candidate tag manifests (CVM11/12/17/21/22) located; [source delta](EG01_CONTROLLED_READINESS_SOURCE_REVIEW.md) records commit/blob identities and constraint overlap. No archive identity, resolved graph or pin approval.
