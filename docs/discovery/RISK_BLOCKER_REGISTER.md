@@ -1,5 +1,5 @@
 # Integrated risk & blocker register — v0.8
-Design risks, not observed software vulnerabilities. All open/planned; severity C critical, H high, M medium; role assignments proposed, actual named reviewers/owner availability not verified. See TH-001–020 for security-specific threats (all retained). Gate stages A architecture decision, I before real-data implementation/pilot as specified, R stable release, D Discovery sign-off. Closure requires evidence, not elapsed time. No waiver of safety, integrity or privacy.
+Design risks, not observed software vulnerabilities. All open/planned except R22 closed by owner approval 2026-12-01; severity C critical, H high, M medium; role assignments proposed, actual named reviewers/owner availability not verified. See TH-001–020 for security-specific threats (all retained). Gate stages A architecture decision, I before real-data implementation/pilot as specified, R stable release, D Discovery sign-off. Closure requires evidence, not elapsed time. No waiver of safety, integrity or privacy.
 
 | ID | Risk / blocker | Initial | Owner role | Needed by | Control / closure evidence |
 |---|---|---|---|---|---|
@@ -24,9 +24,9 @@ Design risks, not observed software vulnerabilities. All open/planned; severity 
 | R19 | Independent professional/security reviewers not assigned | H | Owner | Before real pilot/R | confirm qualified independent reviewers and scope |
 | R20 | Scope/cost/effort overrun | M | Owner + architect | A | staged feasibility and revised estimate, no unauthorized spend |
 | R21 | Offline app cannot learn new vulnerabilities automatically | H | Security/release engineer | R | explicit MASVS-CODE-2 gap and review, manual signed update, accepted residual only if release gate satisfied |
-| R22 | Final approval absent | H | Product owner | D | DC-008 explicit sign-off, no architecture until separate authorization |
+| R22 | Final approval absent (CLOSED 2026-12-01) | H | Product owner | D | DC-008 explicit sign-off and architecture design authorization recorded |
 | R23 | Evidence claim or source access incomplete | H | Content/security reviewer | Before applicable implementation decision/R | full-text/native primary source review per evidence audit |
 | R24 | Sensitive step-up no-credential recovery usability | H | Architect + security reviewer | A/I | test credential setup and safe recovery, no fake auth or destructive fallback |
 | R25 | Maintenance/incident channel not staffed | M | Owner/maintainer | R | support ownership and renewal/sunset plan; no promised SLA |
 
-DC-008 approval may close R22 only; it cannot close other risks. A-stage open feasibility issues are architecture tasks, not authorization to build. I/R risks block real-data use and release until relevant gates. No actual private device/equipment/health values in this public file.
+DC-008 approval closes R22 only; other risks remain open. A-stage open feasibility issues are architecture tasks, not authorization to build. I/R risks block real-data use and release until relevant gates. No actual private device/equipment/health values in this public file.

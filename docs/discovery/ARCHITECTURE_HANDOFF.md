@@ -1,5 +1,5 @@
 # Architecture handoff — v0.8 (brief only)
-No System Architecture started. No ADR selected, physical schema, API/interface design, repo scaffolding, code, spike, dependency installation, build or admin action. Requires DC-008 and explicit subsequent authorization. Use MASTER_PRD.md, source registers, trace matrix, rule crosswalk, risks and evidence audit as input.
+DC-008 approved and architecture design explicitly authorized 2026-12-01. See ../architecture/FOUNDATION.md; this is the historical handoff brief. No ADR selected, physical schema, API/interface design, repo scaffolding, code, spike, dependency installation, build or admin action. DC-008 and design authorization satisfied; executable feasibility spikes and implementation still require later permission. Use MASTER_PRD.md, source registers, trace matrix, rule crosswalk, risks and evidence audit as input.
 
 | Workstream | Questions and required later deliverables |
 |---|---|

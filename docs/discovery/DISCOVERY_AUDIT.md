@@ -23,7 +23,7 @@ Baseline commit df6b1316d91770d920fcca67bdbb4574df092709, 37 files. Repository c
 | A17 | Historical 361 tests lacking cross-domain cases/legacy links | 28 added, 389 planned, 164/164 detailed links and 20 grouped traces; not test adequacy proof |
 | A18 | Source access scope and claims | Evidence audit labels full abstract vs indexed metadata, full individual review pending |
 | A19 | Rule IDs in prose/shorthand | Stable crosswalk for 116 later rules; no renumbering |
-| A20 | Scope approval vs final exit | DC-007 approved; DC-008 explicitly pending, no architecture started |
+| A20 | Scope approval vs final exit | Historical audit finding: DC-007 approved; DC-008 pending at audit; now closed by owner approval |
 
 ## Candidate seed mapping (not release approved)
 | Slot | Candidate variant IDs |
@@ -45,6 +45,6 @@ This is preliminary identity crosswalk, not verified exact variant versions/righ
 | D04 Rules/evidence/risk register | Met in documentation | 116 crosswalk, evidence audit and 25 risks |
 | D05 Planned QA and release gates | Met in documentation | 389 planned, G01–10 all unverified |
 | D06 Handoff and unresolved ownership | Met in documentation | handoff, proposed role assignments; actual reviewers open |
-| D07 Final product owner sign-off | Pending | DC-008 |
-| D08 Explicit permission to enter architecture | Pending separate instruction | no design execution authorized |
-Discovery document package ready for owner review, conditional handoff only. Open feasibility/content/security risks remain; no architecture or implementation until authorized. No claim that all legacy IDs individually trace or that release gates passed.
+| D07 Final product owner sign-off | Met 2026-12-01 | DC-008 approved |
+| D08 Explicit permission to enter architecture | Met 2026-12-01 | Owner authorized architecture design only |
+Discovery document package approved as final baseline; conditional handoff to architecture design only. Open feasibility/content/security risks remain; architecture design authorized; implementation and executable feasibility experiments not authorized. No claim that all legacy IDs individually trace or that release gates passed.

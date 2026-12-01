@@ -1,4 +1,4 @@
-# Decision register — baselines v0.2.1–v0.7 + v0.8 exit proposal
+# Decision register — baselines v0.2.1–v0.8 approved
 
 | ID | Decision | Status |
 |---|---|---|
@@ -15,9 +15,9 @@
 | DC-005 | Durable local data, encrypted manual portable backup, reminders and protected maintenance rollback (B) | Approved 2026-12-01 |
 | DC-006 | Balanced Local Security: encrypted persistence, optional native app lock, sensitive step-up, zero runtime networking, secure supply chain (B) | Approved 2026-12-01 |
 | DC-007 | Personal-First, Production-Grade: core parity Android/iOS, personal distribution, mandatory gates, optional store launch (B) | Approved 2026-12-01 |
-| DC-008 | Master PRD v0.8 and conditional Discovery exit; acknowledge open risks and handoff, no architecture execution until separately authorized | Proposed; owner sign-off pending |
+| DC-008 | Master PRD v0.8 final Discovery baseline and conditional exit; open risks retained; explicit architecture design authorization granted | Approved 2026-12-01 |
 | UX | Indonesian UI; international exercise names; proposed dark athletic style and five tabs | Proposed |
 | Distribution | Android release APK; iOS route, signing and device support pending | Open |
 | License | Public visibility only; select license separately | Open |
 
-Use stable decision IDs; reconcile ADR numbering across prior drafts rather than silently reassigning meanings. Final ADR registry will be created during architecture. Approved decisions may only change explicitly. New requirements should be traced to tests; numerical policy changes must be versioned. Do not commit private profile or actual training records.
+Use stable decision IDs; reconcile ADR numbering across prior drafts rather than silently reassigning meanings. Initial proposed ADR register: ../architecture/ARCHITECTURE_DECISIONS.md. No implementation authorized. Approved decisions may only change explicitly. New requirements should be traced to tests; numerical policy changes must be versioned. Do not commit private profile or actual training records.

@@ -2,9 +2,18 @@
 
 Personal Adaptive Fitness & Volleyball Training — Android and iOS.
 
-Status: Discovery, baselines v0.2.1–v0.7 (DC-001–007 approved); Master PRD v0.8 reconciled candidate, DC-008 sign-off pending. Documentation only; no app implementation, build, or test execution yet.
+Status: System Architecture Phase I design; Master PRD v0.8 final Discovery baseline, DC-001–008 approved. Documentation only; no app implementation, build, or test execution yet.
 
 Athletic Lab is a local-only workout system with offline exercise guidance, equipment-aware logging and adaptive recommendations under user control. No server, online account, telemetry, advertising, cloud AI or automatic cloud sync.
+
+## Architecture documentation
+- [Architecture foundation](docs/architecture/FOUNDATION.md)
+- [ADR register](docs/architecture/ARCHITECTURE_DECISIONS.md)
+- [Technology feasibility](docs/architecture/TECHNOLOGY_FEASIBILITY.md)
+- [Component contracts](docs/architecture/COMPONENT_CONTRACTS.md)
+- [Legacy refinement plan](docs/architecture/REQUIREMENT_REFINEMENT_PLAN.md)
+- [Architecture roadmap](docs/architecture/ROADMAP.md)
+- [Architecture acceptance plan](docs/qa/ARCHITECTURE_FOUNDATION_ACCEPTANCE.md)
 
 ## Documentation
 - [Master PRD v0.8](docs/discovery/MASTER_PRD.md)
@@ -45,7 +54,7 @@ Athletic Lab is a local-only workout system with offline exercise guidance, equi
 - [Acceptance test plan](docs/qa/ACCEPTANCE_TESTS.md)
 - [Roadmap and contribution workflow](docs/ROADMAP.md)
 
-Approved product decisions are binding. Approved program/media policies are discovery baselines; content and safety validation and technical choices remain subject to release gates. The test plan lists 389 planned scenarios, not results; 164 detailed requirements and 20 legacy grouped ranges traced. System Architecture not started; explicit DC-008 and subsequent authorization required.
+Approved product decisions are binding. Approved program/media policies are discovery baselines; content and safety validation and technical choices remain subject to release gates. The test plan lists 389 planned scenarios, not results; 164 detailed requirements and 20 legacy grouped ranges traced. DC-008 approved and architecture design explicitly authorized. Phase I proposed direction, no implementation or feasibility experiments executed.
 
 ## Public repository privacy
 Never commit real athlete profiles, body measurements, injury/recovery records, workout logs, backups, credentials or signing material. Use synthetic test data. App user data must remain in app-private storage. Review staged diffs before committing; .gitignore is defense in depth, not a guarantee.
