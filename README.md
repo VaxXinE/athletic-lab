@@ -2,9 +2,16 @@
 
 Personal Adaptive Fitness & Volleyball Training — Android and iOS.
 
-Status: EG01 read-only feasibility review (partial; no executable authority); Master PRD v0.8 final Discovery baseline, DC-001–008 approved. Documentation only; no app implementation, build, or test execution yet.
+Status: Controlled Parallel Feasibility — EG01/EG02 partial; EA-READ and EA-CONTRACT approved; no executable authority; Master PRD v0.8 final Discovery baseline, DC-001–008 approved. Documentation only; no app implementation, build, or test execution yet.
 
 Athletic Lab is a local-only workout system with offline exercise guidance, equipment-aware logging and adaptive recommendations under user control. No server, online account, telemetry, advertising, cloud AI or automatic cloud sync.
+
+## EG02 design-contract review (candidate only)
+- [EG02 DESIGN CONTRACT REVIEW](docs/feasibility/EG02_DESIGN_CONTRACT_REVIEW.md)
+- [EG02 NESTED WIRE REVIEW](docs/feasibility/EG02_NESTED_WIRE_REVIEW.md)
+- [EG02 METRIC ORACLES](docs/feasibility/EG02_METRIC_ORACLES.md)
+- [EG02 R17 SCREENING](docs/feasibility/EG02_R17_SCREENING.md)
+- [EG01 READ ONLY FOLLOWUP](docs/feasibility/EG01_READ_ONLY_FOLLOWUP.md)
 
 ## EG01 read-only review
 - [EG01 READ ONLY REVIEW](docs/feasibility/EG01_READ_ONLY_REVIEW.md)

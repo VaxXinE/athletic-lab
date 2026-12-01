@@ -21,4 +21,6 @@ No personal workout or medical facts, backup, keys, UDID, serial, account detail
 ## Deliverables
 [prerequisites](PREREQUISITE_CHECKLIST.md), [experiment specifications](EXPERIMENT_SPECIFICATIONS.md), [admission](DEPENDENCY_ADMISSION_PLAN.md), [contract and freeze mapping](FREEZE_EVIDENCE_MATRIX.md), [evidence templates](EVIDENCE_TEMPLATES.md), [cost model](COST_AND_RESOURCE_PLAN.md), [authorization register](EXECUTION_AUTHORIZATION_REGISTER.md). Review and update before any authorized run.
 
-[EG01 read-only review](EG01_READ_ONLY_REVIEW.md): EA-READ approved, partial evidence, 14 open blockers. EG02 and subsequent executable permissions not granted.
+[EG01 read-only review](EG01_READ_ONLY_REVIEW.md): EA-READ approved, partial evidence, 14 open blockers. EA-CONTRACT now explicitly approved for EG02 design-contract review in parallel with EA-READ; no subsequent executable permissions granted.
+
+[EG02 candidate review](EG02_DESIGN_CONTRACT_REVIEW.md) and [EG01 follow-up](EG01_READ_ONLY_FOLLOWUP.md) record option B and partial evidence. EG01/02 exit not passed; TF01–20 and R17 open. No executable work.

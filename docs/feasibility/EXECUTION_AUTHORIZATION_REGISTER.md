@@ -4,7 +4,7 @@ ARD-008 approved 2026-12-01: Master System Architecture Specification v1.0 appro
 |---|---|---|---|
 | EA-DOC | design sign-off and readiness docs | approved | documentation only |
 | EA-READ | FV01/02 private capability and read-only source review | approved 2026-12-01 | partial read-only review; no executable run |
-| EA-CONTRACT | EG02 domain/trace/schema/wire candidate review | proposed, separate review | not started |
+| EA-CONTRACT | EG02 domain/trace/schema/wire/metric/scope candidate review | explicitly approved 2026-12-01 (option B) | partial documentation review; no executable run |
 | EA-HOST | synthetic host harness/approved dependency trial | not authorized | not run |
 | EA-NATIVE | synthetic native test build/install incl development provisioning | not authorized | not run |
 | EA-OPT | optimized or release-mode synthetic test artifact | not authorized; explicit build mode required | not run |
@@ -12,6 +12,8 @@ ARD-008 approved 2026-12-01: Master System Architecture Specification v1.0 appro
 | EA-CI | workflow creation/execution or repo settings change | not authorized | not run |
 | EA-IMPLEMENT | production code/UI implementation | not authorized | not started |
 | EA-RELEASE | production release build/signing/distribution | not authorized | not run |
-EA-DOC is not authorization for any other scope. Approved scope EA-READ only: read-only inventory and upstream source review, no code/build/download executable/install/CI/account/purchase. Actual owner device facts may be shared privately in coarse form; no credential/identifier. After evidence return decision options and request next bounded permission. No background or scheduled work. Every later approval records permitted actions and exclusions, budget, host/device, time/stop condition and evidence; approval never inferred from "continue" where scope uncertain. 
+EA-DOC is not authorization for any other scope. Approved EA-READ scope: read-only inventory and upstream source review, no code/build/download executable/install/CI/account/purchase. Actual owner device facts may be shared privately in coarse form; no credential/identifier. After evidence return decision options and request next bounded permission. No background or scheduled work. Every later approval records permitted actions and exclusions, budget, host/device, time/stop condition and evidence; approval never inferred from "continue" where scope uncertain. 
 
 EG01 read-only review documented in EG01_READ_ONLY_REVIEW.md. No scope expansion; all other authorization states retained.
+
+Owner chose B — Controlled Parallel Feasibility on 2026-12-01. EA-CONTRACT approved for EG02 design-contract review in parallel with EA-READ, documentation and non-destructive push only. See [EG02 review](EG02_DESIGN_CONTRACT_REVIEW.md). No executable experiment, dependency install/resolution, app/UI code, CI, build, signing, spend, account/admin change or technical freeze. Both gates partial; no further scope expanded. Individual candidate decisions remain unapproved.

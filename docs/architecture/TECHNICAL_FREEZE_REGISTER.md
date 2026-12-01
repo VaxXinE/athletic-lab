@@ -27,3 +27,5 @@ Freeze only affected contracts once evidence and review recorded; no global stac
 ARD-008 approved design direction 2026-12-01; all 20 TF entries remain open. [Freeze evidence matrix](../feasibility/FREEZE_EVIDENCE_MATRIX.md) maps scoped experiment evidence and release retests. No freeze closure or executable permission.
 
 EG01 read-only review approved and partial 2026-12-01. [14 planning blockers](../feasibility/EG01_BLOCKER_REGISTER.md); all TF01–20 remain open. No freeze decision, trial permission or implementation.
+
+Controlled Parallel Feasibility option B approved 2026-12-01: EA-CONTRACT for EG02 and existing EA-READ for EG01 only. [Design contract review](../feasibility/EG02_DESIGN_CONTRACT_REVIEW.md) records candidate refinements and six open findings; all TF01–20 and R17 remain open. No technical freeze or executable authority.
