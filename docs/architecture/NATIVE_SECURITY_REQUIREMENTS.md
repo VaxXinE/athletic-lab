@@ -1,5 +1,5 @@
 # Atomic Phase IV security requirements — proposed
-Derived IDs, not reconstruction of old individual ranges. RF-010/011/012/013/014 security portions; RF-009 and remaining UX/NFR/integration details open. R17 open. ARD-003 unapproved; ARD-004 proposed. All prior requirements preserved.
+Derived IDs, not reconstruction of old individual ranges. RF-010/011/012/013/014 security portions; RF-009 and remaining UX/NFR/integration details open. R17 open. ARD-003/004 approved design baselines; derived requirements and technical contracts subject to review. All prior requirements preserved.
 | ID | Package | Source | Requirement | Priority | Planned oracle |
 |---|---|---|---|---|---|
 | ARQ-094 | RF-013 | SP-001/006; AF-009 | Prove encrypted provider and ancillary files | Must | SAT-001, SAT-029 |
@@ -22,7 +22,7 @@ Derived IDs, not reconstruction of old individual ranges. RF-010/011/012/013/014
 | ARQ-111 | RF-012 | DL-023/024/034 | Portable replacement preserves history, invalidates approvals | Must | SAT-018, SAT-048 |
 | ARQ-112 | RF-011 | DL-022/032; SP-027 | Recoverable exclusive generation switch | Must | SAT-019, SAT-049, SAT-050 |
 | ARQ-113 | RF-011 | DL-014/015; SP-036 | Independent deletion/reset barrier | Must | SAT-020, SAT-051, SAT-052, SAT-053 |
-| ARQ-114 | RF-011 | DL-016; ARQ-074 | Deleted safety or dose evidence held unknown | Must | SAT-021, SAT-054 |
+| ARQ-114 | RF-011 | DL-016; ARQ-069/073/074 | Deleted safety or dose evidence held unknown | Must | SAT-021, SAT-054 |
 | ARQ-115 | RF-013 | SP-017/018 | Narrow native entrypoints and document grants | Must | SAT-022, SAT-055 |
 | ARQ-116 | RF-013 | SP-003/035 | No private data in logs/control records | Must | SAT-023, SAT-056 |
 | ARQ-117 | RF-014 | SP-028; DL-029 | Measured resource cap on both devices | Must | SAT-024, SAT-057 |

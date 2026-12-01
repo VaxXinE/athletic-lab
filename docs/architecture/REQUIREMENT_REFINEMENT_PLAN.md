@@ -27,3 +27,5 @@ Acceptance for R17: every group decomposed to unambiguous behavior, crosswalk re
 Phase III: persistence portions RF-008/011/012/013/014 refined in PERSISTENCE_REQUIREMENTS.md (ARQ-058–093). RF-009/010 and remaining native/security/UX/NFR/cross-domain refinement open; no individual legacy ID reconstruction. R17 remains open.
 
 Phase IV: security portions RF-010/011/012/013/014 refined in NATIVE_SECURITY_REQUIREMENTS.md (ARQ-094–121); RF-009 and remaining cross-domain/NFR/UX details open. R17 remains open.
+
+Phase V: RF-009 UX and cross-domain application portions refined in APPLICATION_REQUIREMENTS.md (ARQ-122–ARQ-167). Remaining content/analytics/performance/release and final grouped coverage review open; R17 remains open.

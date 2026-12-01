@@ -1,5 +1,5 @@
 # System Architecture roadmap
-Design only; implementation and executable feasibility spikes not authorized. Phase I direction approved (ARD-001), Phase II approved (ARD-002); Phase III persistence design drafted (ARD-003 pending); Phase IV draft using Phase III as working assumption; sequencing proposed.
+Design only; implementation and executable feasibility spikes not authorized. Phase I direction approved (ARD-001), Phase II approved (ARD-002); Phase III and IV approved design baselines (ARD-003/004); Phase V application state design drafted (ARD-005 proposed); sequencing proposed.
 | Phase | Scope | Exit deliverables |
 |---|---|---|
 | I | Foundation and technology strategy | Context/component model, proposed ADRs, feasibility plan, boundaries, AF trace |
@@ -10,4 +10,4 @@ Design only; implementation and executable feasibility spikes not authorized. Ph
 | VI | Content/analytics/performance | Reviewed manifest pipeline, metrics/query design, memory/time/size measurement plan |
 | VII | QA/build/release | Executable test design (not executed), OS matrix, dependency admission, CI/signing and release plan |
 | VIII | Review and architecture sign-off | Reconciled ADRs, risk/requirement trace, feasibility evidence if separately authorized, owner gate before implementation |
-ARD-001 B approved 2026-12-01; dependencies and provider remain open. ARD-002 approved 2026-12-01 (DD refinements pending); ARD-003 proposed persistence design, Phase IV native security/backup design continuation authorized, ARD-003 approval not inferred; ARD-004 proposed, Phase V after owner review. No executable spike or implementation.
+ARD-001 B approved 2026-12-01; dependencies and provider remain open. ARD-002 approved 2026-12-01 (DD refinements pending); ARD-003/004 explicitly approved 2026-12-01 with technical freeze pending; Phase V authorized and drafted, ARD-005 proposed; Phase VI after owner review. No executable spike or implementation.

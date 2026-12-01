@@ -38,3 +38,5 @@
 | ARQ-091 | RF-011 | ARQ-056; AF-014 | Delete/correct invalidates derived cache and future approvals | Must | DBT-034, DBT-069 |
 | ARQ-092 | RF-011 | AF-006; DL-006 | Generation-scoped operation identity and intent binding | Must | DBT-035, DBT-070, DBT-071 |
 | ARQ-093 | RF-011 | DL-004; TD-010 | Calendar week and rolling window distinct | Must | DBT-036, DBT-072 |
+
+ARD-003 approved 2026-12-01 as persistence design baseline; physical schema/provider/dependencies subject to review.

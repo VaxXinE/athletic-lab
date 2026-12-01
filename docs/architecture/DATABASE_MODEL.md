@@ -1,5 +1,5 @@
 # Database, persistence & migration architecture — Phase III (design only, 2026-12-01)
-ARD-002 approved by owner; Phase II design baseline, DD-01–10 remain subject to review. ARD-003 proposed revision-based relational persistence, single coordinated writer and protected generations. DC-001–008, DL/DBR/SP and Master PRD v0.8 binding. Input commit 5041473a8c6d524c08944d6ad20c28e56611c993. No SQL executed, physical DB, generated Drift schema, migration script, package install or spike. Physical design is a candidate contract, not provider-verified.
+ARD-002 approved by owner; Phase II design baseline, DD-01–10 remain subject to review. ARD-003 approved 2026-12-01: revision-based relational persistence, single coordinated writer and protected generations. DC-001–008, DL/DBR/SP and Master PRD v0.8 binding. Input commit 5041473a8c6d524c08944d6ad20c28e56611c993. No SQL executed, physical DB, generated Drift schema, migration script, package install or spike. Physical design is a candidate contract, not provider-verified.
 
 ## Alternatives and choice
 | Option | Fit | Decision rationale |
