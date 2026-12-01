@@ -27,7 +27,7 @@ Review date 2026-12-01. Targeted narrative review via web search of PubMed, jour
 | E22 | [Professional volleyball RPE review 2023](https://pubmed.ncbi.nlm.nih.gov/37229414/) | Standardized perceived-intensity reporting useful. | Professional samples not directly transferable to recreational users. |
 
 Policy evidence codes:
-- E-P01 conservative authority, D2, RIR, 10% cap, phase/deload/plateau triggers and aggregate caps; rationale risk management and testability, not validated thresholds. Owner approval pending for numeric details.
+- E-P01 conservative authority, D2, RIR, 10% cap, phase/deload/plateau triggers and aggregate caps; rationale risk management and testability, not validated thresholds. DC-003 discovery policy baseline approved; individual numerical safety/clinical validation remains pending. See EVIDENCE_AUDIT.md for v0.8 access scope.
 - E-P02 accounting conventions and data integrity, not physiological equivalence.
 - E-P03 time cap, schedule, substitution and priority heuristic; user constraint plus engineering.
 - E-P04 extra jump cap, sport windows, readiness criteria; conservative provisional policy, not validated safe dose.

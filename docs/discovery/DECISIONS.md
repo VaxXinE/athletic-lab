@@ -1,4 +1,4 @@
-# Decision register — baselines v0.2.1–v0.6 + v0.7 proposal
+# Decision register — baselines v0.2.1–v0.7 + v0.8 exit proposal
 
 | ID | Decision | Status |
 |---|---|---|
@@ -14,7 +14,8 @@
 | DC-004 | Original-first hybrid offline media | Approved 2026-12-01 |
 | DC-005 | Durable local data, encrypted manual portable backup, reminders and protected maintenance rollback (B) | Approved 2026-12-01 |
 | DC-006 | Balanced Local Security: encrypted persistence, optional native app lock, sensitive step-up, zero runtime networking, secure supply chain (B) | Approved 2026-12-01 |
-| DC-007 | Personal-First, Production-Grade: core parity Android/iOS, personal distribution, mandatory gates, optional store launch (B) | Proposed; owner decision pending |
+| DC-007 | Personal-First, Production-Grade: core parity Android/iOS, personal distribution, mandatory gates, optional store launch (B) | Approved 2026-12-01 |
+| DC-008 | Master PRD v0.8 and conditional Discovery exit; acknowledge open risks and handoff, no architecture execution until separately authorized | Proposed; owner sign-off pending |
 | UX | Indonesian UI; international exercise names; proposed dark athletic style and five tabs | Proposed |
 | Distribution | Android release APK; iOS route, signing and device support pending | Open |
 | License | Public visibility only; select license separately | Open |

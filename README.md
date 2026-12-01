@@ -2,12 +2,20 @@
 
 Personal Adaptive Fitness & Volleyball Training — Android and iOS.
 
-Status: Discovery, baselines v0.2.1–v0.6 (DC-001–006 approved); Product Scope & Release Strategy v0.7 draft. Documentation only; no app implementation, build, or test execution yet.
+Status: Discovery, baselines v0.2.1–v0.7 (DC-001–007 approved); Master PRD v0.8 reconciled candidate, DC-008 sign-off pending. Documentation only; no app implementation, build, or test execution yet.
 
 Athletic Lab is a local-only workout system with offline exercise guidance, equipment-aware logging and adaptive recommendations under user control. No server, online account, telemetry, advertising, cloud AI or automatic cloud sync.
 
 ## Documentation
-- [Product requirements](docs/discovery/PRD.md)
+- [Master PRD v0.8](docs/discovery/MASTER_PRD.md)
+- [Discovery audit & exit gates](docs/discovery/DISCOVERY_AUDIT.md)
+- [Master traceability matrix](docs/discovery/MASTER_TRACEABILITY_MATRIX.md)
+- [Rule and evidence crosswalk](docs/discovery/RULE_EVIDENCE_CROSSWALK.md)
+- [Evidence audit](docs/discovery/EVIDENCE_AUDIT.md)
+- [Integrated risk and blockers](docs/discovery/RISK_BLOCKER_REGISTER.md)
+- [Architecture handoff brief](docs/discovery/ARCHITECTURE_HANDOFF.md)
+- [Reconciliation acceptance plan](docs/qa/DISCOVERY_RECONCILIATION_ACCEPTANCE.md)
+- [Historical product requirements](docs/discovery/PRD.md)
 - [Training intelligence governance](docs/discovery/TRAINING_INTELLIGENCE_GOVERNANCE.md)
 - [Training domain & program governance](docs/discovery/TRAINING_DOMAIN_PROGRAM_GOVERNANCE.md)
 - [Evidence register](docs/discovery/EVIDENCE_REGISTER.md)
@@ -37,7 +45,7 @@ Athletic Lab is a local-only workout system with offline exercise guidance, equi
 - [Acceptance test plan](docs/qa/ACCEPTANCE_TESTS.md)
 - [Roadmap and contribution workflow](docs/ROADMAP.md)
 
-Approved product decisions are binding. Approved program/media policies are discovery baselines; content and safety validation and technical choices remain subject to release gates. The test plan lists expected outcomes, not results.
+Approved product decisions are binding. Approved program/media policies are discovery baselines; content and safety validation and technical choices remain subject to release gates. The test plan lists 389 planned scenarios, not results; 164 detailed requirements and 20 legacy grouped ranges traced. System Architecture not started; explicit DC-008 and subsequent authorization required.
 
 ## Public repository privacy
 Never commit real athlete profiles, body measurements, injury/recovery records, workout logs, backups, credentials or signing material. Use synthetic test data. App user data must remain in app-private storage. Review staged diffs before committing; .gitignore is defense in depth, not a guarantee.

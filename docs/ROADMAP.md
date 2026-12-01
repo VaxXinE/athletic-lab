@@ -1,18 +1,18 @@
 # Roadmap and repository workflow
 
-Current phase: Discovery. Approved decisions: cross-platform, local-only, Adaptive Personal Trainer, Balanced Approval Governance, Conservative Adaptive Program, Original-First Hybrid Media, Balanced Data Protection, Balanced Local Security. No implementation until discovery sign-off and appropriate design decisions.
+Current phase: Discovery. Approved decisions: cross-platform, local-only, Adaptive Personal Trainer, Balanced Approval Governance, Conservative Adaptive Program, Original-First Hybrid Media, Balanced Data Protection, Balanced Local Security, Personal-First Production-Grade. No implementation until discovery sign-off and appropriate design decisions.
 
 | Stage | Status |
 |---|---|
-| Product requirements | Draft consolidated |
-| Intelligence governance | Model approved; details proposed |
+| Product requirements | Master PRD v0.8 reconciled candidate |
+| Intelligence governance | DC-001/002 approved; D2 clarification from v0.3 |
 | Training domain and program governance | v0.3 baseline approved; validation pending |
 | Exercise knowledge base and evidence governance | v0.4 baseline approved; 79 candidates, review/media pending |
 | Data lifecycle and backup | v0.5 baseline approved (DC-005); technical validation pending |
 | Security & privacy governance | v0.6 baseline approved (DC-006); verification pending |
-| Scope and release strategy | v0.7 draft; DC-007 pending |
-| Final PRD and discovery sign-off | Next |
-| System architecture, schema, threat model, ADRs | Pending |
+| Scope and release strategy | v0.7 baseline approved (DC-007); feasibility pending |
+| Final PRD and discovery sign-off | v0.8 documents ready; DC-008 pending |
+| System architecture, schema, threat model, ADRs | Not started; handoff brief only, separate authorization required |
 | UI/UX and prototype | Pending |
 | Foundation and implementation | Not started |
 | QA, native signing, release | Not started |

@@ -1,11 +1,11 @@
 # Product Requirements — v0.1 (consolidated in baseline v0.2.1)
 
-Status: historical consolidated draft; DC-001–006 and later specific approved governance override earlier conflicts. App lock capability mandatory, activation optional per DC-006; v0.3 seed supersedes older seed table. v0.7 scope proposed, final ID reconciliation Phase VIII. This is a public-safe consolidation of the discussion, not a verbatim chat transcript. All personal values are entered locally at onboarding.
+Status: historical consolidated draft; DC-001–007 and later specific approved governance override earlier conflicts. App lock capability mandatory, activation optional per DC-006; v0.3 seed supersedes older seed table. v0.7 scope approved; [Master PRD v0.8](MASTER_PRD.md) is consolidated candidate and precedence reference. Original grouped IDs retained; individual decomposition open. This is a public-safe consolidation of the discussion, not a verbatim chat transcript. All personal values are entered locally at onboarding.
 
 ## Vision and scope
 A beginner-friendly personal adaptive trainer for full-body hypertrophy, strength, movement quality and volleyball performance. Android and iOS must have equivalent core capabilities, no runtime network dependency, and no mandatory registration. Default program is 12 weeks with continuous training thereafter. A configurable session time budget defaults to 60 minutes. User equipment, schedule, injury limitations and goals are configurable. No medical diagnosis, guaranteed physical outcome, online social functionality, cloud synchronization, ads or subscriptions.
 
-Must: onboarding, equipment, library, program, workout logger, offline media, progression, recovery, volleyball, analytics, timer, encrypted backup/restore. Should: measurements, vertical jump analytics, custom programs, reminders, PRs, optional app lock. Could: animations, nutrition, optional local health integration. Explicitly excluded: backend, cloud AI and remote analytics.
+Must: onboarding, equipment, library, program, workout logger, offline media, progression, recovery, volleyball, analytics, timer, encrypted backup/restore and verification/reminders, mandatory encryption, native app lock capability (activation optional), sensitive step-up, signed cross-platform release. Should: measurements, vertical jump analytics, custom programs, optional workout/sport reminders, PRs, CSV. Could: animations, nutrition, optional local health integration. Explicitly excluded: backend, cloud AI and remote analytics.
 
 ## Functional requirements (original ID groups retained)
 | IDs | Requirement and acceptance |
@@ -22,18 +22,8 @@ Must: onboarding, equipment, library, program, workout logger, offline media, pr
 ### Exercise knowledge base
 Proposed initial target: at least 60 reviewed movements including regressions, warm-up, cooldown and conditioning; count is a content goal, not current inventory. Stable exercise and variation IDs; bilingual names, primary and secondary muscles, movement pattern, difficulty, equipment, execution mode, instructions, breathing, mistakes, limitations, progression/regression, rest, offline media, source and license. No unlicensed assets or internet hotlinks. Unknown metadata is not evidence of safety. Content must be reviewed before release.
 
-### Default program seed (draft, subject to domain review)
-| Day | Session | Candidate movements |
-|---|---|---|
-| Mon | Full Body A | Goblet squat, floor press, one-arm row, RDL, lateral raise, calf raise, dead bug |
-| Tue | Recovery | Walk and mobility |
-| Wed | Full Body B | Split squat, push-up board, bent-over row, shoulder press, hamstring walkout, lateral lunge, bent-knee calf raise, side plank |
-| Thu | Conditioning | External rotation, wall slide, scapular push-up, wall sit, tibialis raise, balance |
-| Fri | Light upper/accessory | Floor press, row, reverse fly, lateral raise, curl, hammer curl, triceps extension, farmer carry; reduce/skip if match readiness requires |
-| Sat | Volleyball | Dynamic warm-up, skills/play, record duration and effort |
-| Sun | Rest | Recovery |
-
-All days configurable. Warm-up includes light movement, joint mobility, rehearsal and light movement-specific sets; cooldown optional gentle movement/stretching. Draft phase: weeks 1–2 adaptation, 3–4 foundation, 5–8 hypertrophy, 9–12 athletic development, then reassessment. Phase dates are guidance, not automatic promotion. Plyometrics are optional, approval-required and gated on recovery, technique, and exposure; not a mandatory calendar event. No default loaded neck exercises. No dynamic kettlebell work until equipment suitability and skill are confirmed.
+### Default program seed
+Use [approved v0.3 discovery seed](SEED_PROGRAM.md) and [training governance](TRAINING_DOMAIN_PROGRAM_GOVERNANCE.md). Older candidate schedule/dose table superseded (available in Git history). No automatic calendar promotion; time, equipment and recovery gates apply. Individual content review pending.
 
 ### Dynamic workout forms
 Bilateral: left/right load and shared reps; unilateral: per-side load and reps; shared load: total mass and reps; push-up: variant/grip/reps; timed: duration per relevant side; carry: load and duration/distance; jumps: contacts and landing quality; sport: duration/RPE/optional jump count. Distinguish zero from unknown. Store target snapshots and actual outcomes separately. Explicitly label warm-up, work, skipped and partial sets. Editing historical logs recalculates affected analytics and invalidates stale recommendations, not old decision records.

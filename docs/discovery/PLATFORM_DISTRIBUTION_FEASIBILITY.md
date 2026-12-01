@@ -1,5 +1,5 @@
-# Platform and personal distribution feasibility — v0.7 draft
-Official sources reviewed 2026-12-01; recheck current rules before actual release. No eligibility, device, build or purchase verified.
+# Platform and personal distribution feasibility — v0.7 baseline companion; candidate technical parameters
+DC-007 approved personal-first strategy; specific routes/devices/costs not approved by that decision. Official sources reviewed 2026-12-01; recheck current rules before actual release. No eligibility, device, build or purchase verified.
 
 ## Candidate device matrix
 | Dimension | Proposed |
