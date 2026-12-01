@@ -54,3 +54,6 @@ Empty optional collection not permission to drop imported data. Disabled optiona
 
 ## Gate and next step
 Independent domain/QA/security review and owner scope decisions pending. EG02 may iterate with EG01 but cannot authorize EG03/04. See EG02_NESTED_WIRE_REVIEW.md, EG02_METRIC_ORACLES.md, EG02_R17_SCREENING.md and EG01_READ_ONLY_FOLLOWUP.md. No experiment, device diagnostic, CI or build run. No personal data published.
+
+## TF12 selective review update (2026-12-01)
+Owner chose C — Selective Feature Scope for review only. [TF12 scope proposal](TF12_SELECTIVE_FEATURE_SCOPE.md) supersedes the earlier blanket deferral recommendation only; no feature/slice individually approved, no Must changes, no freeze. [Evidence and acceptance](TF12_SCOPE_EVIDENCE_AND_ACCEPTANCE.md) records targeted EG01 source review. EG01/EG02 partial, all blockers retained.

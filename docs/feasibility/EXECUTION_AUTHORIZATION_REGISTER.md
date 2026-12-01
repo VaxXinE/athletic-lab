@@ -17,3 +17,5 @@ EA-DOC is not authorization for any other scope. Approved EA-READ scope: read-on
 EG01 read-only review documented in EG01_READ_ONLY_REVIEW.md. No scope expansion; all other authorization states retained.
 
 Owner chose B — Controlled Parallel Feasibility on 2026-12-01. EA-CONTRACT approved for EG02 design-contract review in parallel with EA-READ, documentation and non-destructive push only. See [EG02 review](EG02_DESIGN_CONTRACT_REVIEW.md). No executable experiment, dependency install/resolution, app/UI code, CI, build, signing, spend, account/admin change or technical freeze. Both gates partial; no further scope expanded. Individual candidate decisions remain unapproved.
+
+2026-12-01: owner chose C — Selective Feature Scope for TF12 and authorized deep review in existing EA-CONTRACT / EA-READ boundaries. [Proposal](TF12_SELECTIVE_FEATURE_SCOPE.md) awaiting individual scope approval. No EA-HOST/NATIVE/OPT/CONTENT/CI/IMPLEMENT/RELEASE expansion, no dependency install, code/UI, build, signing, spend or freeze. No feature priority or baseline changed.

@@ -29,3 +29,5 @@ ARD-008 approved design direction 2026-12-01; all 20 TF entries remain open. [Fr
 EG01 read-only review approved and partial 2026-12-01. [14 planning blockers](../feasibility/EG01_BLOCKER_REGISTER.md); all TF01–20 remain open. No freeze decision, trial permission or implementation.
 
 Controlled Parallel Feasibility option B approved 2026-12-01: EA-CONTRACT for EG02 and existing EA-READ for EG01 only. [Design contract review](../feasibility/EG02_DESIGN_CONTRACT_REVIEW.md) records candidate refinements and six open findings; all TF01–20 and R17 remain open. No technical freeze or executable authority.
+
+TF12: owner selected C for review only; [selective slice proposal](../feasibility/TF12_SELECTIVE_FEATURE_SCOPE.md) awaiting explicit owner scope decision. All TF01–20 and R17 remain open. Scope approval is not technical freeze.
