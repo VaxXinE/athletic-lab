@@ -198,3 +198,7 @@ Public visibility does not itself grant an open-source license. License selectio
 - [EG02 RESIDUAL REGISTRY AND UC REVIEW](docs/feasibility/EG02_RESIDUAL_REGISTRY_AND_UC_REVIEW.md)
 - [INDEPENDENT REVIEWER PREPARATION PACKET](docs/feasibility/INDEPENDENT_REVIEWER_PREPARATION_PACKET.md)
 - [CONTROLLED PARALLEL READINESS CHECKPOINT](docs/feasibility/CONTROLLED_PARALLEL_READINESS_CHECKPOINT.md)
+
+## Provisional development direction
+- [Dual-host Android-first direction](docs/feasibility/PROVISIONAL_DEVELOPMENT_DIRECTION.md)
+- [Residual effect and target-channel review v0.8](docs/feasibility/EG02_EFFECT_AND_TARGET_CHANNEL_REVIEW.md)

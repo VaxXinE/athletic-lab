@@ -75,3 +75,6 @@ Owner private coarse hardware/OS/Mac/access, intended distribution feasibility, 
 
 
 [Controlled Parallel Readiness checkpoint](CONTROLLED_PARALLEL_READINESS_CHECKPOINT.md) adds precise source delta, reviewer packet, residual registry/UC audit and actual legacy/supplemental oracle wording. All actual device/reviewer facts unknown; both exits NOT PASSED, all blockers open.
+
+
+2026-12-01: Generic provisional topology approved; no host/device/route admission, private details excluded. v0.8 residual effect/channel review advances design candidates, no exact registry closure or gate pass. [Review](PROVISIONAL_DEVELOPMENT_DIRECTION.md)

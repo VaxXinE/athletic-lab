@@ -27,3 +27,6 @@ No personal workout or medical facts, backup, keys, UDID, serial, account detail
 
 
 2026-12-01: Closure assessment: EG01/02 NOT PASSED. Exact registries, reviewer/independent QA, device and dependency evidence still blocking. [Closure review](CONSOLIDATED_BLOCKERS_AND_EXIT_ASSESSMENT.md)
+
+
+2026-12-01: Generic dual-host Android-first direction approved only as sequencing, no Android-only stable release. EG01/02 partial, later gates separately authorized; no execution. [Review](PROVISIONAL_DEVELOPMENT_DIRECTION.md)

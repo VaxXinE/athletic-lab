@@ -21,3 +21,6 @@ Owner may provide Android model/OS and patch month if known, iPhone model/OS, PC
 
 
 [Private coarse intake packet](OWNER_PREREQUISITE_INTAKE_PACKET.md) prepared; all actual facts still unknown. FE001/004 blocked, FE002/003 partial; no procurement, diagnostic or device validation.
+
+
+2026-12-01: Private prerequisite assessment is maintained outside the public repo; prior unknown inventory wording is historical, not a statement of current owner facts. Generic approved direction and criteria only; no actual device/host admission or published individual inventory. [Review](PROVISIONAL_DEVELOPMENT_DIRECTION.md)

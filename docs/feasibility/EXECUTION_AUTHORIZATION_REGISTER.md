@@ -34,3 +34,6 @@ Owner chose B — Controlled Parallel Feasibility on 2026-12-01. EA-CONTRACT app
 
 
 2026-12-01: owner chose C Controlled Parallel Readiness; private coarse intake, reviewer preparation, exact dependency read-only source/provenance, residual enum/contract and R17 QA preparation in existing EA-READ/EA-CONTRACT, documentation push only. [Checkpoint](CONTROLLED_PARALLEL_READINESS_CHECKPOINT.md). No professional engagement, payment, executable trial, install, code/DDL, CI/build/signing or freeze.
+
+
+2026-12-01: Owner approved generic dual-host Android-first cross-platform direction, retaining Android/iOS scope and zero-cost, host security, physical verification and qualified/independent review. EA-READ/EA-CONTRACT and documentation push only. No private inventory publication or new execution authority. [Review](PROVISIONAL_DEVELOPMENT_DIRECTION.md)
