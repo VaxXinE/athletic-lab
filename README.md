@@ -2,9 +2,19 @@
 
 Personal Adaptive Fitness & Volleyball Training — Android and iOS.
 
-Status: System Architecture Phase VIII consolidated design candidate (owner sign-off pending); Master PRD v0.8 final Discovery baseline, DC-001–008 approved. Documentation only; no app implementation, build, or test execution yet.
+Status: Feasibility Readiness & Execution Planning (design only); Master PRD v0.8 final Discovery baseline, DC-001–008 approved. Documentation only; no app implementation, build, or test execution yet.
 
 Athletic Lab is a local-only workout system with offline exercise guidance, equipment-aware logging and adaptive recommendations under user control. No server, online account, telemetry, advertising, cloud AI or automatic cloud sync.
+
+## Feasibility readiness (planning only)
+- [READINESS AND EXECUTION PLAN](docs/feasibility/READINESS_AND_EXECUTION_PLAN.md)
+- [PREREQUISITE CHECKLIST](docs/feasibility/PREREQUISITE_CHECKLIST.md)
+- [EXPERIMENT SPECIFICATIONS](docs/feasibility/EXPERIMENT_SPECIFICATIONS.md)
+- [DEPENDENCY ADMISSION PLAN](docs/feasibility/DEPENDENCY_ADMISSION_PLAN.md)
+- [EVIDENCE TEMPLATES](docs/feasibility/EVIDENCE_TEMPLATES.md)
+- [FREEZE EVIDENCE MATRIX](docs/feasibility/FREEZE_EVIDENCE_MATRIX.md)
+- [COST AND RESOURCE PLAN](docs/feasibility/COST_AND_RESOURCE_PLAN.md)
+- [EXECUTION AUTHORIZATION REGISTER](docs/feasibility/EXECUTION_AUTHORIZATION_REGISTER.md)
 
 ## Architecture documentation
 - [Baseline audit inventory](docs/architecture/BASELINE_AUDIT_INVENTORY.md)
@@ -122,7 +132,7 @@ Athletic Lab is a local-only workout system with offline exercise guidance, equi
 - [Acceptance test plan](docs/qa/ACCEPTANCE_TESTS.md)
 - [Roadmap and contribution workflow](docs/ROADMAP.md)
 
-Approved product decisions are binding. Approved program/media policies are discovery baselines; content and safety validation and technical choices remain subject to release gates. The Discovery test plan lists 389 planned scenarios, not results; cumulative 950 architecture/product planned checks (overlap possible), 259 derived requirements; R17 semantic review remains open; 164 detailed requirements and 20 legacy grouped ranges traced. DC-008 approved and architecture design explicitly authorized. ARD-001–007 approved design directions; Phase VIII consolidated candidate (ARD-008 proposed), technical freeze and native feasibility pending, no implementation or feasibility experiments executed.
+Approved product decisions are binding. Approved program/media policies are discovery baselines; content and safety validation and technical choices remain subject to release gates. The Discovery test plan lists 389 planned scenarios, not results; cumulative 950 architecture/product planned checks (overlap possible), 259 derived requirements; R17 semantic review remains open; 164 detailed requirements and 20 legacy grouped ranges traced. DC-008 approved and architecture design explicitly authorized. ARD-001–008 approved design directions; Master System Architecture v1.0 approved design baseline, technical freeze and native feasibility pending, no implementation or feasibility experiments executed.
 
 ## Public repository privacy
 Never commit real athlete profiles, body measurements, injury/recovery records, workout logs, backups, credentials or signing material. Use synthetic test data. App user data must remain in app-private storage. Review staged diffs before committing; .gitignore is defense in depth, not a guarantee.

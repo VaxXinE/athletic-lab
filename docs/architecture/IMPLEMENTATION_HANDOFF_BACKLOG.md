@@ -2,7 +2,7 @@
 Planning only. No ticket creation, code, CI, UI implementation or assignment to actual people. Must F01–17 preserved; Should explicit defer or schedule, Could separately authorized. Proposed sequence after design approval and separate execution permissions. Each package includes acceptance references and hard prerequisites.
 | ID | Work package | Depends on | Scope / exit evidence |
 |---|---|---|---|
-| WP00 | Final design review and permission | ARD-008 pending | owner resolves R17 review, freeze plan; no code |
+| WP00 | Final design review and permission | ARD-008 approved; technical review remains | owner approved design; R17 semantic review and freeze plan remain; no code |
 | WP01 | Private feasibility planning | WP00 | FV01 and authorized FV02–08 scope, actual devices, budget and reviewer |
 | WP02 | Synthetic feasibility + technical freeze | WP01, separate permission | TF applicable FZ resolved, pinned stack/wire/contract evidence; no real data |
 | WP03 | UI/UX design (not implementation) | WP00, platform/safety constraints | IA, wireframes/design system, error/recovery/accessibility, user review F12 |
@@ -25,3 +25,5 @@ WP03/08 preparation may run in parallel once separately authorized, no real pers
 ## Definition of Done
 For every implementation change: linked ARQ/product/rule/ADR and oracle; exact acceptance behavior and priority; reviewed module ownership and secure data classification; maintainable idiomatic code and typed validation; no secrets or unreviewed dependency; unit/contract/integration/regression tests appropriate to risk executed with evidence; safety negative and boundary cases, privacy, accessibility/error states, migration compatibility and performance impact reviewed; docs/trace updated and residual risks explicitly recorded. No passing claim for unrun test. If change affects signed artifact/catalog/policy/schema, invalidate relevant evidence and re-review.
 Feature complete: all applicable Must or enabled Should oracles pass on appropriate platforms; no silent fallback or scope removal; known optional deferrals documented; review independent where required. Protected pilot requires actual mandatory data/security/safety/content readiness. Stable release requires G01–10, no unresolved critical/high exploitable or safety risk, physical parity, actual signed digest and owner promotion. Design DoD separate: documented review, structural checks, no code or test execution, open technical gates explicit. 
+
+Readiness planning only: WP00 design approval recorded, WP01 capability/source review awaits explicit authorization; WP02–18 not started. No implementation permission.

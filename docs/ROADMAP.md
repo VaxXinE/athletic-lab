@@ -1,6 +1,6 @@
 # Roadmap and repository workflow
 
-Current phase: System Architecture Phase VIII consolidated design candidate (design only). Approved decisions: cross-platform, local-only, Adaptive Personal Trainer, Balanced Approval Governance, Conservative Adaptive Program, Original-First Hybrid Media, Balanced Data Protection, Balanced Local Security, Personal-First Production-Grade. No implementation until discovery sign-off and appropriate design decisions.
+Current phase: Feasibility Readiness & Execution Planning (design only). Approved decisions: cross-platform, local-only, Adaptive Personal Trainer, Balanced Approval Governance, Conservative Adaptive Program, Original-First Hybrid Media, Balanced Data Protection, Balanced Local Security, Personal-First Production-Grade. No implementation until discovery sign-off and appropriate design decisions.
 
 | Stage | Status |
 |---|---|
@@ -12,7 +12,7 @@ Current phase: System Architecture Phase VIII consolidated design candidate (des
 | Security & privacy governance | v0.6 baseline approved (DC-006); verification pending |
 | Scope and release strategy | v0.7 baseline approved (DC-007); feasibility pending |
 | Final PRD and discovery sign-off | v0.8 approved; DC-008 and architecture authorization recorded |
-| System architecture, schema, threat model, ADRs | ARD-001–007 approved design baselines; Phase VIII candidate (ARD-008 proposed); physical schema, crypto protocol, dependencies and native feasibility open; [architecture roadmap](architecture/ROADMAP.md); no executable spikes or implementation authorized |
+| System architecture, schema, threat model, ADRs | ARD-001–008 approved design baselines; Master System Architecture v1.0 approved; physical schema, crypto protocol, dependencies and native feasibility open; [architecture roadmap](architecture/ROADMAP.md); no executable spikes or implementation authorized |
 | UI/UX and prototype | Pending |
 | Foundation and implementation | Not started |
 | QA, native signing, release | Not started |
@@ -20,4 +20,6 @@ Current phase: System Architecture Phase VIII consolidated design candidate (des
 ## Commit policy
 Use focused, descriptive commits (docs:, feat:, fix:, test:, security:). Record approved decisions, distinguish proposals, include requirement/test references. Review existing repository and diff before writing. Prefer feature branches and PR for substantial changes; no force-push, destructive edits, or production/release actions without appropriate approval. Docs-only initial commit is suitable for an empty repo. Do not add personal data, signing material or credentials to this public repo. No background work: updates happen in active sessions with available authorized access. Verify commit SHA and changed paths after a successful push. Never claim successful tests without execution.
 
-Phase VIII design review package: [Master System Architecture](architecture/MASTER_SYSTEM_ARCHITECTURE.md). ARD-008 pending; no executable permission, technical freeze open.
+Phase VIII design review package: [Master System Architecture](architecture/MASTER_SYSTEM_ARCHITECTURE.md). ARD-008 approved 2026-12-01; no executable permission, technical freeze open.
+
+Next gate: [feasibility readiness](feasibility/READINESS_AND_EXECUTION_PLAN.md); explicit permission required before each execution scope.

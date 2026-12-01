@@ -23,3 +23,5 @@ All OPEN. Owner direction approvals do not freeze details. Priority labels desig
 | TF19 | R17 semantic trace | Review 259 ARQ, 20 RF, 164 product IDs, 116 rules, priority/coverage and implementation mappings | Product/QA | all relevant | FZ |
 | TF20 | Reviewer and maintenance capacity | Independent professional/security reviewer, owner cost and support/incident ownership | Owner | none | PIL/REL |
 Freeze only affected contracts once evidence and review recorded; no global stack freeze until all applicable FZ decisions resolved. Do not use code to settle open safety policies without explicit approval; no real data in synthetic spikes. References rechecked 2026-12-01: [SQLite WAL](https://www.sqlite.org/wal.html), [MASTG tests](https://mas.owasp.org/MASTG/tests/), [Android verification](https://developer.android.com/developer-verification). No current version pinned, no device evidence.
+
+ARD-008 approved design direction 2026-12-01; all 20 TF entries remain open. [Freeze evidence matrix](../feasibility/FREEZE_EVIDENCE_MATRIX.md) maps scoped experiment evidence and release retests. No freeze closure or executable permission.

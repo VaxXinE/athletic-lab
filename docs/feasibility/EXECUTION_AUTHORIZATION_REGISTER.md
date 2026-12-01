@@ -1,0 +1,15 @@
+# Execution authorization register
+ARD-008 approved 2026-12-01: Master System Architecture Specification v1.0 approved design baseline. All unresolved technical decisions, R17 semantic review, physical schema, dependencies, encryption provider, backup protocol, native feasibility, content review and performance verification remain open. User explicitly forbids executable feasibility spike, application/UI implementation, CI execution and release build until separate explicit permission. Documentation planning and non-destructive push only authorized. No spend/account/admin/signing authorization.
+| Scope ID | Scope | Current authorization | Execution status |
+|---|---|---|---|
+| EA-DOC | design sign-off and readiness docs | approved | documentation only |
+| EA-READ | FV01/02 private capability and read-only source review | proposed next, not authorized | not started |
+| EA-CONTRACT | EG02 domain/trace/schema/wire candidate review | proposed, separate review | not started |
+| EA-HOST | synthetic host harness/approved dependency trial | not authorized | not run |
+| EA-NATIVE | synthetic native test build/install incl development provisioning | not authorized | not run |
+| EA-OPT | optimized or release-mode synthetic test artifact | not authorized; explicit build mode required | not run |
+| EA-CONTENT | asset generation/sample content and professional review engagement | not authorized | not started |
+| EA-CI | workflow creation/execution or repo settings change | not authorized | not run |
+| EA-IMPLEMENT | production code/UI implementation | not authorized | not started |
+| EA-RELEASE | production release build/signing/distribution | not authorized | not run |
+EA-DOC is not authorization for any other scope. Candidate next step EA-READ only: read-only inventory and upstream source review, no code/build/download executable/install/CI/account/purchase. Actual owner device facts may be shared privately in coarse form; no credential/identifier. After evidence return decision options and request next bounded permission. No background or scheduled work. Every later approval records permitted actions and exclusions, budget, host/device, time/stop condition and evidence; approval never inferred from "continue" where scope uncertain. 

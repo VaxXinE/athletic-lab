@@ -27,4 +27,4 @@ Phase VI: [content/analytics decisions](CONTENT_ANALYTICS_DECISIONS.md), ARD-006
 
 Phase VII: [release architecture decisions](RELEASE_ARCHITECTURE_DECISIONS.md), ARD-007 approved 2026-12-01; technical details remain subject to review. No CI/build/spike or implementation authorization.
 
-Phase VIII: [consolidated register](FINAL_ADR_REGISTER.md), ARD-008 proposed conditional design sign-off; no executable permission.
+Phase VIII: [consolidated register](FINAL_ADR_REGISTER.md), ARD-008 approved 2026-12-01 conditional design sign-off; no executable permission.

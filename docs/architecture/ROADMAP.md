@@ -1,5 +1,5 @@
 # System Architecture roadmap
-Design only; implementation and executable feasibility spikes not authorized. Phase I direction approved (ARD-001), Phase II approved (ARD-002); Phase III and IV approved design baselines (ARD-003/004); Phase V approved design baseline (ARD-005); Phase VI approved design baseline (ARD-006); Phase VII approved design baseline (ARD-007); Phase VIII consolidated design candidate (ARD-008 proposed); sequencing proposed.
+Design only; implementation and executable feasibility spikes not authorized. Phase I direction approved (ARD-001), Phase II approved (ARD-002); Phase III and IV approved design baselines (ARD-003/004); Phase V approved design baseline (ARD-005); Phase VI approved design baseline (ARD-006); Phase VII approved design baseline (ARD-007); Phase VIII approved design baseline (ARD-008); sequencing proposed.
 | Phase | Scope | Exit deliverables |
 |---|---|---|
 | I | Foundation and technology strategy | Context/component model, proposed ADRs, feasibility plan, boundaries, AF trace |
@@ -10,4 +10,6 @@ Design only; implementation and executable feasibility spikes not authorized. Ph
 | VI | Content/analytics/performance | Reviewed manifest pipeline, metrics/query design, memory/time/size measurement plan |
 | VII | QA/build/release | Executable test design (not executed), OS matrix, dependency admission, CI/signing and release plan |
 | VIII | Review and architecture sign-off | Reconciled ADRs, risk/requirement trace, feasibility evidence if separately authorized, owner gate before implementation |
-ARD-001 B approved 2026-12-01; dependencies and provider remain open. ARD-002 approved 2026-12-01 (DD refinements pending); ARD-003/004 explicitly approved 2026-12-01 with technical freeze pending; ARD-005 approved 2026-12-01; ARD-006 approved 2026-12-01; ARD-007 approved 2026-12-01; Phase VIII design review package prepared, ARD-008 pending. Technical freeze and separate feasibility authorization remain open. No CI execution or release build. No executable spike or implementation.
+ARD-001 B approved 2026-12-01; dependencies and provider remain open. ARD-002 approved 2026-12-01 (DD refinements pending); ARD-003/004 explicitly approved 2026-12-01 with technical freeze pending; ARD-005 approved 2026-12-01; ARD-006 approved 2026-12-01; ARD-007 approved 2026-12-01; ARD-008 approved 2026-12-01; Master System Architecture v1.0 approved design baseline. Technical freeze and separate feasibility authorization remain open. No CI execution or release build. No executable spike or implementation.
+
+Feasibility readiness planning documented in ../feasibility/READINESS_AND_EXECUTION_PLAN.md. No executable authority.
