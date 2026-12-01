@@ -14,3 +14,6 @@ Public standards vectors, no app keys, no crypto run or generated app ciphertext
 | CV-010 | Authentication correct, payload hostile/duplicate keys | Strict schema rejects, no live change |
 CV-001 uses optional secret/AD not exposed by some high-level library APIs; verify upstream native primitive against vector or documented independently tested conformance plus separate production-profile vector CV-009. No reduction of production KDF params. CV-002 source includes complete ciphertext; compare all bytes, not tag alone. CV-009 requires two independent reviewed implementations and frozen nested schema. Do not call crypto verification complete until both native platforms pass. 
 Sources: [RFC9106 section 5.3](https://www.rfc-editor.org/rfc/rfc9106.html#section-5.3), [RFC8439 section 2.8.2](https://www.rfc-editor.org/rfc/rfc8439.html#section-2.8.2), [RFC8259](https://www.rfc-editor.org/rfc/rfc8259).
+
+
+2026-12-01: CV-009 remains pending. Candidate empty-input and representative semantic subparts documented, no new test IDs or generated ciphertext/key/tag, independent implementations and exact wire review still required. [Review](../feasibility/TF08_TF09_CV009_SPECIFICATION.md)

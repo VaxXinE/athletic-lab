@@ -202,3 +202,10 @@ Public visibility does not itself grant an open-source license. License selectio
 ## Provisional development direction
 - [Dual-host Android-first direction](docs/feasibility/PROVISIONAL_DEVELOPMENT_DIRECTION.md)
 - [Residual effect and target-channel review v0.8](docs/feasibility/EG02_EFFECT_AND_TARGET_CHANNEL_REVIEW.md)
+
+## Technical Candidate Consolidation (review candidates, no freeze)
+- [TF02 TF03 PROVIDER CONSOLIDATION](docs/feasibility/TF02_TF03_PROVIDER_CONSOLIDATION.md)
+- [TF04 TF05 NATIVE CONTROL CONSOLIDATION](docs/feasibility/TF04_TF05_NATIVE_CONTROL_CONSOLIDATION.md)
+- [TF08 TF09 CV009 SPECIFICATION](docs/feasibility/TF08_TF09_CV009_SPECIFICATION.md)
+- [TF10 DEPENDENCY MINIMIZATION REVIEW](docs/feasibility/TF10_DEPENDENCY_MINIMIZATION_REVIEW.md)
+- [TECHNICAL CANDIDATE CONSOLIDATION CHECKPOINT](docs/feasibility/TECHNICAL_CANDIDATE_CONSOLIDATION_CHECKPOINT.md)

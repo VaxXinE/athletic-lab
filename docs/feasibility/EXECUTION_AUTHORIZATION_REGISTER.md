@@ -37,3 +37,6 @@ Owner chose B — Controlled Parallel Feasibility on 2026-12-01. EA-CONTRACT app
 
 
 2026-12-01: Owner approved generic dual-host Android-first cross-platform direction, retaining Android/iOS scope and zero-cost, host security, physical verification and qualified/independent review. EA-READ/EA-CONTRACT and documentation push only. No private inventory publication or new execution authority. [Review](PROVISIONAL_DEVELOPMENT_DIRECTION.md)
+
+
+2026-12-01: Owner authorized Technical Candidate Consolidation TF02/03/04/05/08/09/10 in EA-READ/EA-CONTRACT, docs only. No private inventory disclosure, install, diagnostics, experiment, coding, CI/build/signing/spend/freeze. [Review](TECHNICAL_CANDIDATE_CONSOLIDATION_CHECKPOINT.md)

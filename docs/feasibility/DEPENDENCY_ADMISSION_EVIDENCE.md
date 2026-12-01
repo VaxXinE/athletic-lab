@@ -33,3 +33,6 @@ No claim zero vulnerabilities. No installed version graph, no application binary
 
 
 [Controlled readiness source delta](EG01_CONTROLLED_READINESS_SOURCE_REVIEW.md): exact additional manifests, selected crypto/auth/picker source and license evidence; both providers HOLD; no dependency admitted, no runtime proof.
+
+
+2026-12-01: Provider source consolidation: mandatory MAC verification, no sensitive debug, exact artifact/config and ancillary evidence; both providers HOLD. SDK-first dependency comparison candidate only, no admission. [Review](TF02_TF03_PROVIDER_CONSOLIDATION.md)

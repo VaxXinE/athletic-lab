@@ -78,3 +78,6 @@ Owner private coarse hardware/OS/Mac/access, intended distribution feasibility, 
 
 
 2026-12-01: Generic provisional topology approved; no host/device/route admission, private details excluded. v0.8 residual effect/channel review advances design candidates, no exact registry closure or gate pass. [Review](PROVISIONAL_DEVELOPMENT_DIRECTION.md)
+
+
+2026-12-01: Technical candidate consolidation delivered; both providers HOLD, independent CV009 and native durability/authorization, exact graph and reviewer gates open; EG01/02 exits NOT PASSED. [Review](TECHNICAL_CANDIDATE_CONSOLIDATION_CHECKPOINT.md)

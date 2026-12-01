@@ -49,3 +49,6 @@ TF07 DG01–08 provisional owner direction approved, [record](../feasibility/TF0
 
 
 2026-12-01: Provisional development topology and residual v0.8 review recorded; TF01/02/06/08/10/18/19 remain open along with all other TF/DD/EC/EB/R17. No technical freeze. [Review](../feasibility/PROVISIONAL_DEVELOPMENT_DIRECTION.md)
+
+
+2026-12-01: Technical Candidate Consolidation recorded, all TF01–20/DD01–10/EC01–06/EB01–14/R17 remain OPEN; EG01/02 NOT PASSED, no freeze. [Review](../feasibility/TECHNICAL_CANDIDATE_CONSOLIDATION_CHECKPOINT.md)
