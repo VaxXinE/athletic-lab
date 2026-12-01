@@ -249,3 +249,7 @@ Public visibility does not itself grant an open-source license. License selectio
 - [FV07 EXERCISE CONTENT FEASIBILITY REVIEW](docs/feasibility/FV07_EXERCISE_CONTENT_FEASIBILITY_REVIEW.md)
 - [FV07 CONTENT REVIEW QUEUE](docs/feasibility/FV07_CONTENT_REVIEW_QUEUE.md)
 - [FV08 PLATFORM FEASIBILITY REVIEW](docs/feasibility/FV08_PLATFORM_FEASIBILITY_REVIEW.md)
+
+## Technical Decision Review
+- [Final desk-review packet](docs/feasibility/FINAL_DESK_REVIEW_DECISION_PACKET.md)
+- [Provisional UI/UX handoff requirements](docs/feasibility/PROVISIONAL_UX_HANDOFF_REQUIREMENTS.md)

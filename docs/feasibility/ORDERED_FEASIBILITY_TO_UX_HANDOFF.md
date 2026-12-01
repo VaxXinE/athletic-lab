@@ -17,3 +17,6 @@ Do not represent this sequence as passing EG01/02, EG03/04 or EG06; all20 TF/14 
 
 
 2026-12-01: FV07 then FV08 desk reviews delivered; actual NOT RUN. [Content](FV07_EXERCISE_CONTENT_FEASIBILITY_REVIEW.md), [platform](FV08_PLATFORM_FEASIBILITY_REVIEW.md). Next Technical Decision Review, then UI/UX Design per unchanged roadmap. No freeze or waiver.
+
+
+2026-12-01: Technical Decision Review consolidated FV01–08, TC-D01–08, all TF/EB/DD/EC and R17. [Packet](FINAL_DESK_REVIEW_DECISION_PACKET.md), [pre-design handoff](PROVISIONAL_UX_HANDOFF_REQUIREMENTS.md). Next UI/UX Design only after separate explicit provisional design authorization; no design begun. EG01/02 NOT PASSED, technical freeze and implementation blocked, no roadmap change or waiver.
