@@ -58,3 +58,6 @@ Owner chose B — Controlled Parallel Feasibility on 2026-12-01. EA-CONTRACT app
 
 
 2026-12-01: owner authorized Technical Decision Review and generic documentation push only. [Packet](FINAL_DESK_REVIEW_DECISION_PACKET.md) and [UX handoff requirements](PROVISIONAL_UX_HANDOFF_REQUIREMENTS.md) do not authorize UI/UX design itself, coding or any additional executable scope. H0 deferred with existing narrow permission; all prior execution restrictions retained. No freeze or waiver.
+
+
+2026-12-02: Owner authorizes UX01 public-source provisional research and generic docs push only. [UX01 research](../ux/UX01_RESEARCH_AND_BENCHMARKING.md), [source register](../ux/UX01_SOURCE_REGISTER.md), [principles](../ux/UX01_DESIGN_PRINCIPLES_AND_RECOMMENDATIONS.md). No UX02/other design phase, app code, production asset, experiment, install, CI/build/signing/spend/technical freeze. H0–H2 deferred; prior mandatory gates unchanged.

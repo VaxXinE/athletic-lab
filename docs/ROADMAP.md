@@ -25,3 +25,6 @@ Phase VIII design review package: [Master System Architecture](architecture/MAST
 Next gate: [feasibility readiness](feasibility/READINESS_AND_EXECUTION_PLAN.md); explicit permission required before each execution scope.
 
 EA-READ approved 2026-12-01. [EG01 review](feasibility/EG01_READ_ONLY_REVIEW.md) delivered; FV01/FV02 partial, exit blocked. No technical freeze or executable permission.
+
+
+2026-12-02 current design work: Technical Decision Review completed at desk level; owner authorized provisional UX01, [research](ux/UX01_RESEARCH_AND_BENCHMARKING.md) delivered, UX02 next only after separate explicit authorization. Historical EG01 phase wording above retained for audit; EG01/02 feasibility exits still NOT PASSED, H0–H2 deferred, no roadmap reordering, freeze or implementation.

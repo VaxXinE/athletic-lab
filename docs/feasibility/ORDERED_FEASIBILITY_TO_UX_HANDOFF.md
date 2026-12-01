@@ -20,3 +20,6 @@ Do not represent this sequence as passing EG01/02, EG03/04 or EG06; all20 TF/14 
 
 
 2026-12-01: Technical Decision Review consolidated FV01–08, TC-D01–08, all TF/EB/DD/EC and R17. [Packet](FINAL_DESK_REVIEW_DECISION_PACKET.md), [pre-design handoff](PROVISIONAL_UX_HANDOFF_REQUIREMENTS.md). Next UI/UX Design only after separate explicit provisional design authorization; no design begun. EG01/02 NOT PASSED, technical freeze and implementation blocked, no roadmap change or waiver.
+
+
+2026-12-02: Owner authorized provisional UX01 after Technical Decision Review. [UX01 research](../ux/UX01_RESEARCH_AND_BENCHMARKING.md), [source register](../ux/UX01_SOURCE_REGISTER.md), [principles](../ux/UX01_DESIGN_PRINCIPLES_AND_RECOMMENDATIONS.md). UX01 desk research completed; UX02 not begun, requires separate authorization. Existing actual gates, approved scope, zero-cost and H0–H2 deferred unchanged.

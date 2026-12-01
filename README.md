@@ -253,3 +253,9 @@ Public visibility does not itself grant an open-source license. License selectio
 ## Technical Decision Review
 - [Final desk-review packet](docs/feasibility/FINAL_DESK_REVIEW_DECISION_PACKET.md)
 - [Provisional UI/UX handoff requirements](docs/feasibility/PROVISIONAL_UX_HANDOFF_REQUIREMENTS.md)
+
+## Provisional UI/UX — UX01
+- [Research & Benchmarking](docs/ux/UX01_RESEARCH_AND_BENCHMARKING.md)
+- [Public source register](docs/ux/UX01_SOURCE_REGISTER.md)
+- [Design principles and recommendations](docs/ux/UX01_DESIGN_PRINCIPLES_AND_RECOMMENDATIONS.md)
+UX01 desk research completed; UX02 not started. No technical freeze or implementation permission.
