@@ -43,3 +43,5 @@ Most restrictive relevant known/unknown event wins. No fabricated midnight. Extr
 | Extra planned >12 contacts/week initial cycle | Reject; no makeup |
 | Unknown exposure/recovery | No positive escalation |
 Snap-down rehearsal separate from airborne contacts. Actual above cap recorded flagged, hold future extras/reassess. No weighted/depth jumps. Warmup/conditioning reviewed, not medical therapy. No calendar-only unlock or guaranteed injury prevention.
+
+[TF07 domain-first review](../feasibility/EG02_TF07_DOMAIN_GOVERNANCE.md) preserves match boundaries and approval hierarchy; exact recency/expiry, review scope and interruption/deload candidates remain open. TF12 jump tracking descriptive only, never automatic jump eligibility.

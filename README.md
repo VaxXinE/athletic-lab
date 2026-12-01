@@ -6,6 +6,13 @@ Status: Controlled Parallel Feasibility — EG01/EG02 partial; EA-READ and EA-CO
 
 Athletic Lab is a local-only workout system with offline exercise guidance, equipment-aware logging and adaptive recommendations under user control. No server, online account, telemetry, advertising, cloud AI or automatic cloud sync.
 
+## TF07 domain-first refinement (candidate, owner/reviewer decisions pending)
+- [TF07 DOMAIN GOVERNANCE](docs/feasibility/EG02_TF07_DOMAIN_GOVERNANCE.md)
+- [TF07 SCHEMA WIRE RECONCILIATION](docs/feasibility/EG02_TF07_SCHEMA_WIRE_RECONCILIATION.md)
+- [TF07 PAPER REVIEW](docs/feasibility/EG02_TF07_PAPER_REVIEW.md)
+- [TF07 EVIDENCE REVIEW](docs/feasibility/EG02_TF07_EVIDENCE_REVIEW.md)
+- [EG01 TF07 SOURCE FOLLOWUP](docs/feasibility/EG01_TF07_SOURCE_FOLLOWUP.md)
+
 ## TF12 selective feature scope (owner-approved product scope; technical freeze pending)
 - [TF12 SCOPE APPROVAL](docs/feasibility/TF12_SCOPE_APPROVAL.md)
 - [EG02 TF06 SCHEMA REFINEMENT](docs/feasibility/EG02_TF06_SCHEMA_REFINEMENT.md)

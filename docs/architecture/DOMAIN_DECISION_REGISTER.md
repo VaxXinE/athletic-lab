@@ -13,3 +13,6 @@ ARD-001 B approved 2026-12-01: modular Flutter-first direction, pure Dart, featu
 | DD-09 | L1 internal authority event, modifications new linked proposal | Transaction/replay validation |
 | DD-10 | Canonical reason order and observation states | Exact schema/bounds later |
 Open: exact readiness freshness/comparability tolerances, RIR upper bound, deload rounding/duration, review identity lifecycle, exact carry/time fields, reviewed catalog and private gear/device evidence. R17 partly refined, not closed; other risks retained. No independent clinical review or software test. Phase III persistence design authorized; see PERSISTENCE_DECISION_REGISTER.md. DD clarifications remain subject to review.
+
+## Domain-first refinement v0.3 (2026-12-01)
+Owner chose B for review only. [TF07 governance](../feasibility/EG02_TF07_DOMAIN_GOVERNANCE.md) records candidate DD01–10 details, DG01–08 decision queue, explicit policy vs evidence separation. All DD open; exact numerical/detail proposals not adopted, independent reviewer pending. [TF06/08 reconciliation](../feasibility/EG02_TF07_SCHEMA_WIRE_RECONCILIATION.md). No freeze/executable permission.

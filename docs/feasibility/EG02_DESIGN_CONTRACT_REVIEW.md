@@ -60,3 +60,6 @@ Owner chose C — Selective Feature Scope for review only. [TF12 scope proposal]
 
 ## TF12 owner approval and contract refinement
 [Scope approval](TF12_SCOPE_APPROVAL.md) supersedes proposed slice disposition; 8 included/4 deferred. [TF06 schema](EG02_TF06_SCHEMA_REFINEMENT.md) and [TF08 wire](EG02_TF08_WIRE_REFINEMENT.md) candidate deltas refine EC01–06 without changing table count or executing schema. All EC remain open, TF12 product decision approved but technical freeze still open. EG01/02 partial.
+
+## TF07 domain-first review update
+[Governance v0.3](EG02_TF07_DOMAIN_GOVERNANCE.md), [schema/wire reconciliation](EG02_TF07_SCHEMA_WIRE_RECONCILIATION.md), [paper review](EG02_TF07_PAPER_REVIEW.md), [evidence review](EG02_TF07_EVIDENCE_REVIEW.md). Owner authorized review only. All DD01–10/EC01–06 open, DG01–08 proposals pending, TF12 approved scope retained, EG01/02 partial and no freeze.

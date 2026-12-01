@@ -33,3 +33,5 @@ Controlled Parallel Feasibility option B approved 2026-12-01: EA-CONTRACT for EG
 TF12: owner selected C for review only; [selective slice proposal](../feasibility/TF12_SELECTIVE_FEATURE_SCOPE.md) awaiting explicit owner scope decision. All TF01–20 and R17 remain open. Scope approval is not technical freeze.
 
 TF12 owner product scope approved: [exact slice decision](../feasibility/TF12_SCOPE_APPROVAL.md). Earlier pending scope note historical; technical TF12 and all TF01–20 remain OPEN. [TF06](../feasibility/EG02_TF06_SCHEMA_REFINEMENT.md) and [TF08](../feasibility/EG02_TF08_WIRE_REFINEMENT.md) refinements candidate only; R17 open. No executable authority.
+
+TF07 domain-first review authorized, [candidate v0.3](../feasibility/EG02_TF07_DOMAIN_GOVERNANCE.md) and [cross-contract reconciliation](../feasibility/EG02_TF07_SCHEMA_WIRE_RECONCILIATION.md) documented; DG01–08 owner/domain/QA review pending. All DD01–10, TF01–20, EC01–06 and R17 OPEN; TF12 product scope unchanged. No technical freeze.
