@@ -1,6 +1,6 @@
 # Roadmap and repository workflow
 
-Current phase: Discovery. Approved decisions: cross-platform, local-only, Adaptive Personal Trainer, Balanced Approval Governance, Conservative Adaptive Program, Original-First Hybrid Media, Balanced Data Protection. No implementation until discovery sign-off and appropriate design decisions.
+Current phase: Discovery. Approved decisions: cross-platform, local-only, Adaptive Personal Trainer, Balanced Approval Governance, Conservative Adaptive Program, Original-First Hybrid Media, Balanced Data Protection, Balanced Local Security. No implementation until discovery sign-off and appropriate design decisions.
 
 | Stage | Status |
 |---|---|
@@ -9,9 +9,9 @@ Current phase: Discovery. Approved decisions: cross-platform, local-only, Adapti
 | Training domain and program governance | v0.3 baseline approved; validation pending |
 | Exercise knowledge base and evidence governance | v0.4 baseline approved; 79 candidates, review/media pending |
 | Data lifecycle and backup | v0.5 baseline approved (DC-005); technical validation pending |
-| Security & privacy governance | v0.6 draft; DC-006 pending |
-| Scope and release strategy | Next |
-| Final PRD and discovery sign-off | Pending |
+| Security & privacy governance | v0.6 baseline approved (DC-006); verification pending |
+| Scope and release strategy | v0.7 draft; DC-007 pending |
+| Final PRD and discovery sign-off | Next |
 | System architecture, schema, threat model, ADRs | Pending |
 | UI/UX and prototype | Pending |
 | Foundation and implementation | Not started |

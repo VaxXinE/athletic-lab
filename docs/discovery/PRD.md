@@ -1,6 +1,6 @@
 # Product Requirements — v0.1 (consolidated in baseline v0.2.1)
 
-Status: discovery draft, except approved decisions in DECISIONS.md. This is a public-safe consolidation of the discussion, not a verbatim chat transcript. All personal values are entered locally at onboarding.
+Status: historical consolidated draft; DC-001–006 and later specific approved governance override earlier conflicts. App lock capability mandatory, activation optional per DC-006; v0.3 seed supersedes older seed table. v0.7 scope proposed, final ID reconciliation Phase VIII. This is a public-safe consolidation of the discussion, not a verbatim chat transcript. All personal values are entered locally at onboarding.
 
 ## Vision and scope
 A beginner-friendly personal adaptive trainer for full-body hypertrophy, strength, movement quality and volleyball performance. Android and iOS must have equivalent core capabilities, no runtime network dependency, and no mandatory registration. Default program is 12 weeks with continuous training thereafter. A configurable session time budget defaults to 60 minutes. User equipment, schedule, injury limitations and goals are configurable. No medical diagnosis, guaranteed physical outcome, online social functionality, cloud synchronization, ads or subscriptions.
