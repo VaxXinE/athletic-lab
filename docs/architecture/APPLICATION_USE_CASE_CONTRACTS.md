@@ -69,3 +69,6 @@ Result union: success committed receipt (or snapshot for query), replayed receip
 | Restore | UC40 -> UC41 -> UC42 -> UC01 -> UC19 | step-up before preview, fresh activation auth, new generation, old state revoked |
 | Delete | UC45 -> UC46 -> UC01 | stale preview fails; barrier and cleanup; no old private data |
 No event bus. Postcommit notifications and projection invalidations use typed local events tagged generation/revision; authoritative transaction is source, delivery best effort. Reload current state when event missed. Use-case coordinator never calls another independent transaction inside its write; share transaction-scoped ports. No platform prompt inside transaction.
+
+
+2026-12-01: [FV05 reconciliation](../feasibility/FV05_BACKUP_RESTORE_FEASIBILITY_REVIEW.md) proposes exact UC37–42 receipt coverage, separate Verify Backup intent and local receipt reconciliation (no new UC approved), two fresh scoped proofs for private preview/activation, explicit old-generation rejection. Exact typed contract pending.

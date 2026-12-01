@@ -80,3 +80,6 @@ EG01 read-only evidence and blockers in EG01_READ_ONLY_REVIEW.md, FE001–008 pa
 
 
 2026-12-01: FE017 H2 first slice restricted to public CV001/002 primitives, independent review and explicit permission pending, no native or production claims. [Review](H2_CV001_CV002_ORACLE_SPECIFICATION.md)
+
+
+2026-12-01: [FV05 desk review](FV05_BACKUP_RESTORE_FEASIBILITY_REVIEW.md) and [existing acceptance crosswalk](FV05_BACKUP_RESTORE_ACCEPTANCE_CROSSWALK.md) clarify FE017–020/024 oracles, no new IDs or execution. Actual FV05 NOT RUN.

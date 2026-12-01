@@ -23,9 +23,9 @@
 | LT-017 | 14-day or 1 MiB diagnostic limit | Prune redacted logs only, history retained | DL-017 |
 | LT-018 | Export valid file and inspect envelope | No raw DB/SQL or plaintext user data | DL-018 |
 | LT-019 | Export while logging and verify | One revision, correct authentication | DL-019 |
-| LT-020 | Bad header/KDF, malformed JSON | Reject before costly processing or activation | DL-020 |
+| LT-020 | Bad header/KDF, malformed JSON | Outer invalid framing/params reject before KDF; malformed JSON only after successful full authentication, reject before activation | DL-020 |
 | LT-021 | Older backup with newer local data | Warn, cancel leaves current unchanged | DL-021 |
-| LT-022 | Kill at each activation boundary | Old or new complete generation with correct key | DL-022 |
+| LT-022 | Kill at each activation boundary | Old or new complete generation with correct key if eligible and verified, otherwise protected recovery-only | DL-022 |
 | LT-023 | Android to iOS then reverse | IDs, counts, units, old variant history preserved | DL-023 |
 | LT-024 | Old approved increase in backup | No auto application; fresh review | DL-024 |
 | LT-025 | Inspect Android/iOS actual backups and transfer | Private data and keys excluded where supported; report exceptions | DL-025 |
@@ -55,20 +55,22 @@
 | LT-049 | Unknown critical schema | No live changes | DL-020 |
 | LT-050 | Cancel preview | No mutation | DL-021 |
 | LT-051 | Kill during key/pointer switch | Matching complete generation | DL-022 |
-| LT-052 | New generation invalid | Rollback old | DL-022 |
+| LT-052 | New generation invalid | Explicit reviewed rollback only to eligible complete matching old generation with known anchor/barrier; otherwise recovery-only, never below deletion floor | DL-022 |
 | LT-053 | Retired unknown historical variant | Readable snapshot, no automatic prescription | DL-023 |
 | LT-054 | Restore active session | Paused, no stale timer notification | DL-023 |
 | LT-055 | iOS file replaced | Exclusion rechecked | DL-025 |
-| LT-056 | Provider cannot read back | Written/unverified, no reminder reset | DL-026 |
+| LT-056 | Provider cannot read back; separate verified-file receipt failure | Written/unverified if readback unavailable; distinguish verified file but unrecorded receipt, neither resets reminder | DL-026 |
 | LT-057 | Export canceled or truncated | No verified receipt | DL-026 |
 | LT-058 | Restore backup predating deletion | Warn data may reappear | DL-027 |
 | LT-059 | CSV export canceled | No success claim | DL-028 |
 | LT-060 | Clock moves backwards | Timer uncertain if needed | DL-031 |
 | LT-061 | Unicode passphrase and RFC primitive vectors | Same bytes and correct vectors both platforms | DL-019 |
-| LT-062 | Rollback expired during unresolved failure | Never delete only recoverable copy | DL-011 |
+| LT-062 | Rollback expired during unresolved failure | Preserve sole barrier-eligible recoverable copy; never select deleted below-floor generation | DL-011 |
 | LT-063 | Full reset completed | Keys/private files/cache removed; external files remain | DL-015 |
 | LT-064 | Interrupted staging cleanup | Remove scratch only, preserve recovery generation | DL-017 |
 | LT-065 | Restore with current restriction conflict | Hold unsafe target | DL-024 |
 | LT-066 | Notifications denied | Manual backup works | DL-033 |
 
 Release gates: all safety/integrity/crypto/compatibility cases pass, device exclusion checks, cross-platform restore, measured memory and timing, no unresolved high/critical issue. No application tests executed.
+
+2026-12-01: [FV05 acceptance crosswalk](../feasibility/FV05_BACKUP_RESTORE_ACCEPTANCE_CROSSWALK.md) clarifies existing cases; all 66 planned cases unchanged, none executed. CSV cases remain deferred per TF12, not passed.

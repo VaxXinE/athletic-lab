@@ -236,3 +236,7 @@ Public visibility does not itself grant an open-source license. License selectio
 ## Ordered feasibility before UI/UX
 - [Database and native desk review](docs/feasibility/DATABASE_NATIVE_FEASIBILITY_DESK_REVIEW.md)
 - [Ordered feasibility-to-UX handoff](docs/feasibility/ORDERED_FEASIBILITY_TO_UX_HANDOFF.md)
+
+## FV05 — Backup & Restore Feasibility
+- [Desk review](docs/feasibility/FV05_BACKUP_RESTORE_FEASIBILITY_REVIEW.md)
+- [Acceptance crosswalk](docs/feasibility/FV05_BACKUP_RESTORE_ACCEPTANCE_CROSSWALK.md)

@@ -28,3 +28,6 @@ Export after explicit destination selection and scoped fresh auth: one consisten
 
 
 2026-12-01: TF08/09 CV009 specification proposes exact synthetic empty-onboarding input text and independent oracle route; populated representative registry and golden outputs remain blocked. Suite1 unchanged; no crypto executed. [Review](../feasibility/TF08_TF09_CV009_SPECIFICATION.md)
+
+
+2026-12-01: [FV05 reconciliation](../feasibility/FV05_BACKUP_RESTORE_FEASIBILITY_REVIEW.md) retains suite1 and proposes explicit export receipt/snapshot coverage semantics, immutable scoped preview, same-byte destination verification and fail-closed barrier-aware restore. 256MiB format cap not device cap; simultaneous full buffers exceed PB14 candidate; exact common cap, P2, parser/receipt schema and independent golden pending. No wire or format adopted.

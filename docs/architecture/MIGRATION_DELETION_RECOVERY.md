@@ -48,3 +48,6 @@ Explicit selection (set/session/date/category/health/decision), dependency previ
 | No usable backup / damaged hardware | explain limitation, explicit reset only; no promised salvage |
 | External backup older than deletion | explicit preview/resurrection warning and replacement, no merge |
 No recovery file uploaded. Rollback is not independent backup. RPO ordinary acknowledged commit zero on healthy storage; device loss limited to last independent verified backup; RTO targets unmeasured. Redacted logs 14d/1MiB candidate, staging cleanup after operation/cancel/restart, no personal note/key or external path. Review recovery with synthetic fault injection after permission.
+
+
+2026-12-01: [FV05 reconciliation](../feasibility/FV05_BACKUP_RESTORE_FEASIBILITY_REVIEW.md) clarifies explicit ordinary rollback only with eligible matching generation, known anchor and floor, no silent restoration below floor. External independent backup may intentionally resurrect logical data only by warned explicit restore with new generation, floor unchanged. Actual durability not verified.
