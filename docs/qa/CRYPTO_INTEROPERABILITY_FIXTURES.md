@@ -12,7 +12,7 @@ Public standards vectors, no app keys, no crypto run or generated app ciphertext
 | CV-008 | Android export -> iOS import and reverse; exact logical revision and frozen targets | Equivalent values, no device-key dependence, new local generation |
 | CV-009 | Full suite1 known-answer with no KDF secret/AD and fixed synthetic payload | Golden ciphertext/tag pending independent generation and verification after authorization; not claimed complete |
 | CV-010 | Authentication correct, payload hostile/duplicate keys | Strict schema rejects, no live change |
-CV-001 uses optional secret/AD not exposed by some high-level library APIs; verify upstream native primitive against vector or documented independently tested conformance plus separate production-profile vector CV-009. No reduction of production KDF params. CV-002 source includes complete ciphertext; compare all bytes, not tag alone. CV-009 requires two independent reviewed implementations and frozen nested schema. Do not call crypto verification complete until both native platforms pass. 
+CV-001 uses optional secret/AD not exposed by some high-level library APIs; verify upstream native primitive against vector or documented independently tested conformance plus separate production-profile vector CV-009. No reduction of production KDF params. CV-002 source includes complete ciphertext; compare all bytes, not tag alone. CV-009 requires two independent reviewed implementations and exact independently reviewed pinned test fixture (not project technical freeze). Do not call crypto verification complete until both native platforms pass. 
 Sources: [RFC9106 section 5.3](https://www.rfc-editor.org/rfc/rfc9106.html#section-5.3), [RFC8439 section 2.8.2](https://www.rfc-editor.org/rfc/rfc8439.html#section-2.8.2), [RFC8259](https://www.rfc-editor.org/rfc/rfc8259).
 
 
@@ -20,3 +20,6 @@ Sources: [RFC9106 section 5.3](https://www.rfc-editor.org/rfc/rfc9106.html#secti
 
 
 2026-12-01: CV-009 populated paper subparts P1/P2 added as specification, no new IDs, independent outputs or runtime tests; exact registry and P2 bytes remain pending. [Decision review](../feasibility/TF09_POPULATED_CV009_REVIEW_SPECIFICATION.md)
+
+
+2026-12-01: CV001/002 exact public RFC inputs and expected full outputs documented in H2 specification. Source cryptography2.9.0 explicitly supports optionalSecret/associatedData. No crypto run or new tests, CV009 pending. [Review](../feasibility/H2_CV001_CV002_ORACLE_SPECIFICATION.md)

@@ -36,3 +36,6 @@ No claim zero vulnerabilities. No installed version graph, no application binary
 
 
 2026-12-01: Provider source consolidation: mandatory MAC verification, no sensitive debug, exact artifact/config and ancillary evidence; both providers HOLD. SDK-first dependency comparison candidate only, no admission. [Review](TF02_TF03_PROVIDER_CONSOLIDATION.md)
+
+
+2026-12-01: Three exact source candidates and selected license/API blobs, direct Dart edges and Libsodium release archive metadata reviewed; full graph and actual binary proof pending, no admission. [Review](H0_H1_SOURCE_AND_HOST_PREFLIGHT.md)

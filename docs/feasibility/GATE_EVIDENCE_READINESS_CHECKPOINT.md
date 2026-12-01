@@ -11,3 +11,5 @@
 ## Decision
 EG01/02 PARTIAL, exits NOT PASSED; EG03 entry NOT READY, all later scopes NOT AUTHORIZED. TC-D approval does not close any TF/EB/DD/EC/R17. Existing 40/35,15 nested locations,106 V assignments,34 reasons,51 UC,79 candidate variants/0 reviewed,29 paper metrics,259 ARQ/164 product/116 rules and950 planned checks unchanged. 20 TF,14 EB,10 DD,6 EC and R17 open. Zero executable tests or artifacts. 
 Recommend next: targeted read-only first-slice entry closure (H0 if needed, H1/H2 exact source/host/oracle preflight), private evidence and independent review; no request to run until exact conditions met. No more broad architectural redesign solely to increase documents. No automatic experiment authorization, install, diagnostics, executable activity, coding, CI, build, signing, spend, professional engagement, account/admin change or technical freeze.
+
+2026-12-01: First-slice review delivered; exact RFC vectors and selected source identities, metadata, proposed scope. Actual host/tool/graph/archive/independence/review/limits still blocked, EG03 NOT READY. [Review](FIRST_SLICE_ENTRY_CLOSURE_CHECKPOINT.md)

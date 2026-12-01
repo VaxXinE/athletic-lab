@@ -46,3 +46,6 @@ Owner chose B — Controlled Parallel Feasibility on 2026-12-01. EA-CONTRACT app
 
 
 2026-12-01: Owner explicitly approved all TC-D01–08 provisional technical directions and authorized Gate Evidence & Feasibility Authorization Readiness Review under EA-READ/EA-CONTRACT only. No candidates unapproved; no EA-HOST/NATIVE/OPT/CONTENT/CI/IMPLEMENT/RELEASE or diagnostics/install/resolution/executable/coding/build/signing/spend/freeze permission. [Readiness review](TECHNICAL_CANDIDATE_DIRECTION_APPROVAL.md)
+
+
+2026-12-01: Owner chose C first-slice entry closure in EA-READ/EA-CONTRACT; docs only, no diagnostics, acquisition, resolution, crypto, code, build, CI/signing/spend/freeze. H0/H1/H2 not authorized. [Review](FIRST_SLICE_ENTRY_CLOSURE_CHECKPOINT.md)

@@ -77,3 +77,6 @@ EG01 read-only evidence and blockers in EG01_READ_ONLY_REVIEW.md, FE001–008 pa
 
 
 2026-12-01: Gate readiness review preserves FE-001–032; proposed H0–H4/N1–N4 navigation labels are NOT authorized and NOT RUN. FE-017 immutable reviewed test fixture input does not require project technical freeze; FE-016 old sole usable copy protected only if eligible under committed deletion floor. [Readiness review](PROPOSED_FEASIBILITY_EXPERIMENT_BOUNDARIES.md)
+
+
+2026-12-01: FE017 H2 first slice restricted to public CV001/002 primitives, independent review and explicit permission pending, no native or production claims. [Review](H2_CV001_CV002_ORACLE_SPECIFICATION.md)
