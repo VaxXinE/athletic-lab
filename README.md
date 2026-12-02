@@ -422,3 +422,6 @@ UX01–08 owner-approved provisional design; development planning delivered for 
 
 
 2026-12-02: [ISA owner authorization](docs/planning/ISA_OWNER_AUTHORIZATION.md): CP-B6/B7, F18b and audit accepted with limitations; ISA-01/02 authorized, no gate closure.
+
+
+2026-12-02: [ISA-01 reconciliation](docs/planning/ISA_01_REGRESSION_RECONCILIATION.md) and [ISA-02 synthetic journeys](docs/planning/ISA_02_SYNTHETIC_JOURNEYS.md) source delivered; SDK execution pending, no alpha acceptance or production gate closure.

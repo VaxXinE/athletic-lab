@@ -205,3 +205,6 @@ Owner chose B — Controlled Parallel Feasibility on 2026-12-01. EA-CONTRACT app
 
 
 2026-12-02: [ISA owner authorization](../planning/ISA_OWNER_AUTHORIZATION.md): CP-B6/B7, F18b and audit accepted with limitations; ISA-01/02 authorized, no gate closure.
+
+
+2026-12-02: [ISA-01 reconciliation](../planning/ISA_01_REGRESSION_RECONCILIATION.md) and [ISA-02 synthetic journeys](../planning/ISA_02_SYNTHETIC_JOURNEYS.md) source delivered; SDK execution pending, no alpha acceptance or production gate closure.
