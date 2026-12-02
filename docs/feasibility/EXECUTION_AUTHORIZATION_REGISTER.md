@@ -91,3 +91,6 @@ Owner chose B — Controlled Parallel Feasibility on 2026-12-01. EA-CONTRACT app
 
 
 2026-12-02: Owner selected C — Alternative Personal Host as the provisional H1/H2 host direction, subject to separate H0 assessment and admission. [Generic status](H0_LIMITED_OWNER_DIAGNOSTIC_STATUS.md). Existing host remains HOLD. No new executable authority or transfer of prior host evidence; separately review applicable H0 diagnostic scope before any new-host commands. H1/H2 remain blocked, not authorized, not run. UX04 paused; no gate waiver, install, configuration, acquisition/resolution, experiment, build, signing, spend or freeze. Generic documentation only.
+
+
+2026-12-02: Owner selected B — Controlled Minimal Remediation for the alternative host, retaining zero-cost and existing resources. Owner-side read-only assessment and generic documentation only; [H0 status](H0_LIMITED_OWNER_DIAGNOSTIC_STATUS.md). Separate explicit permission for each actual remediation action remains required. Host HOLD, H1/H2 not authorized/not run, UX04 paused; all gates unchanged.
