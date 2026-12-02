@@ -187,3 +187,6 @@ Owner chose B — Controlled Parallel Feasibility on 2026-12-01. EA-CONTRACT app
 
 
 2026-12-02: [Controlled parallel authorization](../planning/CONTROLLED_PARALLEL_OWNER_AUTHORIZATION.md): paper readiness and synthetic feature development only, no provider or native execution.
+
+
+2026-12-02: [Controlled parallel roadmap](../planning/CONTROLLED_PARALLEL_ROADMAP.md) and CP-A1 paper preparation; no trial or production authorization.
