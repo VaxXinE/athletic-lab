@@ -2,6 +2,7 @@ import 'package:athletic_lab_dev01/features/catalog/domain/sample_equipment.dart
 import 'package:athletic_lab_dev01/app/navigation/preview_navigation.dart';
 import 'package:athletic_lab_dev01/app/app_section.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:athletic_lab_dev01/features/intelligence/domain/sample_review.dart';
 void main(){
   test('known zero pairs distinct from unknown; collars and paired plates counted',(){
     final g=SampleEquipment();
@@ -18,6 +19,15 @@ void main(){
     expect(g.setPairs(-1),isFalse);expect(g.revision,r);
     g.setPairs(0);expect(g.revision,r+1);g.setPairs(0);expect(g.revision,r+1);
     g.clear();expect(g.pairs,isNull);
+  });
+  test('gear fact change invalidates earlier HOLD review',(){
+    final n=PreviewNavigation()..openReadyFixture()..open('decision-review');
+    expect(n.captureReview('sample-1'),isTrue);
+    n.select(AppSection.profile);n.open('equipment');
+    expect(n.setGearPairs(1),isTrue);
+    n.select(AppSection.home);
+    expect(n.review!.isStale(n.reviewStamp),isTrue);
+    expect(n.respondReview(ReviewChoice.acknowledged),isFalse);
   });
   test('coordinator only permits editing idle equipment context; lock/reset behavior',(){
     final n=PreviewNavigation()..openReadyFixture();

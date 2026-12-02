@@ -20,3 +20,6 @@ For each increment record source SHA, contract trace, changes, tests authored vs
 
 
 2026-12-02: CP-A1/B1/B2 owner approved; CP-A2/B3–B5 authorized under [increment approval](CP_A2_B3_B5_OWNER_AUTHORIZATION.md).
+
+
+2026-12-02: [CP-A2/B3–B5 delivery](CP_A2_B3_B5_DELIVERY.md). Read-only provider preflight and bounded synthetic features; SDK and independent verification pending, gates unchanged.

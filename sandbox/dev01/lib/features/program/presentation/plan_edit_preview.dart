@@ -18,6 +18,7 @@ class PlanEditPreview extends StatefulWidget {
 class _PlanEditPreviewState extends State<PlanEditPreview> {
   String? _row;
   int? _after;
+  String? _message;
   @override
   Widget build(BuildContext context) {
     final rows = candidateRoster(widget.day, widget.ceiling)
@@ -32,15 +33,19 @@ class _PlanEditPreviewState extends State<PlanEditPreview> {
       if (rows.isEmpty) const Text('Tidak ada baris opsional pada pilihan ini.'),
       if (rows.isNotEmpty) LabSelection<String>(label: 'Baris opsional', selected: selected?.id,
         options: {for(final r in rows) r.id:r.source.movement},
-        onSelected: (id)=>setState((){_row=id;_after=null;})),
+        onSelected: (id)=>setState((){_row=id;_after=null;_message=null;})),
       if (selected != null) ...[
         LabSelection<int>(label:'Ceiling usulan', selected:_after != null && _after! < selected.slots ? _after : null,
           options:{for(var i=0;i<selected.slots;i++) i:'$i slot'},
-          onSelected:(v)=>setState(()=>_after=v)),
-        LabAction(label:'Tinjau perubahan contoh', onPressed:_after==null||_after!>=selected.slots?null:()=>widget.onPropose(selected.id,_after!),
+          onSelected:(v)=>setState((){_after=v;_message=null;})),
+        LabAction(label:'Tinjau perubahan contoh', onPressed:_after==null||_after!>=selected.slots?null:(){
+            final ok=widget.onPropose(selected.id,_after!);
+            if(mounted)setState(()=>_message=ok?'Usulan contoh tersedia untuk review.':'Usulan ditolak; konteks atau pilihan tidak mengizinkan perubahan.');
+          },
           state:_after==null||_after!>=selected.slots?LabActionState.unavailable:LabActionState.ready,
           reason:'Pilih jumlah slot usulan terlebih dahulu.'),
       ],
+      if (_message != null) Semantics(liveRegion:true,child:Text(_message!)),
       if (draft != null) ...[
         PreviewPanel(child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children:[
           Text('${dayLabel(draft.day)} · ${draft.row.source.movement}'),

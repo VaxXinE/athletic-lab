@@ -410,3 +410,6 @@ UX01–08 owner-approved provisional design; development planning delivered for 
 
 
 2026-12-02: CP-A1/B1/B2 owner approved; CP-A2/B3–B5 authorized under [increment approval](docs/planning/CP_A2_B3_B5_OWNER_AUTHORIZATION.md).
+
+
+2026-12-02: [CP-A2/B3–B5 delivery](docs/planning/CP_A2_B3_B5_DELIVERY.md). Read-only provider preflight and bounded synthetic features; SDK and independent verification pending, gates unchanged.
