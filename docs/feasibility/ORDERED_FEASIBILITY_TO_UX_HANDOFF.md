@@ -26,3 +26,6 @@ Do not represent this sequence as passing EG01/02, EG03/04 or EG06; all20 TF/14 
 
 
 2026-12-02: Owner authorized UX02 only after UX01; [UX02 information architecture](../ux/UX02_INFORMATION_ARCHITECTURE.md), [screen/UC trace](../ux/UX02_SCREEN_INVENTORY_AND_TRACEABILITY.md), [protected navigation](../ux/UX02_PROTECTED_NAVIGATION_AND_DISCOVERABILITY.md). UX02 desk deliverables completed; UX03 not begun, separate authorization required. Mandatory gates and H0–H2 deferred unchanged.
+
+
+2026-12-02: Owner approved provisional five-branch IA and authorized UX03 only; [UX03 journeys](../ux/UX03_USER_JOURNEYS_AND_TASK_FLOWS.md), [task trace](../ux/UX03_TASK_FLOW_TRACEABILITY.md), [state/accessibility](../ux/UX03_STATE_ACCESSIBILITY_AND_ACCEPTANCE.md). UX03 desk deliverables completed, UX04 not begun. H0–H2 deferred, zero-cost and mandatory gates unchanged.

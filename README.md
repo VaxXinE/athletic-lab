@@ -265,3 +265,9 @@ UX01 desk research completed; UX02 not started. No technical freeze or implement
 - [Screen inventory and traceability](docs/ux/UX02_SCREEN_INVENTORY_AND_TRACEABILITY.md)
 - [Protected navigation and discoverability](docs/ux/UX02_PROTECTED_NAVIGATION_AND_DISCOVERABILITY.md)
 UX02 desk design delivered; UX03 awaits authorization. No freeze or implementation.
+
+## UX03 — User Journey & Task Flow
+- [Journeys and task flows](docs/ux/UX03_USER_JOURNEYS_AND_TASK_FLOWS.md)
+- [Task-flow traceability](docs/ux/UX03_TASK_FLOW_TRACEABILITY.md)
+- [State, accessibility and acceptance](docs/ux/UX03_STATE_ACCESSIBILITY_AND_ACCEPTANCE.md)
+Owner-approved provisional five-branch IA retained; UX03 desk deliverables complete, UX04 awaits authorization. No freeze/implementation.

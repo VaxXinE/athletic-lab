@@ -33,3 +33,6 @@ UX01 research/benchmarking: separately approved read-only public pattern review,
 
 
 2026-12-02: UX02 only authorized and desk IA delivered; [UX02 information architecture](../ux/UX02_INFORMATION_ARCHITECTURE.md), [screen/UC trace](../ux/UX02_SCREEN_INVENTORY_AND_TRACEABILITY.md), [protected navigation](../ux/UX02_PROTECTED_NAVIGATION_AND_DISCOVERABILITY.md). Five-branch recommendation provisional; no task flow, visual UI, wireframe or implementation. UX03–08 not begun. No gate waiver.
+
+
+2026-12-02: UX03 authorized and delivered after approved provisional UX02 IA; [UX03 journeys](../ux/UX03_USER_JOURNEYS_AND_TASK_FLOWS.md), [task trace](../ux/UX03_TASK_FLOW_TRACEABILITY.md), [state/accessibility](../ux/UX03_STATE_ACCESSIBILITY_AND_ACCEPTANCE.md). No wireframe/visual design/prototype/implementation, UX04–08 not started. Actual gates remain pending.

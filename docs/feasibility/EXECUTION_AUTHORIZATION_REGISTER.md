@@ -64,3 +64,6 @@ Owner chose B — Controlled Parallel Feasibility on 2026-12-01. EA-CONTRACT app
 
 
 2026-12-02: Owner authorizes provisional UX02 information architecture and generic docs push only; [UX02 information architecture](../ux/UX02_INFORMATION_ARCHITECTURE.md), [screen/UC trace](../ux/UX02_SCREEN_INVENTORY_AND_TRACEABILITY.md), [protected navigation](../ux/UX02_PROTECTED_NAVIGATION_AND_DISCOVERABILITY.md). No UX03/other design phase, wireframe, visual design, app code, asset, experiment, install, CI/build/signing/spend/freeze. Prior mandatory gates unchanged.
+
+
+2026-12-02: Owner explicitly approved provisional five-branch IA and authorized UX03 journey/task-flow Markdown push only; [UX03 journeys](../ux/UX03_USER_JOURNEYS_AND_TASK_FLOWS.md), [task trace](../ux/UX03_TASK_FLOW_TRACEABILITY.md), [state/accessibility](../ux/UX03_STATE_ACCESSIBILITY_AND_ACCEPTANCE.md). No UX04, wireframe, visual UI, code, production assets, experiment, install, CI/build/signing/spend/freeze. Existing gate restrictions and H0–H2 deferred unchanged.
