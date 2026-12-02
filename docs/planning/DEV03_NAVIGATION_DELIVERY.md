@@ -58,3 +58,6 @@ DEV04 training engine and actual mode fields are not implemented; protected data
 
 ## Follow-up source review
 Workout root now reflects idle/active/paused fixture state, places session actions before static preview metrics, and exposes a return link to the synthetic summary only after explicit finish. The existing finish test was extended to cover summary re-entry and invalidation on a new session. No new test count or SDK execution. The initial structural checks are historical for the original delivery commit; source patch checks confirm summary link, conditional visibility, and a single extra widget spread. No production gate changes.
+
+
+2026-12-02: [Owner approval](DEV04_OWNER_AUTHORIZATION.md) recorded; SDK verification remains pending as specified by owner. DEV04 separately authorized.

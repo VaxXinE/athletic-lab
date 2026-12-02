@@ -366,3 +366,6 @@ UX01–08 owner-approved provisional design; development planning delivered for 
 
 ## DEV03 — Synthetic navigation
 [Delivery and context mapping](docs/planning/DEV03_NAVIGATION_DELIVERY.md) · [Local trial](sandbox/dev01/README.md). 45 registry contexts, safe root, onboarding and branch stacks, protected HOLD specimens. SDK verification pending; all production gates unchanged.
+
+
+2026-12-02: [DEV03 approved; DEV04 authorized](docs/planning/DEV04_OWNER_AUTHORIZATION.md). Synthetic training core only; production gates unchanged.

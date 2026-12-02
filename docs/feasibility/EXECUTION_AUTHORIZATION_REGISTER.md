@@ -154,3 +154,6 @@ Owner chose B — Controlled Parallel Feasibility on 2026-12-01. EA-CONTRACT app
 
 
 2026-12-02: [DEV03 delivery](../planning/DEV03_NAVIGATION_DELIVERY.md) under synthetic navigation authority. No production admission or executable product evidence; H0–H2 deferred. Next scope separately authorized.
+
+
+2026-12-02: [DEV04 authorization](../planning/DEV04_OWNER_AUTHORIZATION.md) for five synthetic training increments, tests and pushes; no production admission, H0–H2 repeat or gate waiver.
