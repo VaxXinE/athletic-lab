@@ -443,3 +443,6 @@ UX01–08 owner-approved provisional design; development planning delivered for 
 
 
 2026-12-02: [ISA-07 owner authorization](docs/planning/ISA_07_OWNER_AUTHORIZATION.md). Verified SDK baseline accepted; bounded acceptance review authorized, no gate waiver.
+
+
+2026-12-02: [ISA-07 acceptance decision](docs/planning/ISA_07_6_ALPHA_ACCEPTANCE_DECISION.md). Review delivered; formal alpha sign-off deferred. Runtime SDK baseline 155/155 unchanged; test-only patch brings expected suite to 157, pending execution. All original gates unchanged.

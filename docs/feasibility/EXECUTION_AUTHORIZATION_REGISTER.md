@@ -223,3 +223,6 @@ Owner chose B — Controlled Parallel Feasibility on 2026-12-01. EA-CONTRACT app
 
 
 2026-12-02: [ISA-07 owner authorization](../planning/ISA_07_OWNER_AUTHORIZATION.md). Verified SDK baseline accepted; bounded acceptance review authorized, no gate waiver.
+
+
+2026-12-02: [ISA-07 acceptance decision](../planning/ISA_07_6_ALPHA_ACCEPTANCE_DECISION.md). Review delivered; formal alpha sign-off deferred. Runtime SDK baseline 155/155 unchanged; test-only patch brings expected suite to 157, pending execution. All original gates unchanged.
