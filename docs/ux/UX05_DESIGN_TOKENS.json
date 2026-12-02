@@ -1,0 +1,135 @@
+{
+  "name": "Athletic Lab / Graphite & Volt",
+  "version": "1.0.0-provisional",
+  "status": "candidate design data; not Flutter implementation or final selection",
+  "color": {
+    "dark": {
+      "canvas": "#101417",
+      "surface": "#191F24",
+      "raised": "#222A30",
+      "text": "#F4F6F5",
+      "muted": "#B8C2C5",
+      "border": "#728087",
+      "accent": "#C7F45A",
+      "onAccent": "#172208",
+      "success": "#75D9A2",
+      "warning": "#FFD078",
+      "danger": "#FF9B9B",
+      "info": "#9CCBFF",
+      "focus": "#C7F45A"
+    },
+    "light": {
+      "canvas": "#F4F6F2",
+      "surface": "#FFFFFF",
+      "raised": "#E8EDE7",
+      "text": "#18211C",
+      "muted": "#4B5B52",
+      "border": "#6E7E74",
+      "accent": "#315E0C",
+      "onAccent": "#FFFFFF",
+      "success": "#17633D",
+      "warning": "#805000",
+      "danger": "#A52632",
+      "info": "#205C9C",
+      "focus": "#315E0C"
+    }
+  },
+  "typography": {
+    "family": {
+      "ios": "platform system",
+      "android": "platform system",
+      "fallback": "platform sans-serif",
+      "numeric": "tabular numerals where supported"
+    },
+    "scale": {
+      "display": {
+        "size": 32,
+        "line": 40,
+        "weight": 700
+      },
+      "title": {
+        "size": 24,
+        "line": 32,
+        "weight": 700
+      },
+      "section": {
+        "size": 20,
+        "line": 28,
+        "weight": 600
+      },
+      "body": {
+        "size": 16,
+        "line": 24,
+        "weight": 400
+      },
+      "label": {
+        "size": 14,
+        "line": 20,
+        "weight": 600
+      },
+      "caption": {
+        "size": 12,
+        "line": 18,
+        "weight": 400
+      },
+      "metric": {
+        "size": 40,
+        "line": 48,
+        "weight": 700
+      },
+      "timer": {
+        "size": 48,
+        "line": 56,
+        "weight": 700
+      }
+    }
+  },
+  "spacing": {
+    "xs": 4,
+    "sm": 8,
+    "md": 12,
+    "lg": 16,
+    "xl": 24,
+    "xxl": 32,
+    "section": 40,
+    "hero": 48
+  },
+  "radius": {
+    "small": 8,
+    "control": 12,
+    "panel": 16,
+    "large": 24,
+    "pill": 999
+  },
+  "size": {
+    "touchMin": 48,
+    "primaryActionMinHeight": 56,
+    "icon": 24,
+    "iconSmall": 20,
+    "focusOutline": 2,
+    "focusOffset": 2,
+    "pageInset": 16,
+    "wideInset": 24,
+    "contentMaxWidth": 640
+  },
+  "motion": {
+    "fastMs": 120,
+    "normalMs": 180,
+    "slowMs": 240,
+    "reducedMs": 0
+  },
+  "layout": {
+    "units": "logical design px; respect platform text scaling and safe areas",
+    "compactMinReference": 320,
+    "standardReference": 390,
+    "wideCandidateMin": 600,
+    "referenceWidthsAreReviewInputsNotPlatformSupportClaims": true
+  },
+  "rules": {
+    "themeDefaultCandidate": "system",
+    "textScaling": "do not clamp; reflow",
+    "status": "label + icon or shape; never color alone",
+    "focus": "opaque focus token on allowed adjacent surfaces; offset prevents accent-on-accent",
+    "disabled": "explicit unavailable label/reason; no opacity-only semantic state"
+  }
+}

@@ -289,3 +289,12 @@ Owner explicitly resumed UX04 and deferred H0–H2 without passing or waiving ga
 
 
 2026-12-02: UX04 owner approved; UX05 provisional visual design system authorized. [Approval](docs/ux/UX04_OWNER_APPROVAL.md). H0–H2 remain deferred, no gate waiver.
+
+
+## UX05 — Visual Design System (provisional)
+- [Design system](docs/ux/UX05_VISUAL_DESIGN_SYSTEM.md)
+- [Design tokens (JSON)](docs/ux/UX05_DESIGN_TOKENS.json)
+- [Component and state specification](docs/ux/UX05_COMPONENT_AND_STATE_SPEC.md)
+- [Contrast and context traceability](docs/ux/UX05_CONTRAST_AND_TRACEABILITY.md)
+- [Light/dark component specimens](docs/ux/UX05_COMPONENT_SPECIMENS.svg)
+Graphite & Volt candidate desk design delivered; owner review and UX06 authorization pending. H0–H2 deferred, no implementation/freeze.

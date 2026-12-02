@@ -103,3 +103,6 @@ Owner chose B — Controlled Parallel Feasibility on 2026-12-01. EA-CONTRACT app
 
 
 2026-12-02: Owner explicitly approved UX04 and authorized UX05 provisional visual design system, generic design documentation and push. [UX04 approval](../ux/UX04_OWNER_APPROVAL.md). No high-fidelity screen phase, interactive prototype, application code, dependency acquisition, installs, experiment, CI/build/signing/spend/freeze. H0–H2 deferred, not passed; mandatory gates unchanged.
+
+
+2026-12-02: UX05 provisional visual system delivered under owner-approved scope; [design system](../ux/UX05_VISUAL_DESIGN_SYSTEM.md). Candidate tokens, component specifications, static specimens and arithmetic/structural review only. UX06 not authorized; all executable scopes and mandatory gates unchanged.
