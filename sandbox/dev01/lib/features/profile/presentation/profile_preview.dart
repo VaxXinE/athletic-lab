@@ -1,14 +1,18 @@
 import 'package:flutter/material.dart';
 import '../../../core/design/preview_components.dart';
+import 'component_gallery.dart';
 
 class ProfilePreview extends StatelessWidget {
   const ProfilePreview({super.key});
   @override
-  Widget build(BuildContext context) => const PreviewPage(title: 'Profil — preview', children: [
-    PreviewNotice(title: 'Tidak ada profil pengguna', message: 'Jangan memasukkan data pribadi. Tema di menu atas hanya disimpan di memori.'),
-    PreviewPanel(child: Text('Peralatan dan tujuan — belum aktif')),
-    PreviewPanel(child: Text('Cadangan, keamanan dan kelola data — belum aktif')),
-    PreviewNotice(title: 'Proteksi production belum tersedia', tone: NoticeTone.warning,
+  Widget build(BuildContext context) => PreviewPage(title: 'Profil — preview', children: [
+    const PreviewNotice(title: 'Tidak ada profil pengguna', message: 'Jangan memasukkan data pribadi. Tema di menu atas hanya disimpan di memori.'),
+    const PreviewPanel(child: Text('Peralatan dan tujuan — belum aktif')),
+    const PreviewPanel(child: Text('Cadangan, keamanan dan kelola data — belum aktif')),
+    const PreviewNotice(title: 'Proteksi production belum tersedia', tone: NoticeTone.warning,
       message: 'Tidak ada autentikasi, enkripsi atau penyimpanan lokal pada scaffold ini.'),
+    PreviewPrimaryAction(label: 'Buka component gallery', onPressed: () {
+      Navigator.of(context).push<void>(MaterialPageRoute<void>(builder: (_) => const ComponentGallery()));
+    }),
   ]);
 }

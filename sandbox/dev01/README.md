@@ -2,7 +2,7 @@
 Synthetic only, no production entry. [Authorization](../../docs/planning/DEV01_OWNER_AUTHORIZATION.md). No athlete data, workout mutation, persistence, auth, crypto, backup, telemetry, network APIs, signing or release. Five previews and theme selector only; 45 IA contexts remain target scope. Flutter/Dart candidate floors 3.27/3.6, not tested or frozen. SDK-only direct runtime dependency; SDK flutter_test dev dependency. Native runners and lockfile intentionally absent. Six sandbox tests passed locally on 2026-12-02. No production domain or fake security abstractions.
 
 ## Local verification (2026-12-02)
-Using Flutter 3.47.4 / Dart 3.13.3, the optional trial below was created in a temporary directory without changing tracked platform files. `flutter pub get --offline` passed, `flutter analyze --no-pub` reported no issues, and `flutter test --no-pub test/design_tokens_test.dart test/app_shell_test.dart` passed all six tests. One unused import was removed from `app_tokens.dart` after the first analyzer run; these results are from the final source. See the [verification record](../../docs/planning/DEV01_DELIVERY_AND_VERIFICATION.md).
+Using Flutter 3.47.4 / Dart 3.13.3, the optional trial below was created in a temporary directory without changing tracked platform files. `flutter pub get --offline` passed, `flutter analyze --no-pub` reported no issues, and `flutter test --no-pub test/design_tokens_test.dart test/app_shell_test.dart test/component_library_test.dart test/component_gallery_test.dart` passed all six tests. One unused import was removed from `app_tokens.dart` after the first analyzer run; these results are from the final source. See the [verification record](../../docs/planning/DEV01_DELIVERY_AND_VERIFICATION.md).
 
 This verifies the synthetic Flutter source with this installed SDK. It does not verify the declared minimum SDK versions, Android/iOS builds or devices, accessibility on devices, real data handling, or any production acceptance check.
 
@@ -34,3 +34,7 @@ After tests pass, an existing configured simulator/emulator may be used with cac
 
 ## Structure
 app: navigation/theme; core/design: tokens and reusable UI; features/*/presentation: five preview branches; shared/fixtures: immutable display facts, no Flutter imports. Actual application/domain/infrastructure contracts remain in approved architecture and are not invented now. No cross-feature imports. Full target 11 modules, 45 contexts, 21 journeys, 51 UC and approved scope unchanged. [Delivery and verification](../../docs/planning/DEV01_DELIVERY_AND_VERIFICATION.md).
+
+
+## DEV02 component gallery
+Open Profil → Buka component gallery. Select theme from shell before entering. Four categories: Kontrol, Latihan, Status, Metrik. Only synthetic values, no real records. Gallery state is disposed on back; reset is only a reversible local fixture action. Stop simulasi independent of busy. Timer is display-only (no countdown or clock), decisions are mock callbacks, no actual authorization, receipt, persistence, or protected operation. See [DEV02 coverage and QA](../../docs/planning/DEV02_COMPONENT_LIBRARY_DELIVERY.md). New tests authored, not executed in assistant environment. Prior DEV01 local verification applies to its original revision only.

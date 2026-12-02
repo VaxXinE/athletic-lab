@@ -355,3 +355,7 @@ UX01–08 owner-approved provisional design; development planning delivered for 
 
 
 2026-12-02: [DEV01 owner approval and DEV02 authorization](docs/planning/DEV02_OWNER_AUTHORIZATION.md) recorded. DEV01 local sandbox analyzer and six tests passed per delivery addendum; DEV02 synthetic components authorized; no production admission.
+
+
+## DEV02 — Graphite & Volt component library
+[Component gallery and local trial](sandbox/dev01/README.md) · [Coverage and verification](docs/planning/DEV02_COMPONENT_LIBRARY_DELIVERY.md). 18/26 families represented in source, 8 deferred; 13 new widget tests NOT RUN in assistant environment. No production gate change.
