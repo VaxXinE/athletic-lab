@@ -61,8 +61,21 @@ class PreviewNavigation {
   }
   bool _expandedFixture = false;
   bool get expandedFixture => _expandedFixture;
+  final _excludedFixtureSlots = <String>{};
+  List<TrainingTarget> get availableFixtureSlots =>
+      _expandedFixture ? expandedSampleTargets : sampleTargets;
+  List<TrainingTarget> get selectedFixtureSlots => List.unmodifiable(
+      availableFixtureSlots.where((t) => !_excludedFixtureSlots.contains(t.id)));
+  bool setFixtureSlot(String id, bool included) {
+    if (!ready || current != 'train' || _session != PreviewSession.idle || _hold ||
+        !availableFixtureSlots.any((t) => t.id == id)) return false;
+    if (included) { _excludedFixtureSlots.remove(id); return true; }
+    if (!_excludedFixtureSlots.contains(id) && selectedFixtureSlots.length <= 1) return false;
+    _excludedFixtureSlots.add(id); return true;
+  }
   bool selectFixtureSize(bool expanded) {
     if (!ready || current != 'train' || _session != PreviewSession.idle || _hold) return false;
+    if (_expandedFixture != expanded) _excludedFixtureSlots.clear();
     _expandedFixture = expanded;
     return true;
   }
@@ -143,12 +156,13 @@ class PreviewNavigation {
   int _sessionRevision = 0;
   final rest = SampleRest();
   bool get canUseRest => ready && current == 'rest' && _session == PreviewSession.active && !_hold;
-  bool startRest(int now) => canUseRest && rest.start(now);
+  bool startRest(int now) => canUseRest && rest.start(now, slotId: workout.target.id, observed: workout.actual != null);
   bool skipRest(int now) => canUseRest && rest.skip(now);
   void reviewRest() { if (canUseRest) rest.reset(); }
   bool get canEditSet => ready && current == 'set-entry' && _session == PreviewSession.active && !_hold;
   bool selectTarget(String id) => ready && current == 'active' && _session == PreviewSession.active && !_hold && workout.select(id);
   bool editSet(Field field, String value) => canEditSet && workout.edit(field, value);
+  bool editRir(String value) => canEditSet && workout.editRir(value);
   void _actualChanged() { _sessionRevision++; _planContextRevision++; }
   RecordResult recordSet() {
     if (!canEditSet) return RecordResult.blocked;
@@ -244,6 +258,7 @@ class PreviewNavigation {
       workout.reset();
       sessionNotes.clear();
       _expandedFixture = false;
+      _excludedFixtureSlots.clear();
       history.clear();
       bodyMass.clear();
       readiness.clear();
@@ -352,7 +367,7 @@ class PreviewNavigation {
 
   bool startOrResume() {
     if (!ready || current != 'train' || _hold) return false;
-    if (_session == PreviewSession.idle) { workout.reset(expanded: _expandedFixture); sessionNotes.clear(); rest.reset(); _runSequence++; }
+    if (_session == PreviewSession.idle) { workout.reset(expanded: _expandedFixture, includedSlots: selectedFixtureSlots.map((t) => t.id).toSet()); sessionNotes.clear(); rest.reset(); _runSequence++; }
     rest.interrupt();
     _sessionRevision++;
     _planContextRevision++;

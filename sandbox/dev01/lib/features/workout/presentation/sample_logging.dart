@@ -25,12 +25,13 @@ class ActiveSample extends StatelessWidget {
 
 class SampleSetEditor extends StatefulWidget {
   const SampleSetEditor({super.key, required this.workout, required this.onEdit,
-    required this.onRecord, required this.onSkip, required this.onDiscard});
+    required this.onRecord, required this.onSkip, required this.onDiscard, this.onRir});
   final SampleWorkout workout;
   final bool Function(Field, String) onEdit;
   final RecordResult Function() onRecord;
   final bool Function() onSkip;
   final VoidCallback onDiscard;
+  final bool Function(String)? onRir;
   @override
   State<SampleSetEditor> createState() => _SampleSetEditorState();
 }
@@ -38,10 +39,13 @@ class _SampleSetEditorState extends State<SampleSetEditor> {
   final _controllers = <Field, TextEditingController>{};
   final _focus = <Field, FocusNode>{};
   String? _message;
+  final _rir = TextEditingController();
+  final _rirFocus = FocusNode();
 
   @override
   void initState() {
     super.initState();
+    _rir.text = widget.workout.rirDraft;
     for (final field in fieldsByMode[widget.workout.target.mode]!) {
       _controllers[field] = TextEditingController(text: widget.workout.draft[field] ?? '');
       _focus[field] = FocusNode();
@@ -51,6 +55,7 @@ class _SampleSetEditorState extends State<SampleSetEditor> {
   void dispose() {
     for (final c in _controllers.values) { c.dispose(); }
     for (final f in _focus.values) { f.dispose(); }
+    _rir.dispose(); _rirFocus.dispose();
     super.dispose();
   }
 
@@ -68,6 +73,7 @@ class _SampleSetEditorState extends State<SampleSetEditor> {
     });
     if (result == RecordResult.recorded) {
       for (final c in _controllers.values) { c.clear(); }
+      _rir.clear();
     } else if (result == RecordResult.invalid) {
       for (final entry in _controllers.entries) {
         if (entry.value.text.isNotEmpty && parseWhole(entry.value.text) == null) {
@@ -89,7 +95,15 @@ class _SampleSetEditorState extends State<SampleSetEditor> {
         for (final e in actual.fields.entries)
           if (e.value != null) Text('${fieldLabel(e.key)}: ${e.value} (contoh tercatat)'),
       ],
+      if (actual?.rir != null) Text('RIR contoh: ${actual!.rir} (subjektif)'),
       if (!terminal) ...[
+        if (widget.onRir != null && widget.workout.target.mode == ExecutionMode.sharedExternal && actual?.rir == null)
+          ExpansionTile(title: const Text('Detail opsional · RIR'), children: [
+            const Text('Perkiraan repetisi tersisa, bukan tes maksimum. Kosong = unknown. Tidak memengaruhi kelengkapan field atau rekomendasi.'),
+            LabInput(label:'RIR contoh',controller:_rir,focusNode:_rirFocus,keyboardType:TextInputType.number,
+              onChanged:(value){final ok=widget.onRir!(value);if(!ok)_rir.text=widget.workout.rirDraft;
+                setState(()=>_message=ok?null:'RIR: isi bilangan bulat nonnegatif atau kosong.');}),
+          ]),
         LabSetEntry(fields: [
           for (final field in fieldsByMode[widget.workout.target.mode]!)
             if (actual?.fields[field] == null)
@@ -108,11 +122,11 @@ class _SampleSetEditorState extends State<SampleSetEditor> {
           setState(() => _message = 'Draft contoh dibuang.');
         }),
         LabAction(label: 'Lewati slot contoh', primary: false,
-          onPressed: actual == null && widget.workout.draft.values.every((v) => v.isEmpty) ? () {
+          onPressed: actual == null && !widget.workout.hasDraftFor(widget.workout.target.id) ? () {
             final skipped = widget.onSkip();
             setState(() => _message = skipped ? 'Slot contoh dilewati, bukan nol repetisi.' : 'Skip tidak tersedia.');
           } : null,
-          state: actual == null && widget.workout.draft.values.every((v) => v.isEmpty)
+          state: actual == null && !widget.workout.hasDraftFor(widget.workout.target.id)
             ? LabActionState.ready : LabActionState.unavailable,
           reason: 'Skip hanya untuk slot tanpa observasi atau draft.'),
       ],

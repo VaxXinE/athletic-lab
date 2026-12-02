@@ -46,20 +46,35 @@ enum RecordResult { recorded, invalid, empty, terminal, blocked }
 class SampleWorkout {
   final _actuals = <String, SampleActual>{};
   final _drafts = <String, Map<Field, String>>{};
+  final _rirDrafts = <String, String>{};
+  String get rirDraft => _rirDrafts[target.id] ?? '';
+  bool editRir(String value) {
+    if (_sealed || target.mode != ExecutionMode.sharedExternal || actual?.rir != null ||
+        actual?.outcome == SetOutcome.complete || actual?.outcome == SetOutcome.skipped || value.length > 16) return false;
+    if (value.isEmpty) { _rirDrafts.remove(target.id); return true; }
+    if (parseWhole(value) == null) return false;
+    _rirDrafts[target.id] = value; return true;
+  }
   int _selected = 0;
   bool _sealed = false;
   List<TrainingTarget> _targets = sampleTargets;
   List<TrainingTarget> get targets => _targets;
   TrainingTarget get target => _targets[_selected];
-  bool hasDraftFor(String id) => _drafts[id]?.values.any((v) => v.isNotEmpty) ?? false;
+  bool hasDraftFor(String id) => (_drafts[id]?.values.any((v) => v.isNotEmpty) ?? false) || _rirDrafts.containsKey(id);
   Map<String, SampleActual> get actuals => Map.unmodifiable(_actuals);
   Map<Field, String> get draft => Map.unmodifiable(_drafts[target.id] ?? const <Field, String>{});
   SampleActual? get actual => _actuals[target.id];
   bool get sealed => _sealed;
 
-  void reset({bool expanded = false}) {
-    _targets = expanded ? expandedSampleTargets : sampleTargets;
-    _actuals.clear(); _drafts.clear(); _selected = 0; _sealed = false;
+  void reset({bool expanded = false, Set<String>? includedSlots}) {
+    final base = expanded ? expandedSampleTargets : sampleTargets;
+    if (includedSlots != null && (includedSlots.isEmpty ||
+        includedSlots.any((id) => !base.any((t) => t.id == id)))) {
+      throw ArgumentError('Invalid fixture roster');
+    }
+    _targets = includedSlots == null ? base :
+        List.unmodifiable(base.where((t) => includedSlots.contains(t.id)));
+    _actuals.clear(); _drafts.clear(); _rirDrafts.clear(); _selected = 0; _sealed = false;
   }
   bool select(String id) {
     final i = _targets.indexWhere((t) => t.id == id);
@@ -88,19 +103,20 @@ class SampleWorkout {
       added = true;
     }
     if (!added) return RecordResult.empty;
-    _actuals[target.id] = SampleActual.record(SetDraft(target, fields));
+    _actuals[target.id] = SampleActual.record(SetDraft(target, fields), rir: existing?.rir ?? parseWhole(rirDraft));
+    _rirDrafts.remove(target.id);
     _drafts.remove(target.id);
     return RecordResult.recorded;
   }
   bool skip() {
-    if (_sealed || actual != null || draft.values.any((s) => s.isNotEmpty)) return false;
+    if (_sealed || actual != null || hasDraftFor(target.id)) return false;
     _actuals[target.id] = SampleActual.skip(target);
     _drafts.remove(target.id);
     return true;
   }
   void discardDraft() {
-    if (!_sealed) _drafts.remove(target.id);
+    if (!_sealed) { _drafts.remove(target.id); _rirDrafts.remove(target.id); }
   }
-  bool get hasDrafts => _drafts.values.any((d) => d.values.any((s) => s.isNotEmpty));
-  void seal() { _sealed = true; _drafts.clear(); }
+  bool get hasDrafts => _rirDrafts.isNotEmpty || _drafts.values.any((d) => d.values.any((s) => s.isNotEmpty));
+  void seal() { _sealed = true; _drafts.clear(); _rirDrafts.clear(); }
 }

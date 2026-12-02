@@ -14,6 +14,7 @@ import 'navigation/context_registry.dart';
 import 'navigation/context_specimen.dart';
 import 'navigation/preview_navigation.dart';
 import '../features/workout/presentation/session_lifecycle_preview.dart';
+import '../features/workout/application/sample_workout.dart';
 
 class AppShell extends StatefulWidget {
   const AppShell({super.key, required this.themeMode, required this.onThemeChanged});
@@ -74,6 +75,16 @@ class _AppShellState extends State<AppShell> with WidgetsBindingObserver {
             options: const {false: '7 slot · 1 per mode', true: '14 slot · 2 per mode'},
             onSelected: (value) => _change(() => _nav.selectFixtureSize(value))),
           const Text('Pilihan hanya berlaku untuk sesi contoh berikutnya. Terpisah dari ceiling program A/B/C.'),
+          ExpansionTile(title: Text('Pilih slot contoh (${_nav.selectedFixtureSlots.length})'),
+            children: [
+              const Text('Pilihan manual fixture, bukan perubahan prescription. Minimal satu slot.'),
+              for (final t in _nav.availableFixtureSlots)
+                CheckboxListTile(title: Text(sampleSlotLabel(t)),
+                  value: _nav.selectedFixtureSlots.any((selected) => selected.id == t.id),
+                  onChanged: _nav.selectedFixtureSlots.length == 1 &&
+                    _nav.selectedFixtureSlots.single.id == t.id ? null :
+                    (value) => _change(() => _nav.setFixtureSlot(t.id, value == true))),
+            ]),
         ],
         LabAction(label: _nav.session == PreviewSession.idle ? 'Mulai sesi contoh' :
             _nav.session == PreviewSession.paused ? 'Lanjutkan sesi contoh' : 'Buka sesi contoh aktif',

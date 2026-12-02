@@ -41,6 +41,8 @@ class HistoryDetails extends StatelessWidget {
           Text(sampleSlotLabel(target)),
           Text('Target tetap: ${target.label}'),
           Text('Status: ${session.actuals[target.id]?.outcome.name ?? 'pending'}'),
+          if (target.mode == ExecutionMode.sharedExternal && session.actuals[target.id] != null && session.actuals[target.id]!.outcome != SetOutcome.skipped)
+            Text('RIR contoh: ${session.actuals[target.id]!.rir ?? 'Belum diketahui'}'),
           if (session.actuals[target.id]?.outcome != SetOutcome.skipped)
             for (final field in fieldsByMode[target.mode]!) ...[
               Text('${fieldLabel(field)}: ${session.actuals[target.id]?.fields[field]?.toString() ?? 'Belum diketahui'}'),

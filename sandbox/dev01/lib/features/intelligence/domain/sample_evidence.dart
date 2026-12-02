@@ -42,7 +42,7 @@ class SampleHistory {
     if (current == null || old == null || revisionFor(sequence) != expectedRevision ||
         old.outcome == SetOutcome.skipped || old.fields[field] == null ||
         value < 0 || value > 9007199254740991 || old.fields[field] == value) return false;
-    final actual = SampleActual.record(SetDraft(old.target, {...old.fields, field: value}));
+    final actual = SampleActual.record(SetDraft(old.target, {...old.fields, field: value}), rir: old.rir);
     final next = SampleSession(sequence, {...current.actuals, slotId: actual}, roster: current.roster, notes: current.notes);
     (_corrections[sequence] ??= []).add(next);
     _revision++;

@@ -82,7 +82,7 @@ class ContextSpecimen extends StatelessWidget {
       'active' => <Widget>[ActiveSample(workout: nav.workout, onSelect: (id) => change(() => nav.selectTarget(id))),
         SessionNotesPreview(notes: nav.sessionNotes.value, onReport: (part, report) => change(() => nav.reportSessionPart(part, report)))],
       'set-entry' => <Widget>[SampleSetEditor(key: ValueKey(nav.workout.target.id),
-        workout: nav.workout, onEdit: nav.editSet, onRecord: () {
+        workout: nav.workout, onEdit: nav.editSet, onRir: nav.editRir, onRecord: () {
           var result = RecordResult.blocked;
           change(() => result = nav.recordSet());
           return result;

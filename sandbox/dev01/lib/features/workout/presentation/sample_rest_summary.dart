@@ -31,6 +31,8 @@ class _RestDemoState extends State<RestDemo> {
     return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
       const PreviewNotice(title: 'Demo timer terpisah',
         message: 'Mulai eksplisit untuk fixture 90 detik. Tidak terkait konfirmasi durable atau aturan istirahat nyata.'),
+      if (widget.rest.slotId != null)
+        Text('Slot asal: ${widget.rest.slotId} · ${widget.rest.observed ? 'Ada actual contoh saat mulai' : 'Belum ada actual saat mulai'}'),
       if (widget.rest.state == SampleRestState.running && remaining != null)
         LabTimer(remainingSeconds: remaining, onAdjust: widget.onReview, onSkip: widget.onSkip)
       else ...[
@@ -72,6 +74,8 @@ class SampleSummary extends StatelessWidget {
           Text(sampleSlotLabel(target)),
           Text('Target: ${target.label}'),
           Text('Status: ${records[target.id]?.outcome.name ?? 'pending'}'),
+          if (target.mode == ExecutionMode.sharedExternal && records[target.id] != null && records[target.id]!.outcome != SetOutcome.skipped)
+            Text('RIR contoh: ${records[target.id]!.rir ?? 'Belum diketahui'}'),
           if (records[target.id]?.outcome != SetOutcome.skipped)
             for (final field in fieldsByMode[target.mode]!)
               Text('${fieldLabel(field)}: ${records[target.id]?.fields[field]?.toString() ?? 'Belum diketahui'}'),

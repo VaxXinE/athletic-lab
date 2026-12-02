@@ -43,12 +43,16 @@ class SetDraft {
 
 /// In-memory result only. Not a durable receipt or evidence eligibility.
 class SampleActual {
-  SampleActual.record(SetDraft draft)
+  SampleActual.record(SetDraft draft, {this.rir})
     : target = draft.target, fields = draft.fields,
       outcome = draft.complete ? SetOutcome.complete : SetOutcome.partial {
     if (!draft.hasObservation) throw ArgumentError('No observation');
+    if (rir != null && (target.mode != ExecutionMode.sharedExternal || rir! < 0 || rir! > 9007199254740991)) {
+      throw ArgumentError('Invalid fixture RIR representation');
+    }
   }
-  SampleActual.skip(this.target) : fields = const {}, outcome = SetOutcome.skipped;
+  SampleActual.skip(this.target) : fields = const {}, outcome = SetOutcome.skipped, rir = null;
+  final int? rir;
   final TrainingTarget target;
   final Map<Field, int?> fields;
   final SetOutcome outcome;
