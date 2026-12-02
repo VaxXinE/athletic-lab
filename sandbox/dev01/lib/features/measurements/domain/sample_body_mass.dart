@@ -9,6 +9,8 @@ class SampleBodyMass {
   final _entries = <BodyMassEntry>[];
   String? _draft;
   List<BodyMassEntry> get entries => List.unmodifiable(_entries);
+  BigInt? get latestDeltaGrams => _entries.length<2?null:
+      BigInt.from(_entries.last.grams)-BigInt.from(_entries[_entries.length-2].grams);
   bool get pending => _draft != null;
   String get draft => _draft ?? '';
   bool prepare() {

@@ -29,3 +29,37 @@ List<FixtureFieldDelta> adjacentRepDeltas(List<SlotEvidence> rows) {
           delta:BigInt.from(next.fields[field]!)-BigInt.from(old.fields[field]!)),
   ]);
 }
+
+/// Read-only reporting scope, never used to select progression evidence.
+enum FixtureHistoryFilter { all, unresolved, corrected }
+List<SampleSession> filterHistory(SampleHistory history, FixtureHistoryFilter filter) =>
+    List.unmodifiable(history.sessions.where((session) => switch(filter) {
+      FixtureHistoryFilter.all => true,
+      FixtureHistoryFilter.unresolved => session.pending > 0 ||
+        session.count(SetOutcome.partial) > 0 || session.count(SetOutcome.skipped) > 0,
+      FixtureHistoryFilter.corrected => history.revisionFor(session.sequence) > 0,
+    }));
+
+/// Contiguous suffix by original fixture order, not a calendar period.
+List<SlotEvidence> latestFixtureRows(List<SlotEvidence> rows, int? limit) {
+  if(limit!=null && limit<=0) throw ArgumentError('Positive display limit required');
+  return List.unmodifiable(limit==null || rows.length<=limit ? rows : rows.skip(rows.length-limit));
+}
+class FixtureSlotReport {
+  FixtureSlotReport(List<SlotEvidence> rows)
+    : total=rows.length,
+      coverage=Map.unmodifiable({for(final c in ObservationCoverage.values)c:rows.where((r)=>r.coverage==c).length}),
+      rirValues=List.unmodifiable(rows.where((r)=>r.inRoster && r.actual?.target.mode==ExecutionMode.sharedExternal &&
+        r.actual?.outcome==SetOutcome.complete && r.actual?.rir!=null).map((r)=>r.actual!.rir!).toList()..sort()),
+      rirApplicable=rows.where((r)=>r.inRoster && r.actual?.target.mode==ExecutionMode.sharedExternal &&
+        r.actual?.outcome==SetOutcome.complete).length;
+  final int total, rirApplicable;
+  final Map<ObservationCoverage,int> coverage;
+  final List<int> rirValues;
+  /// Exact twice-median (denominator 2); no floating-point rounding.
+  BigInt? get rirMedianTwice {
+    final n=rirValues.length;
+    if(n==0)return null;
+    return BigInt.from(rirValues[(n-1)~/2])+BigInt.from(rirValues[n~/2]);
+  }
+}

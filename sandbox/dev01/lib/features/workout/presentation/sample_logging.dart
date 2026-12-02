@@ -119,6 +119,7 @@ class _SampleSetEditorState extends State<SampleSetEditor> {
         LabAction(label: 'Buang draft contoh', primary: false, onPressed: () {
           widget.onDiscard();
           for (final c in _controllers.values) { c.clear(); }
+          _rir.clear();
           setState(() => _message = 'Draft contoh dibuang.');
         }),
         LabAction(label: 'Lewati slot contoh', primary: false,

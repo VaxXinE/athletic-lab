@@ -97,3 +97,6 @@ class SampleSport {
   }
   void clear() { _entries.clear(); _pending = false; _scenario = SportScenario.unknown; _revision++; }
 }
+
+List<SportHistoryEntry> filterSportByDuration(List<SportHistoryEntry> entries,SportProvenance? provenance) =>
+    List.unmodifiable(entries.where((e)=>provenance==null||e.event.duration.provenance==provenance));

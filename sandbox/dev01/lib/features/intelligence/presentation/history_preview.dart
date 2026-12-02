@@ -6,22 +6,35 @@ import '../domain/sample_evidence.dart';
 import '../domain/sample_metrics.dart';
 import '../../workout/presentation/session_lifecycle_preview.dart';
 
-class HistoryPreview extends StatelessWidget {
+class HistoryPreview extends StatefulWidget {
   const HistoryPreview({super.key, required this.history, required this.onOpen});
   final SampleHistory history;
   final ValueChanged<int> onOpen;
   @override
-  Widget build(BuildContext context) => Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+  State<HistoryPreview> createState()=>_HistoryPreviewState();
+}
+class _HistoryPreviewState extends State<HistoryPreview> {
+  FixtureHistoryFilter _filter=FixtureHistoryFilter.all;
+  @override
+  Widget build(BuildContext context) {
+    final history=widget.history;
+    final visible=filterHistory(history,_filter);
+    return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
     const PreviewNotice(title: 'Riwayat dalam memori', message: 'Urutan sesi fixture, bukan kalender atau durable history. Hilang saat reset atau restart.'),
-    if (history.sessions.isEmpty) const LabStateSurface(state: LabState.empty),
-    for (final session in history.sessions.reversed)
+    LabSelection<FixtureHistoryFilter>(label:'Filter riwayat (tampilan saja)',selected:_filter,
+      options:const {FixtureHistoryFilter.all:'Semua sesi',FixtureHistoryFilter.unresolved:'Ada slot partial/skip/pending',FixtureHistoryFilter.corrected:'Pernah dikoreksi'},
+      onSelected:(v)=>setState(()=>_filter=v)),
+    Text('${visible.length}/${history.sessions.length} sesi ditampilkan'),
+    if (visible.isEmpty) const LabStateSurface(state: LabState.empty),
+    for (final session in visible.reversed)
       PreviewPanel(child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
         Text('Sesi contoh ${session.sequence} · rev ${history.revisionFor(session.sequence)}'),
         Text('Lengkap: ${session.count(SetOutcome.complete)} · Sebagian: ${session.count(SetOutcome.partial)}'),
         Text('Dilewati: ${session.count(SetOutcome.skipped)} · Belum dicatat: ${session.pending}'),
-        LabAction(label: 'Lihat sesi contoh ${session.sequence}', primary: false, onPressed: () => onOpen(session.sequence)),
+        LabAction(label: 'Lihat sesi contoh ${session.sequence}', primary: false, onPressed: () => widget.onOpen(session.sequence)),
       ])),
   ]);
+  }
 }
 
 class HistoryDetails extends StatelessWidget {
@@ -126,9 +139,12 @@ class SampleMetricsPreview extends StatefulWidget {
 }
 class _SampleMetricsPreviewState extends State<SampleMetricsPreview> {
   String _slot = 'sample-1';
+  int _window=0;
   @override
   Widget build(BuildContext context) {
-    final rows = slotEvidence(widget.history.sessions, _slot);
+    final allRows = slotEvidence(widget.history.sessions, _slot);
+    final rows = latestFixtureRows(allRows,_window==0?null:_window);
+    final report = FixtureSlotReport(rows);
     final deltas = adjacentRepDeltas(rows);
     final complete = rows.where((r) => r.coverage == ObservationCoverage.complete).length;
     return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
@@ -136,6 +152,13 @@ class _SampleMetricsPreviewState extends State<SampleMetricsPreview> {
       LabSelection<String>(label: 'Slot', selected: _slot,
         options: {for (final t in expandedSampleTargets) t.id: sampleSlotLabel(t)},
         onSelected: (slot) => setState(() => _slot = slot)),
+      LabSelection<int>(label:'Rentang urutan sesi (bukan periode kalender)',selected:_window,
+        options:const {0:'Semua',3:'3 sesi terakhir',6:'6 sesi terakhir'},onSelected:(v)=>setState(()=>_window=v)),
+      Text('${rows.length}/${allRows.length} sesi · filter tidak mengubah evidence assistant'),
+      LabSectionList(title:'Cakupan slot dalam rentang',rows:[
+        for(final c in ObservationCoverage.values)Text('${coverageLabel(c)}: ${report.coverage[c]}'),
+        if(report.rirApplicable>0)Text('RIR subjektif (complete shared-external fixture): ${report.rirMedianTwice==null?'Tidak tersedia':'${report.rirMedianTwice}/2'} · ${report.rirValues.length}/${report.rirApplicable} diketahui'),
+      ]),
       LabMetricCard(label: 'Field lengkap', value: complete.toString(), unit: 'sesi',
         contextLabel: 'Cakupan fixture · bukan work-set eligibility', coverage: '$complete / ${rows.where((r) => r.inRoster).length} sesi ber-roster · ${rows.length} total'),
       if (rows.isEmpty) const LabStateSurface(state: LabState.empty),

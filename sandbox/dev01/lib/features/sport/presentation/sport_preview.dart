@@ -17,13 +17,20 @@ class SportSchedulePreview extends StatelessWidget {
   ]);
 }
 
-class SportLogPreview extends StatelessWidget {
+class SportLogPreview extends StatefulWidget {
   const SportLogPreview({super.key, required this.sport, required this.onSelect, required this.onPrepare, required this.onCapture, required this.onCancel});
   final SampleSport sport;
   final ValueChanged<SportScenario> onSelect;
   final VoidCallback onPrepare, onCapture, onCancel;
   @override
+  State<SportLogPreview> createState()=>_SportLogPreviewState();
+}
+class _SportLogPreviewState extends State<SportLogPreview>{
+  String _filter='all';
+  @override
   Widget build(BuildContext context) {
+    final sport=widget.sport;
+    final visible=filterSportByDuration(sport.entries,_filter=='all'?null:SportProvenance.values.byName(_filter));
     final event = sport.event;
     final numerator = event.loadNumerator;
     final totals = sport.totals;
@@ -31,17 +38,17 @@ class SportLogPreview extends StatelessWidget {
       const PreviewNotice(title: 'Event olahraga contoh', message: 'Pilih fixture untuk review; mulai event baru secara eksplisit sebelum mencatatnya. Tidak ada estimasi kontak dari durasi.'),
       LabSelection<SportScenario>(label: 'Skenario exposure', selected: sport.scenario,
         options: const {SportScenario.unknown: 'Unknown', SportScenario.observed: 'Observed',
-          SportScenario.estimated: 'Estimated', SportScenario.zeroContacts: 'Known zero'}, onSelected: onSelect),
+          SportScenario.estimated: 'Estimated', SportScenario.zeroContacts: 'Known zero'}, onSelected: widget.onSelect),
       LabSectionList(title: 'Fakta contoh', rows: [
         Text('Durasi: ${describeSportFact(event.duration, 'detik')}'),
         Text('RPE: ${describeSportFact(event.rpe, '/10')}'),
         Text('Kontak: ${describeSportFact(event.contacts, 'kontak')}'),
         Text(numerator == null ? 'Session load AU: belum diketahui' : 'Session load AU: $numerator/60 (rasio eksak)'),
       ]),
-      if (!sport.pending) LabAction(label:'Siapkan event contoh baru',onPressed:onPrepare)
+      if (!sport.pending) LabAction(label:'Siapkan event contoh baru',onPressed:widget.onPrepare)
       else ...[
-        LabAction(label:'Catat event contoh dalam memori',onPressed:onCapture),
-        LabAction(label:'Batalkan event contoh',primary:false,onPressed:onCancel),
+        LabAction(label:'Catat event contoh dalam memori',onPressed:widget.onCapture),
+        LabAction(label:'Batalkan event contoh',primary:false,onPressed:widget.onCancel),
       ],
       LabSectionList(title:'Subtotal riwayat olahraga (fixture)',rows:[
         Text('Event tercatat: ${totals.count}'),
@@ -53,8 +60,12 @@ class SportLogPreview extends StatelessWidget {
         Text('Kontak unknown: ${totals.unknownContacts} event'),
         Text('AU known subtotal: ${totals.auNumerator==null?'Tidak tersedia':'${totals.auNumerator}/60'} · ${totals.auKnown}/${totals.count} event'),
       ]),
-      if(sport.entries.isEmpty) const LabStateSurface(state:LabState.empty),
-      for(final entry in sport.entries.reversed)
+      LabSelection<String>(label:'Filter provenance durasi (daftar saja)',selected:_filter,
+        options:const {'all':'Semua event','observed':'Observed','estimated':'Estimated','unknown':'Unknown'},
+        onSelected:(v)=>setState(()=>_filter=v)),
+      Text('${visible.length}/${sport.entries.length} event ditampilkan; subtotal di atas tetap semua event.'),
+      if(visible.isEmpty) const LabStateSurface(state:LabState.empty),
+      for(final entry in visible.reversed)
         PreviewPanel(child:Column(crossAxisAlignment:CrossAxisAlignment.stretch,children:[
           Text('Event contoh ${entry.sequence}'),
           Text('Durasi: ${describeSportFact(entry.event.duration,'detik')}'),

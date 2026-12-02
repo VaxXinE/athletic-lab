@@ -48,6 +48,8 @@ class _BodyMassPreviewState extends State<BodyMassPreview> {
     LabSectionList(title:'Urutan observasi sintetis (bukan tanggal)',rows:[
       for(final e in widget.mass.entries.reversed)Text('Observasi ${e.sequence}: ${e.grams} g'),
     ]),
+    if(widget.mass.latestDeltaGrams!=null)
+      Text('Selisih dua observasi terakhir: ${widget.mass.latestDeltaGrams} g (bukan tren waktu, target atau evaluasi kesehatan).'),
     const Text('Jump trend tetap HOLD sampai profil dan metode pengukuran direview.'),
   ]);
 }
