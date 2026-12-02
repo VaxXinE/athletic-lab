@@ -196,3 +196,6 @@ Owner chose B — Controlled Parallel Feasibility on 2026-12-01. EA-CONTRACT app
 
 
 2026-12-02: [CP-A2/B3–B5 delivery](../planning/CP_A2_B3_B5_DELIVERY.md). Read-only provider preflight and bounded synthetic features; SDK and independent verification pending, gates unchanged.
+
+
+2026-12-02: [CP-A2/B3–B5 approval and CP-B6/B7/audit authorization](../planning/CP_B6_B7_AUDIT_OWNER_AUTHORIZATION.md). SDK and independent evidence pending; provider HOLD.
