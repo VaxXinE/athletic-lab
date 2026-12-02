@@ -31,6 +31,41 @@ void expectError<T>(FixtureResult<T> result, FixtureError error) {
 }
 
 void main() {
+  const shared = TrainingTarget('fixture-shared', 'fixture-exercise-shared',
+    ExecutionMode.sharedExternal, 'Fixture only');
+  SampleActual sharedActual(int? reps, int? rir) =>
+    SampleActual.record(SetDraft(shared, {Field.totalGrams:5000, Field.reps:reps}), rir:rir);
+
+  test('replay and reconciliation reject changed optional RIR including unknown versus zero', () async {
+    final db = MemoryFixtureWorkoutStore(scope:scope,targets:const {key:shared});
+    final lease=db.openFixtureAccess();
+    final original=intent('rir-1',sharedActual(12,null));
+    final first=valueOf(await db.submit(lease,original));
+    final changed=intent('rir-1',sharedActual(12,0));
+    expectError(await db.submit(lease,changed),FixtureError.conflict);
+    expectError(await db.reconcile(lease,changed),FixtureError.conflict);
+    expect(valueOf(await db.reconcile(lease,original)),same(first.receipt));
+    expect(valueOf(await db.read(lease,scope)).token.revision,1);
+    expect(valueOf(await db.read(lease,scope)).sets[key]!.effective.rir,isNull);
+  });
+  test('partial completion preserves known RIR; correction cannot replace or erase it', () async {
+    final db=MemoryFixtureWorkoutStore(scope:scope,targets:const {key:shared});
+    final lease=db.openFixtureAccess();
+    await db.submit(lease,intent('rir-1',sharedActual(null,0)));
+    for(final bad in <int?>[null,2]){
+      expectError(await db.submit(lease,intent('rir-bad',sharedActual(12,bad),revision:1,setRevision:1)),FixtureError.conflict);
+    }
+    await db.submit(lease,intent('rir-2',sharedActual(12,0),revision:1,setRevision:1));
+    for(final bad in <int?>[null,2]){
+      expectError(await db.submit(lease,intent('rir-correct-bad',sharedActual(13,bad),revision:2,setRevision:2,kind:FixtureWriteKind.correct)),FixtureError.validation);
+    }
+    await db.submit(lease,intent('rir-3',sharedActual(13,0),revision:2,setRevision:2,kind:FixtureWriteKind.correct));
+    final snapshot=valueOf(await db.read(lease,scope));
+    expect(snapshot.token.revision,3);
+    expect(snapshot.sets[key]!.revisions.map((a)=>a.rir),[0,0,0]);
+    expect(snapshot.sets[key]!.effective.fields[Field.reps],13);
+  });
+
   late MemoryFixtureWorkoutStore store;
   late FixtureAccess access;
   setUp(() {

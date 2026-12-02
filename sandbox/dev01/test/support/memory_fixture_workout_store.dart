@@ -49,7 +49,7 @@ final class MemoryFixtureWorkoutStore implements FixtureWorkoutQueries, FixtureW
       a.operationId == b.operationId && a.expected == b.expected &&
       a.key == b.key && a.expectedSetRevision == b.expectedSetRevision &&
       a.kind == b.kind && _sameTarget(a.actual.target, b.actual.target) &&
-      a.actual.outcome == b.actual.outcome &&
+      a.actual.outcome == b.actual.outcome && a.actual.rir == b.actual.rir &&
       fieldsByMode[a.actual.target.mode]!.every((f) => a.actual.fields[f] == b.actual.fields[f]);
 
   FixtureError? _admission(FixtureAccess access, FixtureWriteIntent intent) {
@@ -104,13 +104,14 @@ final class MemoryFixtureWorkoutStore implements FixtureWorkoutQueries, FixtureW
     final fields = fieldsByMode[target.mode]!;
     if (intent.kind == FixtureWriteKind.confirm && before != null) {
       if (before.outcome != SetOutcome.partial ||
+          (before.rir != null && before.rir != after.rir) ||
           fields.any((f) => before.fields[f] != null && before.fields[f] != after.fields[f]) ||
           !fields.any((f) => before.fields[f] == null && after.fields[f] != null)) {
         return const FixtureFailure(FixtureError.conflict);
       }
     }
     if (intent.kind == FixtureWriteKind.correct) {
-      if (before == null || before.outcome != after.outcome ||
+      if (before == null || before.outcome != after.outcome || before.rir != after.rir ||
           fields.any((f) => (before.fields[f] == null) != (after.fields[f] == null)) ||
           !fields.any((f) => before.fields[f] != after.fields[f])) {
         return const FixtureFailure(FixtureError.validation);
