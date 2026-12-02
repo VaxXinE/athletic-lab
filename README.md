@@ -383,3 +383,7 @@ UX01–08 owner-approved provisional design; development planning delivered for 
 
 
 2026-12-02: [DEV05 approved; DEV06.0–06.1 authorized](docs/planning/DEV06_OWNER_AUTHORIZATION.md). Nonproduction contracts and test doubles only.
+
+
+## DEV06.0–06.1 — Protected boundary and storage ports
+[Regression boundary](docs/planning/DEV06_0_REGRESSION_BOUNDARY.md) · [Storage ports and delivery](docs/planning/DEV06_1_STORAGE_PORTS_AND_DELIVERY.md). Synthetic contracts, test-only memory double, no provider/native admission or app wiring. SDK verification pending.

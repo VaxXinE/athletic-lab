@@ -54,3 +54,7 @@ Seven field-mode slots (not a complete reviewed roster). Finish explicit session
 
 ## DEV06.0 regression boundary
 Run the complete suite using an existing cached SDK in the temporary workspace above. If `flutter create` produces an unrelated template test, remove only that generated file before copying tests. SDK not available in assistant runtime; no acquisition or device diagnostics. ProtectedIntegrationBoundary is permanently HOLD in this sandbox; the generic protected panel contains no callbacks, inputs or proof UI. No runtime storage adapter is wired. Synthetic session capture rejects invalid sequence before sealing. Current test evidence pending, historical DEV01 results do not transfer.
+
+
+## DEV06.1 storage port specimen
+Pure Dart query/command interfaces under lib/features/workout/application/ports. Test-only MemoryFixtureWorkoutStore under test/support, not imported by app. Explicit simulated receipt never durable. Run full suite with existing offline SDK; dedicated test `flutter test --no-pub test/fixture_storage_ports_test.dart`. No actual storage, provider, native proof, app wiring or real data. Current SDK evidence pending.
