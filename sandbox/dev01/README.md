@@ -42,3 +42,7 @@ Open Profil → Buka component gallery. Select theme from shell before entering.
 
 ## DEV03 navigation
 Default opens synthetic boot; choose Simulasi instalasi awal (three sequential screens) or Buka contoh siap (reviewer fixture only). Five tabs preserve their context stacks; shared destinations return to origin. Reviewer scenario menu enters lock/recovery/maintenance, clears navigation and scroll bucket; lock pauses a synthetic active session. Recovery/maintenance return only through boot. Protected contexts display HOLD, no proof or operation. Start/stop/resume/finish are in-memory navigation fixtures, not actual exercise, data, or policy. Gallery remains available from profile when session idle. No lifecycle/native concealment or process restart persistence. All sandbox tests must run on this revision; no new external packages.
+
+
+## DEV04 synthetic training core
+Program and catalog expose exact candidate metadata, not prescriptions. Logger uses three independent sample slots (not full seed roster); integer grams/count input, partial completion/skip, explicit draft disposition, no durable save. Rest timer is an explicit 90-second demo, interrupted by navigation/pause/lifecycle, no cue or automatic restart. Summary in memory. To run every sandbox test on a freshly copied trial using existing cached SDK: `flutter analyze --no-pub` then `flutter test --no-pub` (remove any unrelated generated template test first; no tracked source removal). No SDK result for DEV04 yet. Use synthetic values only.

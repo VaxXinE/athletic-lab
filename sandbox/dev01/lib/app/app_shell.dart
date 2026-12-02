@@ -22,8 +22,19 @@ class AppShell extends StatefulWidget {
   State<AppShell> createState() => _AppShellState();
 }
 
-class _AppShellState extends State<AppShell> {
+class _AppShellState extends State<AppShell> with WidgetsBindingObserver {
   final _nav = PreviewNavigation();
+  final _clock = Stopwatch()..start();
+  @override
+  void initState() { super.initState(); WidgetsBinding.instance.addObserver(this); }
+  @override
+  void dispose() { WidgetsBinding.instance.removeObserver(this); _clock.stop(); super.dispose(); }
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    if (state != AppLifecycleState.resumed && mounted && _nav.session == PreviewSession.active) {
+      _change(_nav.pause);
+    }
+  }
   PageStorageBucket _bucket = PageStorageBucket();
   AppSection get _selected => _nav.branch;
   void _change(VoidCallback action) => setState(action);
@@ -64,7 +75,7 @@ class _AppShellState extends State<AppShell> {
       ]),
       'progress' => ProgressPreview(extra: links),
       'profile' => ProfilePreview(extra: links, allowGallery: _nav.session == PreviewSession.idle),
-      _ => ContextSpecimen(nav: _nav, change: _change),
+      _ => ContextSpecimen(nav: _nav, change: _change, now: () => _clock.elapsedMilliseconds),
     };
     return PopScope<Object?>(
       canPop: !_nav.canBack,
@@ -99,7 +110,7 @@ class _AppShellState extends State<AppShell> {
       body: SafeArea(bottom: false, child: Column(children: [
         Container(width: double.infinity, color: p.raised,
           padding: const EdgeInsets.all(AppTokens.spaceSm),
-          child: Text('DEV03 · NONPRODUCTION · DATA SINTETIS', style: AppTokens.caption.copyWith(color: p.warning))),
+          child: Text('DEV04 · NONPRODUCTION · DATA SINTETIS', style: AppTokens.caption.copyWith(color: p.warning))),
         if (_nav.ready && _nav.session == PreviewSession.active)
           Padding(padding: const EdgeInsets.symmetric(horizontal: AppTokens.spaceSm),
             child: LabSafetyStop(label: 'Stop sesi contoh', onStop: () => _change(_nav.pause))),

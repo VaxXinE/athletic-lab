@@ -369,3 +369,7 @@ UX01–08 owner-approved provisional design; development planning delivered for 
 
 
 2026-12-02: [DEV03 approved; DEV04 authorized](docs/planning/DEV04_OWNER_AUTHORIZATION.md). Synthetic training core only; production gates unchanged.
+
+
+## DEV04 — Synthetic training core
+[Delivery](docs/planning/DEV04_5_TIMER_SUMMARY_AND_DELIVERY.md). 79 catalog candidates, 22 seed rows, three mode-aware logging slots, explicit rest demo and summary. SDK verification pending, no production gate changed.

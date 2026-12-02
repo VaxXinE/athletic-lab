@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import '../../core/design/lab_components.dart';
 import '../../core/design/app_tokens.dart';
 import 'context_registry.dart';
+import '../../features/workout/presentation/sample_rest_summary.dart';
 import '../../features/workout/presentation/sample_logging.dart';
 import '../../features/workout/application/sample_workout.dart';
 import '../../features/program/presentation/seed_preview.dart';
@@ -10,7 +11,8 @@ import 'preview_navigation.dart';
 
 /// Context-specific synthetic display. No real data, input mutation or proof.
 class ContextSpecimen extends StatelessWidget {
-  const ContextSpecimen({super.key, required this.nav, required this.change});
+  const ContextSpecimen({super.key, required this.nav, required this.change, required this.now});
+  final int Function() now;
   final PreviewNavigation nav;
   final void Function(VoidCallback) change;
 
@@ -81,10 +83,10 @@ class ContextSpecimen extends StatelessWidget {
           change(() => result = nav.skipSet());
           return result;
         }, onDiscard: () => change(nav.discardSetDraft))],
-      'rest' => <Widget>[
-        LabTimer(remainingSeconds: null, onAdjust: () => change(nav.back), onSkip: () {}),
-        const Text('Tidak ada clock atau countdown aktif.'),
-      ],
+      'rest' => <Widget>[RestDemo(rest: nav.rest, now: now,
+        onStart: () => change(() => nav.startRest(now())),
+        onSkip: () => change(() => nav.skipRest(now())),
+        onReview: () => change(nav.reviewRest))],
       'session-actions' => <Widget>[
         action('Jeda sesi contoh', nav.pause),
         if (nav.workout.hasDrafts) const PreviewNotice(title: 'Draft belum diputuskan',
@@ -94,9 +96,7 @@ class ContextSpecimen extends StatelessWidget {
           reason: nav.workout.hasDrafts ? 'Draft masih ada.' : null),
         const Text('Tidak menghasilkan workout aktual atau catatan tersimpan.'),
       ],
-      'summary' => const <Widget>[
-        PreviewNotice(title: 'Sesi contoh berakhir', message: 'Tidak ada set terkonfirmasi atau hasil tersimpan.'),
-      ],
+      'summary' => <Widget>[SampleSummary(workout: nav.workout)],
       'decision-review' => const <Widget>[
         PreviewNotice(title: 'Usulan belum tersedia', message: 'Tidak ada evaluasi domain atau perubahan program.'),
         PreviewPanel(child: Text('Accepted dan applied akan dibedakan setelah kontrak diimplementasikan.')),

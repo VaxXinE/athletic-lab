@@ -10,7 +10,7 @@ void main() {
     await tester.tap(find.text('Buka contoh siap'));
     await tester.pumpAndSettle();
     expect(find.text('Hari ini'), findsOneWidget);
-    expect(find.text('DEV03 · NONPRODUCTION · DATA SINTETIS'), findsOneWidget);
+    expect(find.text('DEV04 · NONPRODUCTION · DATA SINTETIS'), findsOneWidget);
     await tester.tap(find.text('Lihat preview latihan'));
     await tester.pumpAndSettle();
     expect(find.text('Latihan — preview'), findsOneWidget);

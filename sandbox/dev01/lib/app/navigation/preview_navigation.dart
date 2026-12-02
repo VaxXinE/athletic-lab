@@ -1,5 +1,6 @@
 import '../app_section.dart';
 import 'context_registry.dart';
+import '../../features/workout/domain/sample_rest.dart';
 import '../../features/workout/application/sample_workout.dart';
 import '../../features/workout/domain/training_values.dart';
 import '../../features/program/domain/sample_program.dart';
@@ -24,6 +25,11 @@ class PreviewNavigation {
   int _step = 0;
   bool _finished = false;
   final workout = SampleWorkout();
+  final rest = SampleRest();
+  bool get canUseRest => ready && current == 'rest' && _session == PreviewSession.active && !_hold;
+  bool startRest(int now) => canUseRest && rest.start(now);
+  bool skipRest(int now) => canUseRest && rest.skip(now);
+  void reviewRest() { if (canUseRest) rest.reset(); }
   bool get canEditSet => ready && current == 'set-entry' && _session == PreviewSession.active && !_hold;
   bool selectTarget(String id) => ready && current == 'active' && _session == PreviewSession.active && !_hold && workout.select(id);
   bool editSet(Field field, String value) => canEditSet && workout.edit(field, value);
@@ -75,11 +81,13 @@ class PreviewNavigation {
   /// Reviewer-only fixture transition, never an authentication result.
   void enterRoot(PreviewRoot value) {
     if (value == PreviewRoot.ready) return;
+    rest.interrupt();
     if (value == PreviewRoot.locked) {
       if (_session == PreviewSession.active) _session = PreviewSession.paused;
     } else {
       _session = PreviewSession.idle;
       workout.reset();
+      rest.reset();
       _hold = false;
       _finished = false;
     }
@@ -121,6 +129,7 @@ class PreviewNavigation {
 
   bool select(AppSection branch) {
     if (!ready) return false;
+    if (current == 'rest' && branch != _branch) rest.interrupt();
     // Scoped specimens never survive switching branches.
     _dropScoped();
     _branch = branch;
@@ -157,6 +166,7 @@ class PreviewNavigation {
     if (_help) { _help = false; return true; }
     if (_root == PreviewRoot.onboarding && _step > 0) { _step--; return true; }
     if (!ready || _stacks[_branch]!.length <= 1) return false;
+    if (current == 'rest') rest.interrupt();
     _stacks[_branch]!.removeLast();
     return true;
   }
@@ -170,7 +180,7 @@ class PreviewNavigation {
 
   bool startOrResume() {
     if (!ready || current != 'train' || _hold) return false;
-    if (_session == PreviewSession.idle) workout.reset();
+    if (_session == PreviewSession.idle) { workout.reset(); rest.reset(); }
     _session = PreviewSession.active;
     _finished = false;
     _dropSessionRoutes();
@@ -181,6 +191,7 @@ class PreviewNavigation {
 
   bool pause() {
     if (!ready || _session != PreviewSession.active) return false;
+    rest.interrupt();
     _session = PreviewSession.paused;
     _dropSessionRoutes();
     return true;
@@ -195,6 +206,7 @@ class PreviewNavigation {
 
   bool finishFixture() {
     if (!ready || current != 'session-actions' || _session != PreviewSession.active || workout.hasDrafts) return false;
+    rest.reset();
     workout.seal();
     _session = PreviewSession.idle;
     _finished = true;
