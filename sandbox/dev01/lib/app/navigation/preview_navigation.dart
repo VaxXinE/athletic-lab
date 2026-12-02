@@ -1,5 +1,6 @@
 import '../app_section.dart';
 import 'context_registry.dart';
+import '../../features/program/domain/sample_plan_edit.dart';
 import '../../features/intelligence/domain/sample_review.dart';
 import '../../features/intelligence/domain/sample_assistant.dart';
 import '../../features/sport/domain/sample_sport.dart';
@@ -66,11 +67,13 @@ class PreviewNavigation {
   bool selectSport(SportScenario scenario) {
     if (!ready || current != 'sport-log') return false;
     sport.select(scenario);
+    _planContextRevision++;
     return true;
   }
   bool setFatigue(SampleRegion region, FatigueReport value) {
     if (!ready || current != 'readiness') return false;
     readiness.setReport(region, value);
+    _planContextRevision++;
     return true;
   }
   int _runSequence = 0;
@@ -86,17 +89,31 @@ class PreviewNavigation {
   RecordResult recordSet() => canEditSet ? workout.record() : RecordResult.blocked;
   bool skipSet() => canEditSet && workout.skip();
   void discardSetDraft() { if (canEditSet) workout.discardDraft(); }
+  int _planContextRevision = 0;
+  SamplePlanEdit? _planDraft;
+  int get planContextRevision => _planContextRevision;
+  SamplePlanEdit? get planDraft => ready && current == 'plan-edit' ? _planDraft : null;
+  bool proposePlanEdit(String id, int after) {
+    if (!ready || current != 'plan-edit' || _hold) return false;
+    final proposed = SamplePlanEdit.propose(_day, _ceiling, id, after, _planContextRevision);
+    if (proposed == null) return false;
+    _planDraft = proposed; return true;
+  }
+  bool respondPlanEdit(PlanDraftResponse value) =>
+      ready && current == 'plan-edit' && _planDraft?.respond(value, _planContextRevision) == true;
   SampleDay _day = SampleDay.mon;
   SeedCeiling _ceiling = SeedCeiling.a;
   SeedCeiling get ceiling => _ceiling;
   bool selectCeiling(SeedCeiling value) {
     if (!ready || current != 'plan-detail') return false;
+    if (_ceiling != value) _planContextRevision++;
     _ceiling = value;
     return true;
   }
   SampleDay get day => _day;
   bool selectDay(SampleDay day) {
     if (!ready || current != 'program') return false;
+    if (_day != day) _planContextRevision++;
     _day = day;
     return true;
   }
@@ -130,6 +147,8 @@ class PreviewNavigation {
     _branch = AppSection.home;
     _day = SampleDay.mon;
     _ceiling = SeedCeiling.a;
+    _planContextRevision++;
+    _planDraft = null;
     _guideIds.clear();
     _review = null;
     _historySelections.clear();
@@ -143,6 +162,8 @@ class PreviewNavigation {
     if (value == PreviewRoot.ready) return;
     rest.interrupt();
     _sessionRevision++;
+    _planContextRevision++;
+
     if (value == PreviewRoot.locked) {
       if (_session == PreviewSession.active) _session = PreviewSession.paused;
     } else {
@@ -252,6 +273,7 @@ class PreviewNavigation {
     if (_session == PreviewSession.idle) { workout.reset(expanded: _expandedFixture); rest.reset(); _runSequence++; }
     rest.interrupt();
     _sessionRevision++;
+    _planContextRevision++;
     _session = PreviewSession.active;
     _finished = false;
     _dropSessionRoutes();
@@ -264,6 +286,7 @@ class PreviewNavigation {
     if (!ready || _session != PreviewSession.active) return false;
     rest.interrupt();
     _sessionRevision++;
+    _planContextRevision++;
     _session = PreviewSession.paused;
     _dropSessionRoutes();
     return true;
@@ -272,6 +295,7 @@ class PreviewNavigation {
   bool setHold(bool value) {
     if (!ready || current != 'readiness') return false;
     if (_hold != value) readiness.restrictionChanged();
+    if (_hold != value) _planContextRevision++;
     _hold = value;
     if (value) pause();
     return true;
@@ -284,6 +308,7 @@ class PreviewNavigation {
     workout.seal();
     if (!history.capture(_runSequence, workout)) return false;
     _sessionRevision++;
+    _planContextRevision++;
     _session = PreviewSession.idle;
     _finished = true;
     _dropSessionRoutes();

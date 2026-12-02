@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import '../../core/design/lab_components.dart';
 import '../../core/design/app_tokens.dart';
 import 'context_registry.dart';
+import '../../features/program/presentation/plan_edit_preview.dart';
 import '../../core/design/protected_hold_panel.dart';
 import '../../features/intelligence/presentation/review_preview.dart';
 import '../../features/intelligence/presentation/history_preview.dart';
@@ -117,7 +118,11 @@ class ContextSpecimen extends StatelessWidget {
       'backup' || 'import' || 'security' || 'data-management' => const <Widget>[
         ProtectedHoldPanel(),
       ],
-      'cycle-review' || 'plan-edit' || 'goals' => const <Widget>[
+      'plan-edit' => <Widget>[PlanEditPreview(day: nav.day, ceiling: nav.ceiling,
+        draft: nav.planDraft, revision: nav.planContextRevision,
+        onPropose: (id, after) { var ok = false; change(() => ok = nav.proposePlanEdit(id, after)); return ok; },
+        onRespond: (value) => change(() => nav.respondPlanEdit(value)))],
+      'cycle-review' || 'goals' => const <Widget>[
         PreviewNotice(title: 'Tinjauan contoh', message: 'Tidak ada perubahan fase, target atau prioritas yang diterapkan.'),
       ],
       'sport-schedule' => const <Widget>[SportSchedulePreview()],
