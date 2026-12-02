@@ -1,5 +1,6 @@
 import '../app_section.dart';
 import 'context_registry.dart';
+import '../../features/intelligence/domain/sample_evidence.dart';
 import '../../features/workout/domain/sample_rest.dart';
 import '../../features/workout/application/sample_workout.dart';
 import '../../features/workout/domain/training_values.dart';
@@ -25,6 +26,8 @@ class PreviewNavigation {
   int _step = 0;
   bool _finished = false;
   final workout = SampleWorkout();
+  final history = SampleHistory();
+  int _runSequence = 0;
   final rest = SampleRest();
   bool get canUseRest => ready && current == 'rest' && _session == PreviewSession.active && !_hold;
   bool startRest(int now) => canUseRest && rest.start(now);
@@ -87,6 +90,7 @@ class PreviewNavigation {
     } else {
       _session = PreviewSession.idle;
       workout.reset();
+      history.clear();
       rest.reset();
       _hold = false;
       _finished = false;
@@ -180,7 +184,7 @@ class PreviewNavigation {
 
   bool startOrResume() {
     if (!ready || current != 'train' || _hold) return false;
-    if (_session == PreviewSession.idle) { workout.reset(); rest.reset(); }
+    if (_session == PreviewSession.idle) { workout.reset(); rest.reset(); _runSequence++; }
     rest.interrupt();
     _session = PreviewSession.active;
     _finished = false;
@@ -209,6 +213,7 @@ class PreviewNavigation {
     if (!ready || current != 'session-actions' || _session != PreviewSession.active || workout.hasDrafts) return false;
     rest.reset();
     workout.seal();
+    history.capture(_runSequence, workout);
     _session = PreviewSession.idle;
     _finished = true;
     _dropSessionRoutes();
