@@ -1,5 +1,6 @@
 import '../app_section.dart';
 import 'context_registry.dart';
+import '../../features/sport/domain/sample_sport.dart';
 import '../../features/readiness/domain/sample_readiness.dart';
 import '../../features/intelligence/domain/sample_evidence.dart';
 import '../../features/workout/domain/sample_rest.dart';
@@ -29,6 +30,12 @@ class PreviewNavigation {
   final workout = SampleWorkout();
   final history = SampleHistory();
   final readiness = SampleReadiness();
+  final sport = SampleSport();
+  bool selectSport(SportScenario scenario) {
+    if (!ready || current != 'sport-log') return false;
+    sport.select(scenario);
+    return true;
+  }
   bool setFatigue(SampleRegion region, FatigueReport value) {
     if (!ready || current != 'readiness') return false;
     readiness.setReport(region, value);
@@ -99,6 +106,7 @@ class PreviewNavigation {
       workout.reset();
       history.clear();
       readiness.clear();
+      sport.clear();
       rest.reset();
       _hold = false;
       _finished = false;

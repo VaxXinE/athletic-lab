@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import '../../core/design/lab_components.dart';
 import '../../core/design/app_tokens.dart';
 import 'context_registry.dart';
+import '../../features/sport/presentation/sport_preview.dart';
 import '../../features/readiness/presentation/readiness_preview.dart';
 import '../../features/intelligence/presentation/assistant_preview.dart';
 import '../../features/workout/presentation/sample_rest_summary.dart';
@@ -114,9 +115,8 @@ class ContextSpecimen extends StatelessWidget {
       'cycle-review' || 'plan-edit' || 'goals' => const <Widget>[
         PreviewNotice(title: 'Tinjauan contoh', message: 'Tidak ada perubahan fase, target atau prioritas yang diterapkan.'),
       ],
-      'sport-schedule' || 'sport-log' => const <Widget>[
-        PreviewNotice(title: 'Aktivitas belum dicatat', message: 'Waktu, exposure dan pemulihan belum diketahui. Tidak ada clearance.'),
-      ],
+      'sport-schedule' => const <Widget>[SportSchedulePreview()],
+      'sport-log' => <Widget>[SportLogPreview(sport: nav.sport, onSelect: (value) => change(() => nav.selectSport(value)))],
       'measurements' => const <Widget>[
         PreviewNotice(title: 'Pengukuran opsional', message: 'Tidak ada pengukuran atau tes maksimum yang dilakukan.'),
       ],
