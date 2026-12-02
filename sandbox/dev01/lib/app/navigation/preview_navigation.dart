@@ -1,5 +1,6 @@
 import '../app_section.dart';
 import 'context_registry.dart';
+import '../../features/program/domain/sample_program.dart';
 import '../../features/catalog/domain/sample_catalog.dart';
 
 enum PreviewRoot { boot, locked, recovery, maintenance, onboarding, ready }
@@ -20,6 +21,13 @@ class PreviewNavigation {
   bool _help = false;
   int _step = 0;
   bool _finished = false;
+  SampleDay _day = SampleDay.mon;
+  SampleDay get day => _day;
+  bool selectDay(SampleDay day) {
+    if (!ready || current != 'program') return false;
+    _day = day;
+    return true;
+  }
   final _guideIds = <AppSection, String>{};
   String? get guideId => current == 'guide' ? _guideIds[_branch] : null;
   final _stacks = <AppSection, List<String>>{
@@ -48,6 +56,7 @@ class PreviewNavigation {
 
   void _clearStacks() {
     _branch = AppSection.home;
+    _day = SampleDay.mon;
     _guideIds.clear();
     for (final entry in roots.entries) {
       _stacks[entry.key] = [entry.value];

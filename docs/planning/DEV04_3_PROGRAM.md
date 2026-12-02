@@ -1,0 +1,2 @@
+# DEV04.3 — Candidate program
+Exact 22 rows from SEED_PROGRAM.md (Mon7/Wed8/Fri7), A/B/C ceiling, target, rest range and priority preserved. Day browsing and detail, off-day context and explicit no automatic phase promotion or session start. Friday optional, no recovery evaluation. No applied editing, substitutions, gear solving, calendar eligibility or actual prescription. Day choice is display-only, separate from synthetic logging fixture. Two tests authored, not run. Row counts verified on source extraction. No new dependencies or production admission.

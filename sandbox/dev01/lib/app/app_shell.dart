@@ -8,6 +8,7 @@ import '../features/workout/presentation/workout_preview.dart';
 import '../features/progress/presentation/progress_preview.dart';
 import '../features/profile/presentation/profile_preview.dart';
 import 'app_section.dart';
+import '../features/program/presentation/seed_preview.dart';
 import '../core/design/lab_components.dart';
 import 'navigation/context_registry.dart';
 import 'navigation/context_specimen.dart';
@@ -47,7 +48,7 @@ class _AppShellState extends State<AppShell> {
     ];
     final Widget page = switch (current) {
       'home' => HomePreview(onViewWorkout: () => _select(AppSection.workout), extra: links),
-      'program' => ProgramPreview(extra: links),
+      'program' => ProgramPreview(extra: [SeedSchedule(day: _nav.day, onDay: (day) => _change(() => _nav.selectDay(day))), ...links]),
       'train' => WorkoutPreview(sessionLabel: switch (_nav.session) {
         PreviewSession.idle => 'Belum ada sesi contoh aktif',
         PreviewSession.active => 'Sesi contoh aktif',

@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import '../../core/design/lab_components.dart';
 import '../../core/design/app_tokens.dart';
 import 'context_registry.dart';
+import '../../features/program/presentation/seed_preview.dart';
 import '../../features/catalog/presentation/catalog_preview.dart';
 import 'preview_navigation.dart';
 
@@ -64,10 +65,7 @@ class ContextSpecimen extends StatelessWidget {
         action(nav.hold ? 'Hapus hold contoh' : 'Aktifkan hold contoh', () => nav.setHold(!nav.hold)),
         const Text('Mengubah fixture tidak menentukan kesiapan berolahraga.'),
       ],
-      'plan-detail' => const <Widget>[
-        LabExerciseFocus(name: 'Goblet Squat', mode: 'Shared implement', target: '8–12 reps (contoh)', previous: null),
-        PreviewNotice(title: 'Target contoh', message: 'Bukan hasil evaluasi peralatan atau prescription.'),
-      ],
+      'plan-detail' => <Widget>[SeedDetails(day: nav.day)],
       'catalog' => <Widget>[CatalogPreview(onGuide: (id) => change(() => nav.openCatalogGuide(id)))],
       'guide' => <Widget>[CandidateGuide(id: nav.guideId)],
       'active' => const <Widget>[
