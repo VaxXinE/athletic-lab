@@ -1,15 +1,23 @@
 import '../domain/training_values.dart';
 
-/// Three explicitly synthetic slot specimens, not a complete prescribed session.
+/// Seven explicitly synthetic slot specimens, not a complete prescribed session.
 const sampleTargets = <TrainingTarget>[
   TrainingTarget('sample-1', 'goblet-squat', ExecutionMode.sharedExternal, '8–12 reps (candidate)'),
   TrainingTarget('sample-2', 'floor-press', ExecutionMode.bilateralExternal, '8–12 reps (candidate)'),
   TrainingTarget('sample-3', 'one-arm-row', ExecutionMode.unilateralExternal, '8–12/side (candidate)'),
+  TrainingTarget('sample-4', 'bw-squat', ExecutionMode.bodyweight, 'Fixture · no target'),
+  TrainingTarget('sample-5', 'front-plank', ExecutionMode.timed, 'Fixture · no target'),
+  TrainingTarget('sample-6', 'farmer-carry', ExecutionMode.carryTime, 'Fixture · no target'),
+  TrainingTarget('sample-7', 'suitcase-carry', ExecutionMode.carryDistance, 'Fixture · no target'),
 ];
 String sampleExerciseName(String id) => switch (id) {
   'goblet-squat' => 'Goblet Squat',
   'floor-press' => 'DB Floor Press',
   'one-arm-row' => 'Supported One-Arm DB Row',
+  'bw-squat' => 'Bodyweight Squat',
+  'front-plank' => 'Forearm Plank',
+  'farmer-carry' => 'Farmer Carry (time specimen)',
+  'suitcase-carry' => 'Suitcase Carry (distance specimen)',
   _ => id,
 };
 String fieldLabel(Field field) => switch (field) {

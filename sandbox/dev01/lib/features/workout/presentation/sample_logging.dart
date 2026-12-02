@@ -10,8 +10,8 @@ class ActiveSample extends StatelessWidget {
   @override
   Widget build(BuildContext context) => Column(
     crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-      const PreviewNotice(title: 'Tiga slot logger sintetis',
-        message: 'Bukan roster lengkap program. Tidak ada data nyata, prescription atau durable save.'),
+      const PreviewNotice(title: 'Tujuh slot logger sintetis',
+        message: 'Specimen field mode, bukan profil gerakan yang direview atau roster program lengkap. Tidak ada durable save.'),
       LabSelection<String>(label: 'Pilih slot contoh', selected: workout.target.id,
         options: {for (final t in sampleTargets) t.id: sampleExerciseName(t.exerciseId)}, onSelected: onSelect),
       LabExerciseFocus(name: sampleExerciseName(workout.target.exerciseId),

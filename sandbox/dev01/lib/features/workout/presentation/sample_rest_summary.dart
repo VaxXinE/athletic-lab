@@ -58,7 +58,7 @@ class SampleSummary extends StatelessWidget {
     return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
       const PreviewNotice(title: 'Sesi contoh berakhir',
         message: 'Ringkasan hanya dari slot dalam memori. Bukan catatan workout durable atau bukti progres.'),
-      LabSectionList(title: 'Cakupan tiga slot contoh', rows: [
+      LabSectionList(title: 'Cakupan tujuh slot contoh', rows: [
         Text('Lengkap: ${count(SetOutcome.complete)}'),
         Text('Sebagian: ${count(SetOutcome.partial)}'),
         Text('Dilewati: ${count(SetOutcome.skipped)}'),

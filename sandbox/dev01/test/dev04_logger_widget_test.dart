@@ -28,6 +28,6 @@ void main() {
     await tapLabel(tester, 'Buka Opsi sesi & penghentian');
     await tapLabel(tester, 'Akhiri sesi contoh');
     expect(find.text('Lengkap: 1'), findsOneWidget);
-    expect(find.text('Belum dicatat: 2'), findsOneWidget);
+    expect(find.text('Belum dicatat: 6'), findsOneWidget);
   });
 }

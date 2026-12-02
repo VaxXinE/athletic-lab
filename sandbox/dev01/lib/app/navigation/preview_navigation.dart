@@ -151,7 +151,7 @@ class PreviewNavigation {
     if (target.scope == ContextScope.session && (_session != PreviewSession.active || _hold)) return false;
     // A scoped destination renders only a generic HOLD specimen. No proof or operation.
     if (id == 'summary' && !_finished) return false;
-    if (id == 'guide') _guideId = null;
+    if (id == 'guide') _guideIds.remove(_branch);
     _stacks[_branch]!.add(id);
     return true;
   }
@@ -181,6 +181,7 @@ class PreviewNavigation {
   bool startOrResume() {
     if (!ready || current != 'train' || _hold) return false;
     if (_session == PreviewSession.idle) { workout.reset(); rest.reset(); }
+    rest.interrupt();
     _session = PreviewSession.active;
     _finished = false;
     _dropSessionRoutes();
