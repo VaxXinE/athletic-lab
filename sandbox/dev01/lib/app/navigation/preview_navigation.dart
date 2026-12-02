@@ -80,6 +80,13 @@ class PreviewNavigation {
   bool skipSet() => canEditSet && workout.skip();
   void discardSetDraft() { if (canEditSet) workout.discardDraft(); }
   SampleDay _day = SampleDay.mon;
+  SeedCeiling _ceiling = SeedCeiling.a;
+  SeedCeiling get ceiling => _ceiling;
+  bool selectCeiling(SeedCeiling value) {
+    if (!ready || current != 'plan-detail') return false;
+    _ceiling = value;
+    return true;
+  }
   SampleDay get day => _day;
   bool selectDay(SampleDay day) {
     if (!ready || current != 'program') return false;
@@ -115,6 +122,7 @@ class PreviewNavigation {
   void _clearStacks() {
     _branch = AppSection.home;
     _day = SampleDay.mon;
+    _ceiling = SeedCeiling.a;
     _guideIds.clear();
     _review = null;
     _historySelections.clear();

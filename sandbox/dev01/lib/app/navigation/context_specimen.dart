@@ -72,7 +72,7 @@ class ContextSpecimen extends StatelessWidget {
       'readiness' => <Widget>[ReadinessPreview(readiness: nav.readiness, held: nav.hold,
         onReport: (region, value) => change(() => nav.setFatigue(region, value)),
         onHold: (value) => change(() => nav.setHold(value)))],
-      'plan-detail' => <Widget>[SeedDetails(day: nav.day)],
+      'plan-detail' => <Widget>[SeedDetails(day: nav.day, ceiling: nav.ceiling, onCeiling: (value) => change(() => nav.selectCeiling(value)))],
       'catalog' => <Widget>[CatalogPreview(onGuide: (id) => change(() => nav.openCatalogGuide(id)))],
       'guide' => <Widget>[CandidateGuide(id: nav.guideId)],
       'active' => <Widget>[ActiveSample(workout: nav.workout, onSelect: (id) => change(() => nav.selectTarget(id)))],

@@ -33,3 +33,26 @@ List<SeedRow> rowsFor(SampleDay day) => seedRows.where((r) => r.day == day).toLi
 String dayLabel(SampleDay day) => switch (day) {
   SampleDay.mon => 'Senin', SampleDay.wed => 'Rabu', SampleDay.fri => 'Jumat',
 };
+
+enum SeedCeiling { a, b, c }
+
+/// Read-only candidate rows with stable IDs within the existing seed v0.3.
+/// Not an approved prescription, set allocation or execution profile.
+class CandidateRosterRow {
+  const CandidateRosterRow(this.id, this.source, this.slots);
+  final String id;
+  final SeedRow source;
+  final int slots;
+}
+
+List<CandidateRosterRow> candidateRoster(SampleDay day, SeedCeiling ceiling) {
+  final rows = rowsFor(day);
+  return List.unmodifiable([
+    for (var i = 0; i < rows.length; i++)
+      CandidateRosterRow('seed-v03-${day.name}-${i + 1}', rows[i],
+        int.parse(rows[i].setCeilings.split('/')[ceiling.index])),
+  ]);
+}
+
+int candidateSlotCount(SampleDay day, SeedCeiling ceiling) =>
+    candidateRoster(day, ceiling).fold(0, (sum, row) => sum + row.slots);

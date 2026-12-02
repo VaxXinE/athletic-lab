@@ -19,17 +19,24 @@ class SeedSchedule extends StatelessWidget {
   );
 }
 class SeedDetails extends StatelessWidget {
-  const SeedDetails({super.key, required this.day});
+  const SeedDetails({super.key, required this.day, required this.ceiling, required this.onCeiling});
   final SampleDay day;
+  final SeedCeiling ceiling;
+  final ValueChanged<SeedCeiling> onCeiling;
   @override
   Widget build(BuildContext context) => Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
     Text(dayLabel(day)),
+    LabSelection<SeedCeiling>(label: 'Lihat ceiling kandidat (bukan fase aktif)', selected: ceiling,
+      options: const {SeedCeiling.a: 'A', SeedCeiling.b: 'B', SeedCeiling.c: 'C'}, onSelected: onCeiling),
+    Semantics(liveRegion: true, child: Text('${candidateSlotCount(day, ceiling)} slot maksimum kandidat · ${ceiling.name.toUpperCase()}')),
+    const Text('Termasuk core, timed dan carry; bukan total hipertrofi atau jumlah set yang disetujui.'),
     const Text('Set A/B/C (ceiling) · target · istirahat detik · prioritas'),
-    for (final row in rowsFor(day))
+    for (final entry in candidateRoster(day, ceiling))
       PreviewPanel(child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-        Text(row.movement), Text('Set: ${row.setCeilings} · Target: ${row.target}'),
-        Text('Rest: ${row.rest} · ${row.priority}'),
+        Text(entry.source.movement), Text('Ceiling dipilih: ${entry.slots} · A/B/C: ${entry.source.setCeilings}'),
+        Text('Target: ${entry.source.target} · Rest: ${entry.source.rest} detik'),
+        Text('Prioritas: ${entry.source.priority}'),
       ])),
-    const PreviewNotice(title: 'Belum diterapkan', message: 'Tidak ada auto-start, perubahan fase, reschedule atau pilihan substitusi otomatis.'),
+    const PreviewNotice(title: 'Belum diterapkan', message: 'Tidak ada auto-start, perubahan fase, reschedule atau pilihan substitusi otomatis. Jumat tetap opsional; seluruh eligibility belum diverifikasi.'),
   ]);
 }
