@@ -25,3 +25,6 @@
 - ISA-07.5 2aaa27cd2c8958f3608629953d1ae6e55ce4a419 — [defects and risks](ISA_07_5_DEFECT_RESIDUAL_RISK_REGISTER.md)
 - ISA-07.6 this commit — decision, no additional runtime/test changes.
 H0–H2 owner-assumed/deferred; 20 TF/14 EB/10 DD/6 EC/R17 open. No provider acquisition/install/adoption/trial, native security, production DDL, CI/signing, spending or real data. Graphite & Volt, modularity, accessibility intent, feature scope and context registry retained. No new domain policy/automatic escalation. No claim of full feature completeness, independent review, actual protected security, alpha acceptance or production readiness.
+
+
+2026-12-02 follow-up: [Alpha closure evidence receipt](ISA_07_ALPHA_CLOSURE_EVIDENCE.md). Owner reports clean analyzer (2.2s), 157 tests passed (9s), and all nine walkthrough checklist categories OK. Count reconciled; exact tested SHA not included in console output. RR01 reported regression satisfied subject to provenance; RR02/RR03 owner walkthrough positive, independent evidence pending. Formal alpha sign-off remains deferred; no residual-risk waiver or production gate closure.
