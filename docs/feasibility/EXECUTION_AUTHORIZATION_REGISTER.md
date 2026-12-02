@@ -211,3 +211,6 @@ Owner chose B — Controlled Parallel Feasibility on 2026-12-01. EA-CONTRACT app
 
 
 2026-12-02: [ISA-03–05 authorization](../planning/ISA_03_05_OWNER_AUTHORIZATION.md) records owner approval of the verified baseline and bounded further feature work.
+
+
+2026-12-02: [ISA-03–05 delivery and residual disposition](../planning/ISA_03_05_DELIVERY.md). Baseline 133/133 remains historical; new SDK verification pending.

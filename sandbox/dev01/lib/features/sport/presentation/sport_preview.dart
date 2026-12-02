@@ -61,7 +61,7 @@ class _SportLogPreviewState extends State<SportLogPreview>{
         Text('AU known subtotal: ${totals.auNumerator==null?'Tidak tersedia':'${totals.auNumerator}/60'} · ${totals.auKnown}/${totals.count} event'),
       ]),
       LabSelection<String>(label:'Filter provenance durasi (daftar saja)',selected:_filter,
-        options:const {'all':'Semua event','observed':'Observed','estimated':'Estimated','unknown':'Unknown'},
+        options:const {'all':'Semua event','observed':'Durasi observed','estimated':'Durasi estimated','unknown':'Durasi unknown'},
         onSelected:(v)=>setState(()=>_filter=v)),
       Text('${visible.length}/${sport.entries.length} event ditampilkan; subtotal di atas tetap semua event.'),
       if(visible.isEmpty) const LabStateSurface(state:LabState.empty),

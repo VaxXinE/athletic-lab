@@ -431,3 +431,6 @@ UX01–08 owner-approved provisional design; development planning delivered for 
 
 
 2026-12-02: [ISA-03–05 authorization](docs/planning/ISA_03_05_OWNER_AUTHORIZATION.md) records owner approval of the verified baseline and bounded further feature work.
+
+
+2026-12-02: [ISA-03–05 delivery and residual disposition](docs/planning/ISA_03_05_DELIVERY.md). Baseline 133/133 remains historical; new SDK verification pending.

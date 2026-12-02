@@ -64,3 +64,6 @@ Pure Dart query/command interfaces under lib/features/workout/application/ports.
 Owner-approved synthetic scope only. Current source includes CP-B1–B7, F18b and ISA reconciliation. Use an existing authorized temporary workspace with exact source from the revision under test, no generated or stale test files, existing cached SDK and package configuration. Run `flutter analyze --no-pub` and `flutter test --no-pub`; stop if configuration/cache is missing. Do not run pub resolution, SDK initialization downloads, native builds, provider code or signing under ISA authority. Record source SHA, SDK version already known/available, analyzer and suite result/count, and redacted failures; do not commit private paths or generated files. Historical DEV01 six-pass evidence is not current evidence. See ISA-01 report.
 
 2026-12-02: [ISA local SDK verification](../../docs/planning/ISA_SDK_VERIFICATION.md) completed on the current sandbox source after one constructor fix: analyzer clean, 133/133 tests passed. Native builds and production checks remain open.
+
+
+2026-12-02: [ISA-03–05 delivery and residual disposition](../../docs/planning/ISA_03_05_DELIVERY.md). Baseline 133/133 remains historical; new SDK verification pending.

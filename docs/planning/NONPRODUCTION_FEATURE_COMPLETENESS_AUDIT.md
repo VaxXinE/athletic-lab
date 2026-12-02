@@ -39,3 +39,6 @@ Source registry parsed: 45 keys (5 safe,3 bootstrap,28 privatePreview,4 session,
 
 
 2026-12-02: [ISA owner authorization](ISA_OWNER_AUTHORIZATION.md): CP-B6/B7, F18b and audit accepted with limitations; ISA-01/02 authorized, no gate closure.
+
+
+2026-12-02: [ISA-03–05 delivery and residual disposition](ISA_03_05_DELIVERY.md). Baseline 133/133 remains historical; new SDK verification pending.
