@@ -446,3 +446,6 @@ UX01–08 owner-approved provisional design; development planning delivered for 
 
 
 2026-12-02: [ISA-07 acceptance decision](docs/planning/ISA_07_6_ALPHA_ACCEPTANCE_DECISION.md). Review delivered; formal alpha sign-off deferred. Runtime SDK baseline 155/155 unchanged; test-only patch brings expected suite to 157, pending execution. All original gates unchanged.
+
+
+2026-12-02: [IARC targeted source review](docs/planning/IARC_SOURCE_REVIEW.md) and [residual-risk acceptance packet](docs/planning/IARC_RESIDUAL_RISK_ACCEPTANCE_PACKET.md). Owner positive evidence accepted; source second pass delivered, no new code/test changes. Formal alpha sign-off remains deferred pending tested-copy provenance, independent human evidence and explicit bounded risk acceptance; all production gates unchanged.

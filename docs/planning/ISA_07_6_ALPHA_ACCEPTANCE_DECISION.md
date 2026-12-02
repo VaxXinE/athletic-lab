@@ -28,3 +28,6 @@ H0–H2 owner-assumed/deferred; 20 TF/14 EB/10 DD/6 EC/R17 open. No provider acq
 
 
 2026-12-02 follow-up: [Alpha closure evidence receipt](ISA_07_ALPHA_CLOSURE_EVIDENCE.md). Owner reports clean analyzer (2.2s), 157 tests passed (9s), and all nine walkthrough checklist categories OK. Count reconciled; exact tested SHA not included in console output. RR01 reported regression satisfied subject to provenance; RR02/RR03 owner walkthrough positive, independent evidence pending. Formal alpha sign-off remains deferred; no residual-risk waiver or production gate closure.
+
+
+2026-12-02: [IARC targeted source review](IARC_SOURCE_REVIEW.md) and [residual-risk acceptance packet](IARC_RESIDUAL_RISK_ACCEPTANCE_PACKET.md). Owner positive evidence accepted; source second pass delivered, no new code/test changes. Formal alpha sign-off remains deferred pending tested-copy provenance, independent human evidence and explicit bounded risk acceptance; all production gates unchanged.
