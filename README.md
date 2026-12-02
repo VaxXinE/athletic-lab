@@ -271,3 +271,7 @@ UX02 desk design delivered; UX03 awaits authorization. No freeze or implementati
 - [Task-flow traceability](docs/ux/UX03_TASK_FLOW_TRACEABILITY.md)
 - [State, accessibility and acceptance](docs/ux/UX03_STATE_ACCESSIBILITY_AND_ACCEPTANCE.md)
 Owner-approved provisional five-branch IA retained; UX03 desk deliverables complete, UX04 awaits authorization. No freeze/implementation.
+
+
+## H0 risk-based minimal remediation
+- [Remediation and parallel source review](docs/feasibility/H0_RISK_BASED_MINIMAL_REMEDIATION.md) — owner-approved direction; host HOLD, no executable feasibility authority; UX04 paused.

@@ -94,3 +94,6 @@ Owner chose B — Controlled Parallel Feasibility on 2026-12-01. EA-CONTRACT app
 
 
 2026-12-02: Owner selected B — Controlled Minimal Remediation for the alternative host, retaining zero-cost and existing resources. Owner-side read-only assessment and generic documentation only; [H0 status](H0_LIMITED_OWNER_DIAGNOSTIC_STATUS.md). Separate explicit permission for each actual remediation action remains required. Host HOLD, H1/H2 not authorized/not run, UX04 paused; all gates unchanged.
+
+
+2026-12-02: Owner approved [risk-based minimal remediation](H0_RISK_BASED_MINIMAL_REMEDIATION.md), owner-operated firewall activation and read-only status verification only for host changes; containment desk review and EA-READ/EA-CONTRACT plus generic docs push. No new account, installation, other configuration, acquisition/resolver, harness, experiment, CI/build/signing/spend/freeze. No H1/H2 execution authority or gate waiver. UX04 paused.
