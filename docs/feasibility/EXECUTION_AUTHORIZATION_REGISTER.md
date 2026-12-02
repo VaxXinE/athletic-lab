@@ -190,3 +190,6 @@ Owner chose B — Controlled Parallel Feasibility on 2026-12-01. EA-CONTRACT app
 
 
 2026-12-02: [Controlled parallel roadmap](../planning/CONTROLLED_PARALLEL_ROADMAP.md) and CP-A1 paper preparation; no trial or production authorization.
+
+
+2026-12-02: CP-A1/B1/B2 owner approved; CP-A2/B3–B5 authorized under [increment approval](../planning/CP_A2_B3_B5_OWNER_AUTHORIZATION.md).

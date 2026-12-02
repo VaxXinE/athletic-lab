@@ -407,3 +407,6 @@ UX01–08 owner-approved provisional design; development planning delivered for 
 
 
 [Controlled parallel roadmap](docs/planning/CONTROLLED_PARALLEL_ROADMAP.md) · [CP-A1 review preparation](docs/planning/CP_A1_HARNESS_REVIEW_PREPARATION.md).
+
+
+2026-12-02: CP-A1/B1/B2 owner approved; CP-A2/B3–B5 authorized under [increment approval](docs/planning/CP_A2_B3_B5_OWNER_AUTHORIZATION.md).
