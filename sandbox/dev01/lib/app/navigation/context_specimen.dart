@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import '../../core/design/lab_components.dart';
 import '../../core/design/app_tokens.dart';
 import 'context_registry.dart';
+import '../../features/intelligence/presentation/assistant_preview.dart';
 import '../../features/workout/presentation/sample_rest_summary.dart';
 import '../../features/workout/presentation/sample_logging.dart';
 import '../../features/workout/application/sample_workout.dart';
@@ -97,10 +98,7 @@ class ContextSpecimen extends StatelessWidget {
         const Text('Tidak menghasilkan workout aktual atau catatan tersimpan.'),
       ],
       'summary' => <Widget>[SampleSummary(workout: nav.workout)],
-      'decision-review' => const <Widget>[
-        PreviewNotice(title: 'Usulan belum tersedia', message: 'Tidak ada evaluasi domain atau perubahan program.'),
-        PreviewPanel(child: Text('Accepted dan applied akan dibedakan setelah kontrak diimplementasikan.')),
-      ],
+      'decision-review' => <Widget>[AssistantPreview(history: nav.history)],
       'metric-detail' => const <Widget>[
         LabCountChart(maximum: 15, unit: 'reps', points: [
           LabChartPoint('A · fixture', 8), LabChartPoint('B · fixture', null),
