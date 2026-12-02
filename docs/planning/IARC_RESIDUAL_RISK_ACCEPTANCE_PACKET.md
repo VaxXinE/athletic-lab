@@ -29,3 +29,6 @@ RR04–05 content/domain/equipment/metrics remain open; RR06–08 provider/nativ
 - Reviewer recommendation (bounded accept / defer):
 - Owner decision (bounded accept / defer), date and acknowledgment of RR04–12 limitations:
 Accept only if RR01–03 applicable requirements are evidenced, no unresolved blocking defect, and explicit owner approval. Otherwise defer. If reviewer unavailable, continue existing synthetic evaluation only; do not relabel assistant or owner as independent reviewer. No new scope/gate authority.
+
+
+2026-12-02: [Simulator receipt and domain lane authorization](IARC_SIMULATOR_RECEIPT_AND_DOMAIN_LANE_AUTHORIZATION.md). Owner reports all nine groups Pass on named simulator and revision, observations not recorded; independent evidence and alpha sign-off remain pending. Domain/content desk work authorized; no production gate closure.

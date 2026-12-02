@@ -232,3 +232,6 @@ Owner chose B — Controlled Parallel Feasibility on 2026-12-01. EA-CONTRACT app
 
 
 2026-12-02: [IARC targeted source review](../planning/IARC_SOURCE_REVIEW.md) and [residual-risk acceptance packet](../planning/IARC_RESIDUAL_RISK_ACCEPTANCE_PACKET.md). Owner positive evidence accepted; source second pass delivered, no new code/test changes. Formal alpha sign-off remains deferred pending tested-copy provenance, independent human evidence and explicit bounded risk acceptance; all production gates unchanged.
+
+
+2026-12-02: [Simulator receipt and domain lane authorization](../planning/IARC_SIMULATOR_RECEIPT_AND_DOMAIN_LANE_AUTHORIZATION.md). Owner reports all nine groups Pass on named simulator and revision, observations not recorded; independent evidence and alpha sign-off remain pending. Domain/content desk work authorized; no production gate closure.

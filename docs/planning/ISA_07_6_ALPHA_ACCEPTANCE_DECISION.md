@@ -31,3 +31,6 @@ H0–H2 owner-assumed/deferred; 20 TF/14 EB/10 DD/6 EC/R17 open. No provider acq
 
 
 2026-12-02: [IARC targeted source review](IARC_SOURCE_REVIEW.md) and [residual-risk acceptance packet](IARC_RESIDUAL_RISK_ACCEPTANCE_PACKET.md). Owner positive evidence accepted; source second pass delivered, no new code/test changes. Formal alpha sign-off remains deferred pending tested-copy provenance, independent human evidence and explicit bounded risk acceptance; all production gates unchanged.
+
+
+2026-12-02: [Simulator receipt and domain lane authorization](IARC_SIMULATOR_RECEIPT_AND_DOMAIN_LANE_AUTHORIZATION.md). Owner reports all nine groups Pass on named simulator and revision, observations not recorded; independent evidence and alpha sign-off remain pending. Domain/content desk work authorized; no production gate closure.
