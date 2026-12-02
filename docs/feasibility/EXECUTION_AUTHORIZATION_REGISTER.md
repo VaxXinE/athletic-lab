@@ -79,3 +79,6 @@ Owner chose B — Controlled Parallel Feasibility on 2026-12-01. EA-CONTRACT app
 
 
 2026-12-02: Additional private owner-run patch availability evidence received ([H0 status](H0_LIMITED_OWNER_DIAGNOSTIC_STATUS.md)); applicable updates offered, no remediation verified or authorized. Generic disposition only. H0 HOLD, H1/H2 blocked/not authorized/not run, UX04 paused. No configuration change, acquisition, experiment, build, signing or spend; all gates unchanged.
+
+
+2026-12-02: Owner-provided SDK metadata assessed privately ([H0 status](H0_LIMITED_OWNER_DIAGNOSTIC_STATUS.md)); reported versions consistent and candidate minimum SDK constraint satisfied at metadata level only. No executable or dependency admission, upgrade, resolver or additional permission. H0 HOLD, H1/H2 blocked/not authorized/not run; UX04 paused, all mandatory gates unchanged.
