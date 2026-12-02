@@ -85,3 +85,6 @@ Owner chose B — Controlled Parallel Feasibility on 2026-12-01. EA-CONTRACT app
 
 
 2026-12-02: Additional owner-side command-location evidence received and privately assessed ([H0 status](H0_LIMITED_OWNER_DIAGNOSTIC_STATUS.md)). Location evidence is not provenance or executable admission. H0 HOLD; H1/H2 blocked/not authorized/not run; UX04 paused. No additional execution authority or configuration change; all gates retained.
+
+
+2026-12-02: Owner authorized H0 assessment and [remediation planning](H0_HOST_REMEDIATION_PLAN.md), generic Markdown push only. No remediation, account/workspace creation, configuration, install, acquisition/resolution, experiment, H1/H2, build/signing/spend/freeze authorized or performed. Host HOLD, UX04 paused, all mandatory gates retained.

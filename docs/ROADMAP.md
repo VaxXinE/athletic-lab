@@ -1,6 +1,6 @@
 # Roadmap and repository workflow
 
-Current design phase: provisional UI/UX, UX01–UX03 desk deliverables completed; UX04 awaits explicit authorization. EG01/EG02 feasibility exits remain NOT PASSED; H0–H2 deferred, no executable authority. Approved decisions: cross-platform, local-only, Adaptive Personal Trainer, Balanced Approval Governance, Conservative Adaptive Program, Original-First Hybrid Media, Balanced Data Protection, Balanced Local Security, Personal-First Production-Grade. No implementation until discovery sign-off and appropriate design decisions.
+Current work priority: H0–H2 in existing roadmap order; H0 partial/HOLD (limited owner-side read-only diagnostics and remediation planning only), H1/H2 blocked/not authorized/not run. Provisional UI/UX UX01–UX03 desk deliverables completed; UX04 paused until H0–H2 completion and separate authorization. EG01/EG02 feasibility exits remain NOT PASSED; no new executable authority. Approved decisions: cross-platform, local-only, Adaptive Personal Trainer, Balanced Approval Governance, Conservative Adaptive Program, Original-First Hybrid Media, Balanced Data Protection, Balanced Local Security, Personal-First Production-Grade. No implementation until discovery sign-off and appropriate design decisions.
 
 | Stage | Status |
 |---|---|
@@ -13,7 +13,7 @@ Current design phase: provisional UI/UX, UX01–UX03 desk deliverables completed
 | Scope and release strategy | v0.7 baseline approved (DC-007); feasibility pending |
 | Final PRD and discovery sign-off | v0.8 approved; DC-008 and architecture authorization recorded |
 | System architecture, schema, threat model, ADRs | ARD-001–008 approved design baselines; Master System Architecture v1.0 approved; physical schema, crypto protocol, dependencies and native feasibility open; [architecture roadmap](architecture/ROADMAP.md); no executable spikes or implementation authorized |
-| UI/UX and prototype | UX01–03 desk deliverables completed; UX04–08 not started |
+| UI/UX and prototype | UX01–03 desk deliverables completed; UX04 paused pending H0–H2; UX04–08 not started |
 | Foundation and implementation | Not started |
 | QA, native signing, release | Not started |
 
@@ -34,3 +34,6 @@ EA-READ approved 2026-12-01. [EG01 review](feasibility/EG01_READ_ONLY_REVIEW.md)
 
 
 2026-12-02: Owner approved Training-Centered Five-Branch Navigation provisionally; UX03 desk journey and task-flow deliverables completed ([journeys](ux/UX03_USER_JOURNEYS_AND_TASK_FLOWS.md)). UX04 next only after separate permission. No roadmap change, gate pass or freeze.
+
+
+2026-12-02: Current work priority H0–H2 in existing roadmap order before UX04, as requested by owner. [H0 remediation plan](feasibility/H0_HOST_REMEDIATION_PLAN.md) proposed; H0 PARTIAL/HOLD, H1/H2 blocked/not authorized/not run. UX01–03 preserved. No new executable authority or gate waiver.
