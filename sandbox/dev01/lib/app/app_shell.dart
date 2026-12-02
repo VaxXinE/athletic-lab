@@ -110,7 +110,7 @@ class _AppShellState extends State<AppShell> with WidgetsBindingObserver {
       body: SafeArea(bottom: false, child: Column(children: [
         Container(width: double.infinity, color: p.raised,
           padding: const EdgeInsets.all(AppTokens.spaceSm),
-          child: Text('DEV04 · NONPRODUCTION · DATA SINTETIS', style: AppTokens.caption.copyWith(color: p.warning))),
+          child: Text('NONPRODUCTION · DATA SINTETIS', style: AppTokens.caption.copyWith(color: p.warning))),
         if (_nav.ready && _nav.session == PreviewSession.active)
           Padding(padding: const EdgeInsets.symmetric(horizontal: AppTokens.spaceSm),
             child: LabSafetyStop(label: 'Stop sesi contoh', onStop: () => _change(_nav.pause))),

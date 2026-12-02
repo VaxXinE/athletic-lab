@@ -262,10 +262,11 @@ class PreviewNavigation {
   }
 
   bool finishFixture() {
-    if (!ready || current != 'session-actions' || _session != PreviewSession.active || workout.hasDrafts) return false;
+    if (!ready || current != 'session-actions' || _session != PreviewSession.active || workout.hasDrafts ||
+        !history.canCaptureSequence(_runSequence)) return false;
     rest.reset();
     workout.seal();
-    history.capture(_runSequence, workout);
+    if (!history.capture(_runSequence, workout)) return false;
     _sessionRevision++;
     _session = PreviewSession.idle;
     _finished = true;

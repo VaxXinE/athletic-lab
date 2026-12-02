@@ -14,6 +14,6 @@ class WorkoutPreview extends StatelessWidget {
     const PreviewPanel(child: Text(PreviewFixtures.session)),
     const PreviewMetric(label: 'Contoh previous · Goblet Squat', value: PreviewFixtures.sampleMass, unit: 'kg'),
     const PreviewMetric(label: 'Contoh repetisi previous', value: PreviewFixtures.sampleReps, unit: 'reps'),
-    const PreviewPanel(child: Text('Actual, timer, stop/resume dan receipt mengikuti kontrak tahap berikutnya.')),
+    const PreviewPanel(child: Text('Logger dan timer hanya contoh dalam memori. Durable receipt belum tersedia.')),
   ]);
 }

@@ -1,8 +1,8 @@
 # DEV01 — Isolated Flutter source foundation
 Synthetic only, no production entry. [Authorization](../../docs/planning/DEV01_OWNER_AUTHORIZATION.md). No athlete data, workout mutation, persistence, auth, crypto, backup, telemetry, network APIs, signing or release. Five previews and theme selector only; 45 IA contexts remain target scope. Flutter/Dart candidate floors 3.27/3.6, not tested or frozen. SDK-only direct runtime dependency; SDK flutter_test dev dependency. Native runners and lockfile intentionally absent. Six sandbox tests passed locally on 2026-12-02. No production domain or fake security abstractions.
 
-## Local verification (2026-12-02)
-Using Flutter 3.47.4 / Dart 3.13.3, the optional trial below was created in a temporary directory without changing tracked platform files. `flutter pub get --offline` passed, `flutter analyze --no-pub` reported no issues, and `flutter test --no-pub test/design_tokens_test.dart test/app_shell_test.dart test/component_library_test.dart test/component_gallery_test.dart test/preview_navigation_test.dart test/dev03_shell_test.dart` passed all six tests. One unused import was removed from `app_tokens.dart` after the first analyzer run; these results are from the final source. See the [verification record](../../docs/planning/DEV01_DELIVERY_AND_VERIFICATION.md).
+## Historical DEV01 local verification (2026-12-02; not current revision)
+Using Flutter 3.47.4 / Dart 3.13.3, the optional trial below was created in a temporary directory without changing tracked platform files. `flutter pub get --offline` passed, `flutter analyze --no-pub` reported no issues, and `flutter test` passed six tests on the DEV01 revision; this historical record is not evidence for the later test files. One unused import was removed from `app_tokens.dart` after the first analyzer run; these results are from the final source. See the [verification record](../../docs/planning/DEV01_DELIVERY_AND_VERIFICATION.md).
 
 This verifies the synthetic Flutter source with this installed SDK. It does not verify the declared minimum SDK versions, Android/iOS builds or devices, accessibility on devices, real data handling, or any production acceptance check.
 
@@ -25,7 +25,7 @@ Use an existing SDK and cached artifacts. From root of a local repository clone,
   cd "$trial"
   flutter pub get --offline
   flutter analyze --no-pub
-  flutter test --no-pub test/design_tokens_test.dart test/app_shell_test.dart
+  flutter test --no-pub
   printf 'Trial directory: %s\n' "$trial"
 )
 ```
@@ -50,3 +50,7 @@ Program and catalog expose exact candidate metadata, not prescriptions. Logger u
 
 ## DEV05 synthetic intelligence
 Seven field-mode slots (not a complete reviewed roster). Finish explicit sessions, then Progres → Riwayat sesi / Rincian metrik & laporan; history exists only in memory. Corrections preserve original snapshot and effective revisions. Beranda → Tinjau rekomendasi provides descriptive HOLD assessment, capture review, acknowledge/decline/defer, stale invalidation; no approval of program changes. Readiness and volleyball scenarios are synthetic, not clearance. All data disappears on destructive reviewer reset/restart; no real data. Run all tests in a fresh temporary trial using existing offline SDK as in DEV04. No SDK results for DEV05.
+
+
+## DEV06.0 regression boundary
+Run the complete suite using an existing cached SDK in the temporary workspace above. If `flutter create` produces an unrelated template test, remove only that generated file before copying tests. SDK not available in assistant runtime; no acquisition or device diagnostics. ProtectedIntegrationBoundary is permanently HOLD in this sandbox; the generic protected panel contains no callbacks, inputs or proof UI. No runtime storage adapter is wired. Synthetic session capture rejects invalid sequence before sealing. Current test evidence pending, historical DEV01 results do not transfer.

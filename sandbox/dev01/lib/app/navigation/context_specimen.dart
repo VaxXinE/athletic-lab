@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import '../../core/design/lab_components.dart';
 import '../../core/design/app_tokens.dart';
 import 'context_registry.dart';
+import '../../core/design/protected_hold_panel.dart';
 import '../../features/intelligence/presentation/review_preview.dart';
 import '../../features/intelligence/presentation/history_preview.dart';
 import '../../features/sport/presentation/sport_preview.dart';
@@ -29,8 +30,7 @@ class ContextSpecimen extends StatelessWidget {
     final item = labContexts[nav.current]!;
     if (item.scope == ContextScope.scoped) {
       return PreviewPage(title: item.label, children: const [
-        PreviewNotice(title: 'Operasi masih HOLD', tone: NoticeTone.warning,
-          message: 'Hanya specimen navigasi. Bukti native, preview data, picker dan operasi nyata belum tersedia.'),
+        ProtectedHoldPanel(),
         PreviewPanel(child: Text('Tidak ada data privat atau tindakan yang dapat dijalankan.')),
       ]);
     }
@@ -115,8 +115,7 @@ class ContextSpecimen extends StatelessWidget {
           return ok;
         })],
       'backup' || 'import' || 'security' || 'data-management' => const <Widget>[
-        PreviewNotice(title: 'Proteksi production belum tersedia', tone: NoticeTone.warning,
-          message: 'Tidak ada file, penyimpanan, kunci, preview privat atau operasi data nyata.'),
+        ProtectedHoldPanel(),
       ],
       'cycle-review' || 'plan-edit' || 'goals' => const <Widget>[
         PreviewNotice(title: 'Tinjauan contoh', message: 'Tidak ada perubahan fase, target atau prioritas yang diterapkan.'),

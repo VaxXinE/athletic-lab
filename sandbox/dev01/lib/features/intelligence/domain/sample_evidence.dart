@@ -45,9 +45,10 @@ class SampleHistory {
     _revision++;
     return true;
   }
+  bool canCaptureSequence(int sequence) => sequence > 0 &&
+      (_sessions.isEmpty || sequence > _sessions.last.sequence);
   bool capture(int sequence, SampleWorkout workout) {
-    if (!workout.sealed || sequence <= 0 ||
-        (_sessions.isNotEmpty && sequence <= _sessions.last.sequence)) return false;
+    if (!workout.sealed || !canCaptureSequence(sequence)) return false;
     _sessions.add(SampleSession(sequence, workout.actuals));
     _revision++;
     return true;
