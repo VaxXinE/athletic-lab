@@ -330,6 +330,15 @@ class PreviewNavigation {
     return true;
   }
 
+  /// Explicit paused-session shortcut; never resumes or discards actuals/drafts.
+  bool reviewPausedSession() {
+    if (!ready || _session != PreviewSession.paused) return false;
+    _dropScoped();
+    _stacks[AppSection.workout] = ['train'];
+    _branch = AppSection.workout;
+    return true;
+  }
+
   bool select(AppSection branch) {
     if (!ready) return false;
     if (current == 'rest' && branch != _branch) rest.interrupt();

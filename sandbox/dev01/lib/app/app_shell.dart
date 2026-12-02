@@ -40,8 +40,14 @@ class _AppShellState extends State<AppShell> with WidgetsBindingObserver {
   }
   PageStorageBucket _bucket = PageStorageBucket();
   AppSection get _selected => _nav.branch;
-  void _change(VoidCallback action) => setState(action);
-  void _root(PreviewRoot root) => setState(() {
+  void _change(VoidCallback action) {
+    final before = (_nav.branch, _nav.current);
+    setState(action);
+    if (before != (_nav.branch, _nav.current)) {
+      FocusManager.instance.primaryFocus?.unfocus();
+    }
+  }
+  void _root(PreviewRoot root) => _change(() {
     _nav.enterRoot(root);
     _bucket = PageStorageBucket();
   });
@@ -54,6 +60,7 @@ class _AppShellState extends State<AppShell> with WidgetsBindingObserver {
     final p = AppPalette.of(context);
     final scaler = MediaQuery.textScalerOf(context);
     final current = _nav.current;
+    final keyboardVisible = MediaQuery.viewInsetsOf(context).bottom > 0;
     final links = <Widget>[
       for (final id in labContexts[current]!.links)
         if (id != 'summary' || _nav.finished)
@@ -71,6 +78,11 @@ class _AppShellState extends State<AppShell> with WidgetsBindingObserver {
         PreviewSession.paused => 'Sesi contoh terjeda',
       }, extra: [
         if (_nav.hold) const LabStateSurface(state: LabState.held),
+        LabAction(label: _nav.session == PreviewSession.idle ? 'Mulai sesi contoh' :
+            _nav.session == PreviewSession.paused ? 'Lanjutkan sesi contoh' : 'Buka sesi contoh aktif',
+          onPressed: _nav.hold ? null : () => _change(_nav.startOrResume),
+          state: _nav.hold ? LabActionState.unavailable : LabActionState.ready,
+          reason: _nav.hold ? 'Hold contoh aktif.' : null),
         if (_nav.session == PreviewSession.idle && !_nav.hold) ...[
           LabSelection<bool>(label: 'Ukuran roster sintetis (bukan prescription)', selected: _nav.expandedFixture,
             options: const {false: '7 slot · 1 per mode', true: '14 slot · 2 per mode'},
@@ -87,11 +99,6 @@ class _AppShellState extends State<AppShell> with WidgetsBindingObserver {
                     (value) => _change(() => _nav.setFixtureSlot(t.id, value == true))),
             ]),
         ],
-        LabAction(label: _nav.session == PreviewSession.idle ? 'Mulai sesi contoh' :
-            _nav.session == PreviewSession.paused ? 'Lanjutkan sesi contoh' : 'Buka sesi contoh aktif',
-          onPressed: _nav.hold ? null : () => _change(_nav.startOrResume),
-          state: _nav.hold ? LabActionState.unavailable : LabActionState.ready,
-          reason: _nav.hold ? 'Hold contoh aktif.' : null),
         if (_nav.session == PreviewSession.paused)
           PausedFinishPreview(workout: _nav.workout, onDiscard: (id) {
             var ok = false; _change(() => ok = _nav.discardPausedDraft(id)); return ok;
@@ -133,7 +140,7 @@ class _AppShellState extends State<AppShell> with WidgetsBindingObserver {
           ],
         )],
       ),
-      body: SafeArea(bottom: false, child: Column(children: [
+      body: SafeArea(bottom: !_nav.ready || keyboardVisible, child: Column(children: [
         Container(width: double.infinity, color: p.raised,
           padding: const EdgeInsets.all(AppTokens.spaceSm),
           child: Text('NONPRODUCTION · DATA SINTETIS', style: AppTokens.caption.copyWith(color: p.warning))),
@@ -141,11 +148,11 @@ class _AppShellState extends State<AppShell> with WidgetsBindingObserver {
           Padding(padding: const EdgeInsets.symmetric(horizontal: AppTokens.spaceSm),
             child: LabSafetyStop(label: 'Stop sesi contoh', onStop: () => _change(_nav.pause))),
         if (_nav.ready && _nav.session == PreviewSession.paused && current != 'train')
-          TextButton(onPressed: () => _select(AppSection.workout), child: const Text('Tinjau sesi terjeda')),
+          TextButton(onPressed: () => _change(_nav.reviewPausedSession), child: const Text('Tinjau sesi terjeda')),
         Expanded(child: PageStorage(bucket: _bucket, child: KeyedSubtree(
           key: PageStorageKey<String>('${_nav.branch.name}/$current'), child: page))),
       ])),
-      bottomNavigationBar: !_nav.ready || MediaQuery.viewInsetsOf(context).bottom > 0 ? null : scaler.scale(12) > 18
+      bottomNavigationBar: !_nav.ready || keyboardVisible ? null : scaler.scale(12) > 18
         ? SafeArea(child: ColoredBox(color: p.surface,
             child: Wrap(alignment: WrapAlignment.center, children: [
               for (var i = 0; i < labels.length; i++)

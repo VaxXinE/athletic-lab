@@ -83,7 +83,14 @@ class ContextSpecimen extends StatelessWidget {
       'plan-detail' => <Widget>[SeedDetails(day: nav.day, ceiling: nav.ceiling, onCeiling: (value) => change(() => nav.selectCeiling(value)))],
       'catalog' => <Widget>[CatalogPreview(onGuide: (id) => change(() => nav.openCatalogGuide(id)))],
       'guide' => <Widget>[CandidateGuide(id: nav.guideId)],
-      'active' => <Widget>[ActiveSample(workout: nav.workout, onSelect: (id) => change(() => nav.selectTarget(id))),
+      'active' => <Widget>[ActiveSample(workout: nav.workout, onSelect: (id) => change(() => nav.selectTarget(id)),
+        actions: [
+          for (final id in item.links)
+            LabAction(label: 'Buka ${labContexts[id]!.label}', primary: id == 'set-entry',
+              onPressed: nav.canOpen(id) ? () => change(() => nav.open(id)) : null,
+              state: nav.canOpen(id) ? LabActionState.ready : LabActionState.unavailable,
+              reason: nav.canOpen(id) ? null : 'Konteks belum mengizinkan navigasi.'),
+        ]),
         SessionNotesPreview(notes: nav.sessionNotes.value, onReport: (part, report) => change(() => nav.reportSessionPart(part, report)))],
       'set-entry' => <Widget>[SampleSetEditor(key: ValueKey(nav.workout.target.id),
         workout: nav.workout, onEdit: nav.editSet, onRir: nav.editRir, onRecord: () {
@@ -159,6 +166,7 @@ class ContextSpecimen extends StatelessWidget {
       ...content,
       if (item.links.isNotEmpty) const SizedBox(height: AppTokens.spaceSm),
       for (final id in item.links)
+        if (item.id != 'active')
         LabAction(label: 'Buka ${labContexts[id]!.label}', primary:false,
           onPressed: nav.canOpen(id) ? () => change(() => nav.open(id)) : null,
           state: nav.canOpen(id) ? LabActionState.ready : LabActionState.unavailable,

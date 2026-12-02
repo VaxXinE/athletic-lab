@@ -11,6 +11,7 @@ class PreviewPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) => LayoutBuilder(
     builder: (context, constraints) => SingleChildScrollView(
+      keyboardDismissBehavior: ScrollViewKeyboardDismissBehavior.onDrag,
       padding: EdgeInsets.all(constraints.maxWidth >= 600 ? AppTokens.wideInset : AppTokens.pageInset),
       child: Center(child: ConstrainedBox(
         constraints: const BoxConstraints(maxWidth: AppTokens.contentMaxWidth),

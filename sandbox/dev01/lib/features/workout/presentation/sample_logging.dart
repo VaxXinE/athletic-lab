@@ -4,21 +4,26 @@ import '../application/sample_workout.dart';
 import '../domain/training_values.dart';
 
 class ActiveSample extends StatelessWidget {
-  const ActiveSample({super.key, required this.workout, required this.onSelect});
+  const ActiveSample({super.key, required this.workout, required this.onSelect, this.actions = const []});
   final SampleWorkout workout;
   final ValueChanged<String> onSelect;
+  final List<Widget> actions;
   @override
   Widget build(BuildContext context) => Column(
     crossAxisAlignment: CrossAxisAlignment.stretch, children: [
       PreviewNotice(title: '${workout.targets.length} slot logger sintetis',
         message: 'Roster dibekukan untuk sesi contoh. Bukan profil gerakan yang direview atau roster program lengkap. Tidak ada durable save.'),
-      LabSelection<String>(label: 'Pilih slot contoh', selected: workout.target.id,
-        options: {for (final t in workout.targets) t.id: sampleSlotLabel(t)}, onSelected: onSelect),
       LabExerciseFocus(name: sampleExerciseName(workout.target.exerciseId),
         mode: workout.target.mode.name, target: workout.target.label,
         previous: null),
-      for (final t in workout.targets)
-        Text('${sampleSlotLabel(t)}: ${workout.actuals[t.id]?.outcome.name ?? 'pending'}${workout.hasDraftFor(t.id) ? ' · Draft belum dicatat' : ''}'),
+      Text('Slot dipilih: ${sampleSlotLabel(workout.target)}'),
+      ...actions,
+      ExpansionTile(title: const Text('Pilih slot & lihat cakupan sesi'), children: [
+        LabSelection<String>(label: 'Pilih slot contoh', selected: workout.target.id,
+          options: {for (final t in workout.targets) t.id: sampleSlotLabel(t)}, onSelected: onSelect),
+        for (final t in workout.targets)
+          Text('${sampleSlotLabel(t)}: ${workout.actuals[t.id]?.outcome.name ?? 'pending'}${workout.hasDraftFor(t.id) ? ' · Draft belum dicatat' : ''}'),
+      ]),
     ],
   );
 }
@@ -97,13 +102,6 @@ class _SampleSetEditorState extends State<SampleSetEditor> {
       ],
       if (actual?.rir != null) Text('RIR contoh: ${actual!.rir} (subjektif)'),
       if (!terminal) ...[
-        if (widget.onRir != null && widget.workout.target.mode == ExecutionMode.sharedExternal && actual?.rir == null)
-          ExpansionTile(title: const Text('Detail opsional · RIR'), children: [
-            const Text('Perkiraan repetisi tersisa, bukan tes maksimum. Kosong = unknown. Tidak memengaruhi kelengkapan field atau rekomendasi.'),
-            LabInput(label:'RIR contoh',controller:_rir,focusNode:_rirFocus,keyboardType:TextInputType.number,
-              onChanged:(value){final ok=widget.onRir!(value);if(!ok)_rir.text=widget.workout.rirDraft;
-                setState(()=>_message=ok?null:'RIR: isi bilangan bulat nonnegatif atau kosong.');}),
-          ]),
         LabSetEntry(fields: [
           for (final field in fieldsByMode[widget.workout.target.mode]!)
             if (actual?.fields[field] == null)
@@ -115,6 +113,13 @@ class _SampleSetEditorState extends State<SampleSetEditor> {
                   }
                   setState(() => _message = widget.workout.draft[field] == value ? null : 'Input tidak diterima pada konteks atau batas representasi ini.');
                 }),
+        if (widget.onRir != null && widget.workout.target.mode == ExecutionMode.sharedExternal && actual?.rir == null)
+          ExpansionTile(title: const Text('Detail opsional · RIR'), children: [
+            const Text('Perkiraan repetisi tersisa, bukan tes maksimum. Kosong = unknown. Tidak memengaruhi kelengkapan field atau rekomendasi.'),
+            LabInput(label:'RIR contoh',controller:_rir,focusNode:_rirFocus,keyboardType:TextInputType.number,
+              onChanged:(value){final ok=widget.onRir!(value);if(!ok)_rir.text=widget.workout.rirDraft;
+                setState(()=>_message=ok?null:'RIR: isi bilangan bulat nonnegatif atau kosong.');}),
+          ]),
         ], action: LabAction(label: 'Catat observasi contoh', onPressed: _record)),
         LabAction(label: 'Buang draft contoh', primary: false, onPressed: () {
           widget.onDiscard();
