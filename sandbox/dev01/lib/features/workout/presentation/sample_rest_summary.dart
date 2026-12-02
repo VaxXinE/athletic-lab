@@ -73,7 +73,7 @@ class SampleSummary extends StatelessWidget {
             for (final field in fieldsByMode[target.mode]!)
               Text('${fieldLabel(field)}: ${records[target.id]?.fields[field]?.toString() ?? 'Belum diketahui'}'),
         ])),
-      const Text('Tidak menghitung volume, PR, kesiapan atau progression dari fixture ini.'),
+      const Text('Tidak menghitung volume, PR, kesiapan atau progression dari fixture ini. Warm-up/cooldown dilaporkan terpisah.'),
     ]);
   }
 }

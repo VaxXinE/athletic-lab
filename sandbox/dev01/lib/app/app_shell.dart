@@ -13,6 +13,7 @@ import '../core/design/lab_components.dart';
 import 'navigation/context_registry.dart';
 import 'navigation/context_specimen.dart';
 import 'navigation/preview_navigation.dart';
+import '../features/workout/presentation/session_lifecycle_preview.dart';
 
 class AppShell extends StatefulWidget {
   const AppShell({super.key, required this.themeMode, required this.onThemeChanged});
@@ -77,6 +78,10 @@ class _AppShellState extends State<AppShell> with WidgetsBindingObserver {
           onPressed: _nav.hold ? null : () => _change(_nav.startOrResume),
           state: _nav.hold ? LabActionState.unavailable : LabActionState.ready,
           reason: _nav.hold ? 'Hold contoh aktif.' : null),
+        if (_nav.session == PreviewSession.paused)
+          PausedFinishPreview(workout: _nav.workout, onDiscard: (id) {
+            var ok = false; _change(() => ok = _nav.discardPausedDraft(id)); return ok;
+          }, onFinish: () { var ok = false; _change(() => ok = _nav.finishPausedFixture()); return ok; }),
         ...links,
       ]),
       'progress' => ProgressPreview(extra: links),

@@ -1,5 +1,6 @@
 import '../app_section.dart';
 import 'context_registry.dart';
+import '../../features/workout/domain/sample_session_notes.dart';
 import '../../features/catalog/domain/sample_equipment.dart';
 import '../../features/program/domain/sample_plan_edit.dart';
 import '../../features/intelligence/domain/sample_review.dart';
@@ -32,6 +33,25 @@ class PreviewNavigation {
   int _step = 0;
   bool _finished = false;
   final workout = SampleWorkout();
+  final sessionNotes = SampleSessionNotes();
+  bool reportSessionPart(SessionPart part, PartReport report) {
+    if (!ready || current != 'active' || _session != PreviewSession.active || _hold) return false;
+    if (sessionNotes.setReport(part, report)) {
+      _sessionRevision++; _planContextRevision++;
+    }
+    return true;
+  }
+  bool discardPausedDraft(String id) {
+    if (!ready || current != 'train' || _session != PreviewSession.paused ||
+        !workout.hasDraftFor(id)) return false;
+    if (!workout.select(id)) return false;
+    workout.discardDraft();
+    return true;
+  }
+  bool finishPausedFixture() {
+    if (!ready || current != 'train' || _session != PreviewSession.paused) return false;
+    return _sealFixture();
+  }
   bool _expandedFixture = false;
   bool get expandedFixture => _expandedFixture;
   bool selectFixtureSize(bool expanded) {
@@ -43,7 +63,7 @@ class PreviewNavigation {
   SampleReview? _review;
   SampleReview? get review => ready && current == 'decision-review' ? _review : null;
   ReviewStamp get reviewStamp => (history: history.revision, readiness: readiness.revision,
-    sport: sport.revision, run: _runSequence, session: _session.name, lifecycle: _sessionRevision);
+    sport: sport.revision, gear: gear.revision, run: _runSequence, session: _session.name, lifecycle: _sessionRevision);
   bool captureReview(String slotId) {
     if (!ready || current != 'decision-review' || !expandedSampleTargets.any((t) => t.id == slotId)) return false;
     _review = SampleReview(slotId: slotId, stamp: reviewStamp, assessment: assessSample(history, slotId));
@@ -197,6 +217,7 @@ class PreviewNavigation {
     } else {
       _session = PreviewSession.idle;
       workout.reset();
+      sessionNotes.clear();
       _expandedFixture = false;
       history.clear();
       readiness.clear();
@@ -299,7 +320,7 @@ class PreviewNavigation {
 
   bool startOrResume() {
     if (!ready || current != 'train' || _hold) return false;
-    if (_session == PreviewSession.idle) { workout.reset(expanded: _expandedFixture); rest.reset(); _runSequence++; }
+    if (_session == PreviewSession.idle) { workout.reset(expanded: _expandedFixture); sessionNotes.clear(); rest.reset(); _runSequence++; }
     rest.interrupt();
     _sessionRevision++;
     _planContextRevision++;
@@ -331,11 +352,14 @@ class PreviewNavigation {
   }
 
   bool finishFixture() {
-    if (!ready || current != 'session-actions' || _session != PreviewSession.active || workout.hasDrafts ||
-        !history.canCaptureSequence(_runSequence)) return false;
+    if (!ready || current != 'session-actions' || _session != PreviewSession.active) return false;
+    return _sealFixture();
+  }
+  bool _sealFixture() {
+    if (workout.hasDrafts || !history.canCaptureSequence(_runSequence)) return false;
     rest.reset();
     workout.seal();
-    if (!history.capture(_runSequence, workout)) return false;
+    if (!history.capture(_runSequence, workout, notes: sessionNotes.value)) return false;
     _sessionRevision++;
     _planContextRevision++;
     _session = PreviewSession.idle;

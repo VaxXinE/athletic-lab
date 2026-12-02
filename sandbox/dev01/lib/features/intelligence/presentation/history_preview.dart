@@ -4,6 +4,7 @@ import '../../workout/application/sample_workout.dart';
 import '../../workout/domain/training_values.dart';
 import '../domain/sample_evidence.dart';
 import '../domain/sample_metrics.dart';
+import '../../workout/presentation/session_lifecycle_preview.dart';
 
 class HistoryPreview extends StatelessWidget {
   const HistoryPreview({super.key, required this.history, required this.onOpen});
@@ -34,6 +35,7 @@ class HistoryDetails extends StatelessWidget {
     return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
       Text('Sesi contoh ${session.sequence} · revisi efektif ${history.revisionFor(session.sequence)}'),
       Text('Snapshot tersimpan di memori: ${history.revisionsFor(session.sequence).length} versi termasuk asli.'),
+      SessionNotesSummary(notes: session.notes),
       for (final target in session.roster)
         PreviewPanel(child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
           Text(sampleSlotLabel(target)),

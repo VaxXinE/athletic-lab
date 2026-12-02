@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import '../../core/design/lab_components.dart';
 import '../../core/design/app_tokens.dart';
 import 'context_registry.dart';
+import '../../features/workout/presentation/session_lifecycle_preview.dart';
 import '../../features/catalog/presentation/equipment_fixture_preview.dart';
 import '../../features/program/presentation/plan_edit_preview.dart';
 import '../../core/design/protected_hold_panel.dart';
@@ -77,7 +78,8 @@ class ContextSpecimen extends StatelessWidget {
       'plan-detail' => <Widget>[SeedDetails(day: nav.day, ceiling: nav.ceiling, onCeiling: (value) => change(() => nav.selectCeiling(value)))],
       'catalog' => <Widget>[CatalogPreview(onGuide: (id) => change(() => nav.openCatalogGuide(id)))],
       'guide' => <Widget>[CandidateGuide(id: nav.guideId)],
-      'active' => <Widget>[ActiveSample(workout: nav.workout, onSelect: (id) => change(() => nav.selectTarget(id)))],
+      'active' => <Widget>[ActiveSample(workout: nav.workout, onSelect: (id) => change(() => nav.selectTarget(id))),
+        SessionNotesPreview(notes: nav.sessionNotes.value, onReport: (part, report) => change(() => nav.reportSessionPart(part, report)))],
       'set-entry' => <Widget>[SampleSetEditor(key: ValueKey(nav.workout.target.id),
         workout: nav.workout, onEdit: nav.editSet, onRecord: () {
           var result = RecordResult.blocked;
@@ -101,7 +103,7 @@ class ContextSpecimen extends StatelessWidget {
           reason: nav.workout.hasDrafts ? 'Draft masih ada.' : null),
         const Text('Tidak menghasilkan workout aktual atau catatan tersimpan.'),
       ],
-      'summary' => <Widget>[SampleSummary(workout: nav.workout)],
+      'summary' => <Widget>[SampleSummary(workout: nav.workout), SessionNotesSummary(notes: nav.sessionNotes.value)],
       'decision-review' => <Widget>[
         AssistantPreview(history: nav.history, onReview: (slot) => change(() => nav.captureReview(slot))),
         ReviewPreview(review: nav.review, stamp: nav.reviewStamp,

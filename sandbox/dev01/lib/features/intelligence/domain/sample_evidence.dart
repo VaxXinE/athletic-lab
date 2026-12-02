@@ -1,11 +1,13 @@
 import '../../workout/application/sample_workout.dart';
 import '../../workout/domain/training_values.dart';
+import '../../workout/domain/sample_session_notes.dart';
 
 /// Immutable sealed session projection. Sequence is fixture chronology, not UTC.
 class SampleSession {
-  SampleSession(this.sequence, Map<String, SampleActual> actuals, {List<TrainingTarget> roster = sampleTargets})
+  SampleSession(this.sequence, Map<String, SampleActual> actuals, {List<TrainingTarget> roster = sampleTargets, this.notes = emptySessionNotes})
       : actuals = Map.unmodifiable(actuals), roster = List.unmodifiable(roster);
   final List<TrainingTarget> roster;
+  final SessionNotes notes;
   final int sequence;
   final Map<String, SampleActual> actuals;
   int count(SetOutcome outcome) => actuals.values.where((a) => a.outcome == outcome).length;
@@ -41,16 +43,16 @@ class SampleHistory {
         old.outcome == SetOutcome.skipped || old.fields[field] == null ||
         value < 0 || value > 9007199254740991 || old.fields[field] == value) return false;
     final actual = SampleActual.record(SetDraft(old.target, {...old.fields, field: value}));
-    final next = SampleSession(sequence, {...current.actuals, slotId: actual}, roster: current.roster);
+    final next = SampleSession(sequence, {...current.actuals, slotId: actual}, roster: current.roster, notes: current.notes);
     (_corrections[sequence] ??= []).add(next);
     _revision++;
     return true;
   }
   bool canCaptureSequence(int sequence) => sequence > 0 &&
       (_sessions.isEmpty || sequence > _sessions.last.sequence);
-  bool capture(int sequence, SampleWorkout workout) {
+  bool capture(int sequence, SampleWorkout workout, {SessionNotes notes = emptySessionNotes}) {
     if (!workout.sealed || !canCaptureSequence(sequence)) return false;
-    _sessions.add(SampleSession(sequence, workout.actuals, roster: workout.targets));
+    _sessions.add(SampleSession(sequence, workout.actuals, roster: workout.targets, notes: notes));
     _revision++;
     return true;
   }
