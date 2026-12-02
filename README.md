@@ -352,3 +352,6 @@ UX01–08 owner-approved provisional design; development planning delivered for 
 
 ## DEV01 — Nonproduction Flutter foundation
 [Source scaffold and local trial](sandbox/dev01/README.md) · [Delivery and verification](docs/planning/DEV01_DELIVERY_AND_VERIFICATION.md). Five synthetic previews and Graphite & Volt foundation delivered; Flutter analysis passed and all six sandbox tests passed locally on 2026-12-02. Original production gates retained.
+
+
+2026-12-02: [DEV01 owner approval and DEV02 authorization](docs/planning/DEV02_OWNER_AUTHORIZATION.md) recorded. DEV01 local sandbox analyzer and six tests passed per delivery addendum; DEV02 synthetic components authorized; no production admission.

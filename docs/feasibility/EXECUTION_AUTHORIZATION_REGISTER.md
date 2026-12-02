@@ -142,3 +142,6 @@ Owner chose B — Controlled Parallel Feasibility on 2026-12-01. EA-CONTRACT app
 
 
 2026-12-02: [DEV01 delivery](../planning/DEV01_DELIVERY_AND_VERIFICATION.md) under isolated nonproduction authorization. Textual checks only; Flutter tests/build NOT RUN. No native runners, acquisition, production integration, CI/signing/spend/freeze. Next slice separately authorized.
+
+
+2026-12-02: [DEV01 approved, DEV02 authorized](../planning/DEV02_OWNER_AUTHORIZATION.md). Component library and synthetic gallery/tests only; H0–H2 not repeated, production gates unchanged, no acquisition/install/CI/signing/spend/freeze.
