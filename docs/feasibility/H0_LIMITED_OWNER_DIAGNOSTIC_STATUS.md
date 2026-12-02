@@ -66,3 +66,6 @@ Private owner-side read-only evidence has been assessed for the alternative cand
 
 
 2026-12-02: Owner approved [risk-based minimal remediation](H0_RISK_BASED_MINIMAL_REMEDIATION.md) using existing resources, no new account, owner-operated firewall activation/status review and parallel host-independent source review. Actual firewall evidence and effective containment pending. No actual private host settings published. H0 HOLD; H1/H2 blocked/not authorized/not run; UX04 paused; all mandatory gates retained.
+
+
+2026-12-02: Owner-reported remediation evidence received privately; runtime containment technology candidate reviewed in [Docker containment assessment](H0_DOCKER_CONTAINMENT_ASSESSMENT.md). Actual controls, patch/provenance, recovery and independent review pending; no private host settings published. H0 HOLD, H1/H2 blocked/not authorized/not run; UX04 paused. No new executable authority.

@@ -275,3 +275,6 @@ Owner-approved provisional five-branch IA retained; UX03 desk deliverables compl
 
 ## H0 risk-based minimal remediation
 - [Remediation and parallel source review](docs/feasibility/H0_RISK_BASED_MINIMAL_REMEDIATION.md) — owner-approved direction; host HOLD, no executable feasibility authority; UX04 paused.
+
+
+- [H0 Docker containment candidate](docs/feasibility/H0_DOCKER_CONTAINMENT_ASSESSMENT.md) — desk assessment only; no host admission or experiment permission.
