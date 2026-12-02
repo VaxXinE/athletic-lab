@@ -29,3 +29,6 @@ Continue targeted metadata and independent review only where actual evidence can
 
 
 2026-12-02: [H0 generic diagnostic assessment](H0_LIMITED_OWNER_DIAGNOSTIC_STATUS.md) records owner-side output received, partial review, host NOT ADMITTED. Previous output-pending/blanket H0 unauthorized wording is historical; only the narrow owner-side diagnostic scope was approved. No additional execution authority. H1/H2 deferred, blocked/not authorized/not run; UX03 desk deliverables complete, UX04 awaits separate authorization. All gates unchanged.
+
+
+2026-12-02: [Manual H0 disposition](H0_LIMITED_OWNER_DIAGNOSTIC_STATUS.md) records all four manual evidence categories UNKNOWN, prior diagnostics partially assessed, SDK evidence unresolved and host NOT ADMITTED / HOLD. No new execution or configuration authority. H1/H2 deferred, BLOCKED / NOT AUTHORIZED / NOT RUN; EG03 entry NOT READY; all gates and UX roadmap unchanged.
