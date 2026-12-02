@@ -321,3 +321,11 @@ Graphite & Volt candidate desk design delivered; owner review and UX06 authoriza
 
 
 2026-12-02: UX07 owner-approved provisional nonproduction prototype; UX08 audit, prototype-only corrections and developer handoff authorized. [Approval](docs/ux/UX07_OWNER_APPROVAL.md). H0–H2 deferred, mandatory gates retained.
+
+
+## UX08 — Usability, Accessibility & Developer Handoff (provisional)
+- [Revised offline prototype](docs/ux/ux08/athletic-lab-ux08.html)
+- [Audit findings and corrections](docs/ux/UX08_USABILITY_ACCESSIBILITY_AUDIT.md)
+- [Prototype regression evidence](docs/ux/UX08_PROTOTYPE_QA.md)
+- [Developer handoff](docs/ux/UX08_DEVELOPER_HANDOFF.md)
+All eight provisional UX stages delivered; UX08 owner review pending. 43 prototype assertions and 270 context/theme/width visits; not product test evidence. H0–H2 deferred, gates retained, production not authorized.

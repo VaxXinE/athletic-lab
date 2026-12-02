@@ -60,3 +60,6 @@ UX01 research/benchmarking: separately approved read-only public pattern review,
 
 
 2026-12-02: [UX07 owner approval](../ux/UX07_OWNER_APPROVAL.md); UX08 authorized. No production implementation authorization or gate waiver.
+
+
+2026-12-02: [UX08 provisional design exit](../ux/UX08_DEVELOPER_HANDOFF.md) delivered with [audit](../ux/UX08_USABILITY_ACCESSIBILITY_AUDIT.md) and [mock verification](../ux/UX08_PROTOTYPE_QA.md). UX01–08 deliverables available; owner review, independent validation, applicable FZ/PIL/REL gates and separate implementation authorization outstanding.
