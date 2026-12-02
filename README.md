@@ -401,3 +401,6 @@ UX01–08 owner-approved provisional design; development planning delivered for 
 
 ## DEV06.2A — Minimal provider verification harness specification
 [Schema](docs/planning/DEV06_2A_HARNESS_SCHEMA.md) · [Oracle](docs/planning/DEV06_2A_TRANSACTION_ORACLE.md) · [Canonical intent](docs/planning/DEV06_2A_CANONICAL_INTENT.md) · [Provider/artifacts](docs/planning/DEV06_2A_PROVIDER_AND_ARTIFACT_CHECKLIST.md) · [Fault/trial packet](docs/planning/DEV06_2A_FAULT_AND_TRIAL_PACKET.md). Paper only; both providers HOLD, trial not authorized.
+
+
+2026-12-02: [DEV06.2A approval and controlled parallel development](docs/planning/CONTROLLED_PARALLEL_OWNER_AUTHORIZATION.md).
