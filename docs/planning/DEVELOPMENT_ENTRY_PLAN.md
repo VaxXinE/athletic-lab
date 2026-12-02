@@ -24,3 +24,6 @@ Structural source comparison: exact 45 context set, 21 journeys, 51 UC, 19 WP, 2
 
 
 2026-12-02: [Targeted VS01 review](VS01_TARGETED_READINESS_REVIEW.md) delivered. TF03/04 explicitly transitive, nine known TFs lower bound, TF19 all relevant remains. WP04/05 HOLD, no production permission.
+
+
+2026-12-02: [DEV01 limited nonproduction authorization](DEV01_OWNER_AUTHORIZATION.md) supersedes no-coding restriction only for isolated synthetic sandbox source. Original production VS01/WP02 prerequisites and mandatory gates unchanged; no gate waiver.

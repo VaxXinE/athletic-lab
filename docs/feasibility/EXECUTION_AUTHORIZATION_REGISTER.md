@@ -136,3 +136,6 @@ Owner chose B — Controlled Parallel Feasibility on 2026-12-01. EA-CONTRACT app
 
 
 2026-12-02: Owner-selected A targeted VS01 review delivered; [report](../planning/VS01_TARGETED_READINESS_REVIEW.md). Source/contract/semantic review only, no execution/admin authority or freeze. H0–H2 deferred, all gates unchanged.
+
+
+2026-12-02: Owner explicitly approved [DEV01 owner-assumed readiness and incremental nonproduction exception](../planning/DEV01_OWNER_AUTHORIZATION.md). Synthetic sandbox Flutter source/theme/scaffold/tests authorized, no repeat H0–H2 diagnostics, acquisition/install, CI/build/signing, protected integration, production entry, spend or freeze. H0–H2 deferred/not passed; original VS01 production gate unchanged.

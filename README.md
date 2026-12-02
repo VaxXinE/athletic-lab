@@ -345,3 +345,6 @@ UX01–08 owner-approved provisional design; development planning delivered for 
 
 
 2026-12-02: [Targeted VS01 readiness review](docs/planning/VS01_TARGETED_READINESS_REVIEW.md) and [foundation semantic trace](docs/planning/VS01_FOUNDATION_SEMANTIC_TRACE.md) delivered. WP04/05 remain blocked; H0–H2 deferred, no executable work.
+
+
+2026-12-02: [DEV01 nonproduction authorization](docs/planning/DEV01_OWNER_AUTHORIZATION.md) approved. Owner-assumed host readiness (unverified); H0–H2 deferred. Isolated sandbox coding only; original production entry and mandatory gates remain blocked.
