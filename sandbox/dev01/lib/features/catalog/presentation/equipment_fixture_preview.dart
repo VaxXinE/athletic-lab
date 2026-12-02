@@ -6,10 +6,11 @@ import '../domain/sample_equipment.dart';
 
 class EquipmentFixturePreview extends StatelessWidget {
   const EquipmentFixturePreview({super.key,required this.gear,required this.onMass,
-    required this.onPairs,required this.onBasis,required this.editable});
+    required this.onPairs,required this.onBasis,required this.editable,this.onPlateCount});
   final SampleEquipment gear;
   final void Function(FixtureGearFact,int?) onMass;
   final ValueChanged<int?> onPairs;
+  final ValueChanged<int?>? onPlateCount;
   final ValueChanged<FixtureRatingBasis> onBasis;
   final bool editable;
   @override
@@ -29,6 +30,12 @@ class EquipmentFixturePreview extends StatelessWidget {
       LabSelection<FixtureRatingBasis>(label:'Basis rating (belum terverifikasi)',selected:gear.basis,
         options:const {FixtureRatingBasis.unknown:'Unknown',FixtureRatingBasis.totalMass:'Massa total',FixtureRatingBasis.addedMass:'Massa tambahan'},onSelected:onBasis),
     ] else Text('Pasangan: ${gear.pairs??'Unknown'} · Basis: ${gear.basis.name}'),
+    if(editable&&onPlateCount!=null)
+      LabSelection<int>(label:'Jumlah plate dalam satu lot contoh',selected:gear.plateCount??-1,
+        options:const {-1:'Unknown',0:'0',2:'2',4:'4',8:'8'},onSelected:(v)=>onPlateCount!(v==-1?null:v)),
+    if(!editable) Text('Plate dalam lot: ${gear.plateCount??'Unknown'}'),
+    for(final two in [false,true])
+      Text('${two?'Dua handle simultan':'Satu handle'} · jumlah plate: ${switch(gear.platesEnough(twoHandles:two)){true=>'Cukup secara hitungan',false=>'Tidak cukup',null=>'Unknown'}}'),
     Semantics(liveRegion:true,child:Text('Massa rakitan contoh: ${gear.assembledGrams==null?'Unknown':'${gear.assembledGrams} g'}')),
     const PreviewNotice(title:'Kelayakan tetap HOLD',message:'Rating numerik, kapasitas sleeve, kompatibilitas, kondisi dan alokasi plate antar-handle belum tersedia. Tidak ada solver atau kenaikan beban otomatis.',tone:NoticeTone.warning),
     LabSectionList(title:'Execution mode registry · specimen',rows:[

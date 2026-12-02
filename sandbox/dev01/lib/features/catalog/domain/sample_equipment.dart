@@ -9,6 +9,17 @@ class SampleEquipment {
   };
   final _masses = <FixtureGearFact,int?>{};
   int? mass(FixtureGearFact fact) => _masses[fact];
+  int? _plateCount;
+  int? get plateCount => _plateCount;
+  bool setPlateCount(int? value) {
+    if(value!=null&&!const [0,2,4,8].contains(value))return false;
+    if(_plateCount!=value){_plateCount=value;_revision++;}return true;
+  }
+  // One homogeneous plate lot; arithmetic availability only, not fit/clearance.
+  bool? platesEnough({required bool twoHandles}) {
+    if(_pairs==null||_plateCount==null)return null;
+    return _plateCount! >= _pairs!*2*(twoHandles?2:1);
+  }
   int? _pairs;
   int? get pairs => _pairs;
   FixtureRatingBasis _basis = FixtureRatingBasis.unknown;
@@ -36,5 +47,5 @@ class SampleEquipment {
     return handle+2*collar+2*pairs*(plate??0);
   }
   bool get canPrescribe => false;
-  void clear(){_masses.clear();_pairs=null;_basis=FixtureRatingBasis.unknown;_revision++;}
+  void clear(){_masses.clear();_pairs=null;_plateCount=null;_basis=FixtureRatingBasis.unknown;_revision++;}
 }

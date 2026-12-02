@@ -1,5 +1,6 @@
 import '../app_section.dart';
 import 'context_registry.dart';
+import '../../features/profile/domain/sample_profile.dart';
 import '../../features/measurements/domain/sample_body_mass.dart';
 import '../../features/workout/domain/sample_session_notes.dart';
 import '../../features/catalog/domain/sample_equipment.dart';
@@ -83,7 +84,7 @@ class PreviewNavigation {
   SampleReview? _review;
   SampleReview? get review => ready && current == 'decision-review' ? _review : null;
   ReviewStamp get reviewStamp => (history: history.revision, readiness: readiness.revision,
-    sport: sport.revision, gear: gear.revision, run: _runSequence, session: _session.name, lifecycle: _sessionRevision);
+    sport: sport.revision, gear: gear.revision, profile: profile.revision, run: _runSequence, session: _session.name, lifecycle: _sessionRevision);
   bool captureReview(String slotId) {
     if (!ready || current != 'decision-review' || !expandedSampleTargets.any((t) => t.id == slotId)) return false;
     _review = SampleReview(slotId: slotId, stamp: reviewStamp, assessment: assessSample(history, slotId));
@@ -107,7 +108,31 @@ class PreviewNavigation {
         !history.correct(sequence, revision, slot, field, value)) return false;
     _planContextRevision++; return true;
   }
+  final profile = SampleProfile();
+  bool get canEditProfile => !_help && ((_root == PreviewRoot.onboarding && current == 'setup-profile') ||
+    (ready && (current == 'profile' || current == 'goals') && _session == PreviewSession.idle));
+  bool setProfileMinutes(int? value) {
+    if(!canEditProfile)return false;
+    final before=profile.revision;
+    final ok=profile.setMinutes(value);
+    if(profile.revision!=before)_planContextRevision++;
+    return ok;
+  }
+  bool setProfileInterest(FixtureGoal? value) {
+    if(!canEditProfile)return false;
+    final before=profile.revision;
+    profile.setInterest(value);
+    if(profile.revision!=before)_planContextRevision++;
+    return true;
+  }
   final gear = SampleEquipment();
+  bool setGearPlateCount(int? value) {
+    if(!canEditGear)return false;
+    final before=gear.revision;
+    final ok=gear.setPlateCount(value);
+    if(gear.revision!=before)_planContextRevision++;
+    return ok;
+  }
   bool get canEditGear => ready && current == 'equipment' && _session == PreviewSession.idle && !_hold;
   bool setGearMass(FixtureGearFact fact, int? value) {
     if (!canEditGear) return false;
@@ -263,6 +288,7 @@ class PreviewNavigation {
       bodyMass.clear();
       readiness.clear();
       gear.clear();
+      profile.clear();
       sport.clear();
       rest.reset();
       _hold = false;

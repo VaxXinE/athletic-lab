@@ -1,7 +1,7 @@
 import 'sample_assistant.dart';
 
 /// Value equality on a local synthetic dependency snapshot, never an auth proof.
-typedef ReviewStamp = ({int history, int readiness, int sport, int gear, int run, String session, int lifecycle});
+typedef ReviewStamp = ({int history, int readiness, int sport, int gear, int profile, int run, String session, int lifecycle});
 enum ReviewChoice { acknowledged, declined, deferred }
 
 class SampleReview {

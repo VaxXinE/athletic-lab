@@ -2,6 +2,8 @@ import 'package:flutter/material.dart';
 import '../../core/design/lab_components.dart';
 import '../../core/design/app_tokens.dart';
 import 'context_registry.dart';
+import '../../features/profile/presentation/profile_facts_preview.dart';
+import '../../features/program/presentation/cycle_preview.dart';
 import '../../features/measurements/presentation/body_mass_preview.dart';
 import '../../features/workout/presentation/session_lifecycle_preview.dart';
 import '../../features/catalog/presentation/equipment_fixture_preview.dart';
@@ -63,6 +65,8 @@ class ContextSpecimen extends StatelessWidget {
       ],
       'setup-profile' => <Widget>[
         const PreviewNotice(title: 'Profil contoh', message: 'Batasan dan tujuan belum diketahui. Tidak ada input pribadi.'),
+        ProfileFactsPreview(profile:nav.profile,editable:nav.canEditProfile,
+          onMinutes:(v)=>change(()=>nav.setProfileMinutes(v)),onInterest:(v)=>change(()=>nav.setProfileInterest(v))),
         action('Lanjut contoh peralatan', nav.nextSetup, primary: true),
       ],
       'setup-gear' => <Widget>[
@@ -126,9 +130,9 @@ class ContextSpecimen extends StatelessWidget {
         draft: nav.planDraft, revision: nav.planContextRevision,
         onPropose: (id, after) { var ok = false; change(() => ok = nav.proposePlanEdit(id, after)); return ok; },
         onRespond: (value) => change(() => nav.respondPlanEdit(value)))],
-      'cycle-review' || 'goals' => const <Widget>[
-        PreviewNotice(title: 'Tinjauan contoh', message: 'Tidak ada perubahan fase, target atau prioritas yang diterapkan.'),
-      ],
+      'cycle-review' => const <Widget>[CyclePreview()],
+      'goals' => <Widget>[ProfileFactsPreview(profile:nav.profile,editable:nav.canEditProfile,
+        onMinutes:(v)=>change(()=>nav.setProfileMinutes(v)),onInterest:(v)=>change(()=>nav.setProfileInterest(v)))],
       'sport-schedule' => const <Widget>[SportSchedulePreview()],
       'sport-log' => <Widget>[SportLogPreview(sport: nav.sport, onSelect: (value) => change(() => nav.selectSport(value)),
         onPrepare: () => change(nav.prepareSportEvent), onCapture: () => change(nav.captureSportEvent),
@@ -141,6 +145,7 @@ class ContextSpecimen extends StatelessWidget {
       'equipment' => <Widget>[const EquipmentPreview(), EquipmentFixturePreview(gear: nav.gear, editable: nav.canEditGear,
         onMass: (fact, value) => change(() => nav.setGearMass(fact, value)),
         onPairs: (value) => change(() => nav.setGearPairs(value)),
+        onPlateCount: (value) => change(() => nav.setGearPlateCount(value)),
         onBasis: (value) => change(() => nav.setGearBasis(value)))],
       'preferences' => const <Widget>[
         PreviewPanel(child: Text('Tema dapat diubah dari top bar; preferensi hanya di memori.')),

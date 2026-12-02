@@ -8,7 +8,7 @@ class ProfilePreview extends StatelessWidget {
   final bool allowGallery;
   @override
   Widget build(BuildContext context) => PreviewPage(title: 'Profil — preview', children: [
-    const PreviewNotice(title: 'Tidak ada profil pengguna', message: 'Jangan memasukkan data pribadi. Tema di menu atas hanya disimpan di memori.'),
+    const PreviewNotice(title: 'Profil fixture dalam memori', message: 'Jangan memasukkan data pribadi. Preferensi contoh dan tema tidak disimpan secara durable.'),
     const PreviewPanel(child: Text('Peralatan — fixture tersedia; tujuan dan prioritas belum diterapkan')),
     const PreviewPanel(child: Text('Cadangan, keamanan dan kelola data — belum aktif')),
     const PreviewNotice(title: 'Proteksi production belum tersedia', tone: NoticeTone.warning,

@@ -15,6 +15,7 @@ import 'navigation/context_specimen.dart';
 import 'navigation/preview_navigation.dart';
 import '../features/workout/presentation/session_lifecycle_preview.dart';
 import '../features/workout/application/sample_workout.dart';
+import '../features/profile/presentation/profile_facts_preview.dart';
 
 class AppShell extends StatefulWidget {
   const AppShell({super.key, required this.themeMode, required this.onThemeChanged});
@@ -98,7 +99,8 @@ class _AppShellState extends State<AppShell> with WidgetsBindingObserver {
         ...links,
       ]),
       'progress' => ProgressPreview(extra: links),
-      'profile' => ProfilePreview(extra: links, allowGallery: _nav.session == PreviewSession.idle),
+      'profile' => ProfilePreview(extra: [ProfileFactsPreview(profile:_nav.profile,editable:_nav.canEditProfile,
+        onMinutes:(v)=>_change(()=>_nav.setProfileMinutes(v)),onInterest:(v)=>_change(()=>_nav.setProfileInterest(v))), ...links], allowGallery: _nav.session == PreviewSession.idle),
       _ => ContextSpecimen(nav: _nav, change: _change, now: () => _clock.elapsedMilliseconds),
     };
     return PopScope<Object?>(
