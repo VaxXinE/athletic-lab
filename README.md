@@ -428,3 +428,6 @@ UX01–08 owner-approved provisional design; development planning delivered for 
 
 
 2026-12-02: [ISA local SDK verification](docs/planning/ISA_SDK_VERIFICATION.md): Flutter analysis clean and all 133 sandbox tests passed after one constructor fix. No native build, device verification, alpha acceptance, or production gate closure.
+
+
+2026-12-02: [ISA-03–05 authorization](docs/planning/ISA_03_05_OWNER_AUTHORIZATION.md) records owner approval of the verified baseline and bounded further feature work.

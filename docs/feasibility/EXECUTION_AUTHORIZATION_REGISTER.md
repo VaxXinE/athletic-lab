@@ -208,3 +208,6 @@ Owner chose B — Controlled Parallel Feasibility on 2026-12-01. EA-CONTRACT app
 
 
 2026-12-02: [ISA-01 reconciliation](../planning/ISA_01_REGRESSION_RECONCILIATION.md) and [ISA-02 synthetic journeys](../planning/ISA_02_SYNTHETIC_JOURNEYS.md) source delivered; SDK execution pending, no alpha acceptance or production gate closure.
+
+
+2026-12-02: [ISA-03–05 authorization](../planning/ISA_03_05_OWNER_AUTHORIZATION.md) records owner approval of the verified baseline and bounded further feature work.

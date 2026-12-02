@@ -8,3 +8,6 @@
 | `flutter test --no-pub` | **All tests passed: 133/133**, across the complete sandbox suite. |
 
 The fix keeps the `Text` child const while constructing `Semantics` normally. The full suite includes the ISA-01 regression tests and ISA-02 synthetic journeys. This result supersedes the earlier pending SDK status for this source, but does not establish iOS/Android build success, device accessibility, independent QA, native security, durable storage, or any of the 950 planned product checks. Production gates and protected provider HOLD remain unchanged.
+
+
+2026-12-02: [ISA-03–05 authorization](ISA_03_05_OWNER_AUTHORIZATION.md) records owner approval of the verified baseline and bounded further feature work.
