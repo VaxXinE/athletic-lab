@@ -311,3 +311,10 @@ Graphite & Volt candidate desk design delivered; owner review and UX06 authoriza
 
 
 2026-12-02: UX06 owner-approved provisional high-fidelity baseline; UX07 nonproduction interactive prototype authorized. [Approval](docs/ux/UX06_OWNER_APPROVAL.md). H0–H2 deferred, mandatory gates retained.
+
+
+## UX07 — Interactive Prototype (provisional)
+- [Prototype guide](docs/ux/UX07_INTERACTIVE_PROTOTYPE.md)
+- [Standalone offline HTML](docs/ux/ux07/athletic-lab-ux07.html)
+- [Traceability and prototype QA](docs/ux/UX07_TRACEABILITY_AND_QA.md)
+45-context dual-theme nonproduction prototype delivered for owner review; synthetic state, 90 context/theme smoke visits. UX08 not yet authorized. H0–H2 deferred; gates retained, no production implementation/freeze.
