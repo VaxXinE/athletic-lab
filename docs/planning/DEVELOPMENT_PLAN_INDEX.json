@@ -1,0 +1,1460 @@
+{
+  "version": "1.0-provisional",
+  "baseline": "11ed96f7fc7f1ba8010ad0bd2e81a2284349d128",
+  "scope": "planning only",
+  "status": {
+    "design": "owner approved provisional",
+    "implementation": "blocked not authorized",
+    "h0h2": "deferred not passed",
+    "productChecksPlanned": 950,
+    "productChecksExecuted": 0
+  },
+  "counts": {
+    "contexts": 45,
+    "journeys": 21,
+    "useCases": 51,
+    "workPackages": 19,
+    "features": 29,
+    "must": 17,
+    "includedOptional": 8,
+    "deferredOptional": 4,
+    "planningSlices": 14,
+    "existingAST": 99,
+    "existingARQ": 259,
+    "technicalDecisions": 20
+  },
+  "slices": [
+    {
+      "id": "VS00",
+      "name": "Design and evidence entry",
+      "kind": "Planning / gate, not a runnable slice",
+      "wp": [
+        "WP00",
+        "WP01",
+        "WP02",
+        "WP03"
+      ],
+      "dep": [],
+      "f": [],
+      "contexts": [],
+      "opt": [],
+      "tf": "TF01–20 applicable FZ; TF19/R17; independent evidence; original EG entry",
+      "work": "Retain owner-approved UX/architecture, reconcile scope and evidence. Preserve H0–H2 deferral; no diagnostics now. Prepare exact authorization/entry decision only when owner requests.",
+      "exit": "Current documentary sign-off recorded; executable exit remains blocked until original entry/freeze rules and separate authority are met."
+    },
+    {
+      "id": "VS01",
+      "name": "Repository and typed foundations",
+      "kind": "Enabler",
+      "wp": [
+        "WP04",
+        "WP05"
+      ],
+      "dep": [
+        "VS00"
+      ],
+      "f": [
+        "F17"
+      ],
+      "contexts": [],
+      "opt": [],
+      "tf": "TF01/02/06/07/10/15/19; applicable FZ",
+      "work": "Admitted toolchain and reviewed repository safeguards; typed value objects, time, units, unknown/N/A, identity, operation and revision vocabulary; pure domain boundaries; test fixtures.",
+      "exit": "Explicitly approved repo/build route, dependency lock evidence, no secrets, boundary tests and deterministic fixtures; no app code before entry."
+    },
+    {
+      "id": "VS02",
+      "name": "Protected store and safe app root",
+      "kind": "Enabler + safe-root journey",
+      "wp": [
+        "WP06",
+        "WP09"
+      ],
+      "dep": [
+        "VS01"
+      ],
+      "f": [
+        "F12",
+        "F13",
+        "F16",
+        "F17"
+      ],
+      "contexts": [
+        "boot",
+        "locked",
+        "recovery",
+        "maintenance",
+        "security",
+        "public-help"
+      ],
+      "opt": [],
+      "tf": "TF03–06/08–10/16; applicable FZ",
+      "work": "Co-design key/native proof and encrypted generation, migration and transaction receipts; safe root only, actual app lock optional, mandatory sensitive step-up. WP09 safe-root portion only; full shell waits VS04/05.",
+      "exit": "Provider and native evidence, atomic receipt/fault/migration tests; root never constructs private data before authorization; no automatic reset; generic maintenance/recovery."
+    },
+    {
+      "id": "VS03",
+      "name": "Portable backup and recovery core",
+      "kind": "Enabler; early interoperability critical path",
+      "wp": [
+        "WP07"
+      ],
+      "dep": [
+        "VS02"
+      ],
+      "f": [
+        "F13",
+        "F14",
+        "F16"
+      ],
+      "contexts": [],
+      "opt": [],
+      "tf": "TF03–09; FV05/CV-009; applicable FZ",
+      "work": "Bounded authenticated wire, staging, snapshot, readback/receipt, replacement and rollback/barrier; independent cross-platform oracle; protected native file ports.",
+      "exit": "Cross-platform exact roundtrip and fault cases, wrong phrase/tamper reject before activation, preserve original; verification vs receipt distinct. UI integration later VS10."
+    },
+    {
+      "id": "VS04",
+      "name": "Reviewed exercise library and gear rules",
+      "kind": "Vertical capability + content enabler",
+      "wp": [
+        "WP08"
+      ],
+      "dep": [
+        "VS01"
+      ],
+      "f": [
+        "F02",
+        "F03",
+        "F06",
+        "F15"
+      ],
+      "contexts": [
+        "catalog",
+        "guide"
+      ],
+      "opt": [],
+      "tf": "TF06/07/11/17; reviewer/rights; applicable FZ/PIL",
+      "work": "Stable variant/version/profile mapping, exact reviewed offline content and static media/text, gear/board compatibility oracle, quarantine/retired historical guide. Read-only UI integration depends VS02 as well; no private UI before protected root.",
+      "exit": "No unsafe/unreviewed prescription; provenance and exact guide identity; ≥60 qualified-reviewed including all used seed/regression variants before real guidance/release; catalog tests."
+    },
+    {
+      "id": "VS05",
+      "name": "Onboard, prepare and plan",
+      "kind": "Vertical journey",
+      "wp": [
+        "WP09",
+        "WP10"
+      ],
+      "dep": [
+        "VS02",
+        "VS04"
+      ],
+      "f": [
+        "F01",
+        "F02",
+        "F04",
+        "F12"
+      ],
+      "contexts": [
+        "setup-profile",
+        "setup-gear",
+        "setup-plan",
+        "home",
+        "readiness",
+        "program",
+        "plan-detail",
+        "cycle-review",
+        "plan-edit",
+        "profile",
+        "equipment",
+        "preferences",
+        "help-credits"
+      ],
+      "opt": [],
+      "tf": "TF04/06/07/10–12; reviewed seed; applicable FZ",
+      "work": "Verified empty onboarding, local profile/limitations, equipment constraints, reviewed v0.3 seed and explicit initial plan, five-tab shell, ordinary eligible start entry, core reschedule/substitute. No calendar promotion.",
+      "exit": "Unknown stays unknown; no duplicate profile, no plaintext durable draft, plan preview not start, readiness guard, accessible labels and offline help. Cycle and plan changes coordinate later adaptive service; no stub approval treated complete."
+    },
+    {
+      "id": "VS06",
+      "name": "Start, log, stop and resume workout",
+      "kind": "Vertical journey",
+      "wp": [
+        "WP10"
+      ],
+      "dep": [
+        "VS05"
+      ],
+      "f": [
+        "F05",
+        "F06",
+        "F07",
+        "F12",
+        "F13"
+      ],
+      "contexts": [
+        "train",
+        "active",
+        "set-entry",
+        "rest",
+        "session-actions",
+        "summary"
+      ],
+      "opt": [],
+      "tf": "TF05/06/07/10/11; timer/draft/receipt; applicable FZ",
+      "work": "One active/paused session, immutable target and explicit actual, all reviewed modes including board and warmup/cooldown, RIR/form, side partial, skip/reduce, explicit same-intent receipt reconcile, timer and interruptions.",
+      "exit": "Ordinary eligible start ≤3 observed interactions, stop independent of persistence, no duplicate actual under retry or lost response, no fabricated elapsed/side; fault and lifecycle/device cases."
+    },
+    {
+      "id": "VS07",
+      "name": "Adaptive decisions, sport and recovery",
+      "kind": "Vertical journey",
+      "wp": [
+        "WP11"
+      ],
+      "dep": [
+        "VS06"
+      ],
+      "f": [
+        "F08",
+        "F09",
+        "F10"
+      ],
+      "contexts": [
+        "decision-review",
+        "sport-schedule",
+        "sport-log",
+        "goals"
+      ],
+      "opt": [],
+      "tf": "TF06/07/11/12; DD/EC, qualified domain review",
+      "work": "L0/L1/L2/L3, explain exact scope, explicit approval and fresh revalidation, sport time/exposure and recovery, gated landing/power capability; no forced jumps or calendar increase.",
+      "exit": "Unknown/context conflict holds escalation, stop/reduce remains, accepted ≠ applied, stale denied, caps and eligibility tested against independent deterministic/domain oracle."
+    },
+    {
+      "id": "VS08",
+      "name": "Comparable progress and correction",
+      "kind": "Vertical journey",
+      "wp": [
+        "WP12"
+      ],
+      "dep": [
+        "VS06",
+        "VS07"
+      ],
+      "f": [
+        "F11",
+        "F13"
+      ],
+      "contexts": [
+        "progress",
+        "metric-detail",
+        "history",
+        "history-detail",
+        "correct-actual"
+      ],
+      "opt": [],
+      "tf": "TF06/07/11/13/14; metric and revision oracle",
+      "work": "Effective actual vs immutable target, mode/side/units/coverage, honest comparable history and muscle roles, correction invalidates projection and future evidence.",
+      "exit": "Independent metric math, no mixed units, unknown ≠ zero, no stale deleted record or projection as mutation authority; query budgets and correction/revision tests."
+    },
+    {
+      "id": "VS09",
+      "name": "Approved optional training and progress slices",
+      "kind": "Vertical extensions, included scope not discretionary removal",
+      "wp": [
+        "WP14"
+      ],
+      "dep": [
+        "VS06",
+        "VS07",
+        "VS08"
+      ],
+      "f": [],
+      "contexts": [
+        "measurements"
+      ],
+      "opt": [
+        "F18a",
+        "F18b",
+        "F19",
+        "F20a",
+        "F20b",
+        "F21a",
+        "F23a",
+        "F23b"
+      ],
+      "tf": "TF06/07/08/11/12/13; relevant core",
+      "work": "Observed PR, optional manual mass/jump trend, controlled future editor/muscle priorities, opt-in foreground cues, optional structured skip/tempo/ROM, comparable period reports. Reuse core contexts and ports.",
+      "exit": "All eight included slices independently traced and verified; optional user input decline does not block core, no forced max test, no background notification, no CSV/heatmap activation."
+    },
+    {
+      "id": "VS10",
+      "name": "Protected data management and backup UX",
+      "kind": "Vertical journey",
+      "wp": [
+        "WP13"
+      ],
+      "dep": [
+        "VS03",
+        "VS05",
+        "VS08"
+      ],
+      "f": [
+        "F13",
+        "F14",
+        "F15",
+        "F16"
+      ],
+      "contexts": [
+        "backup",
+        "export",
+        "import",
+        "restore-preview",
+        "key-rotation",
+        "data-management",
+        "deletion-preview",
+        "reset-confirm"
+      ],
+      "opt": [],
+      "tf": "TF03–09/10; FV05; native and lifecycle contracts",
+      "work": "Native step-up before protected preview/export and separate activation, exact scope, written-unverified and reminder, no merge, paused restore, deletion/reset/rotation and cleanup-safe status. Key rotation and standalone verify/recovery held until exact contract resolved.",
+      "exit": "Readback/receipt, stale proof, wrong phrase, resource pressure, lost response and cleanup boundaries verified; old private views hidden, no below-floor rollback, external files remain; native device interoperability."
+    },
+    {
+      "id": "VS11",
+      "name": "Integrated synthetic alpha",
+      "kind": "Integration milestone",
+      "wp": [
+        "WP15"
+      ],
+      "dep": [
+        "VS09",
+        "VS10"
+      ],
+      "f": [
+        "F12",
+        "F17"
+      ],
+      "contexts": [],
+      "opt": [],
+      "tf": "Applicable TF14–16/19; all relevant FZ and original integration criteria",
+      "work": "Integrate all Must and included slices, independent case review, actual user-flow/accessibility and device tests with synthetic data, PB budgets, redacted evidence; no real athlete data.",
+      "exit": "Applicable planned tests on appropriate platforms with evidence, full safety negatives, no scope downgrade; both-platform stable parity remains mandatory."
+    },
+    {
+      "id": "VS12",
+      "name": "Protected pilot and signed personal release",
+      "kind": "Promotion gates, not current permission",
+      "wp": [
+        "WP16",
+        "WP17"
+      ],
+      "dep": [
+        "VS11"
+      ],
+      "f": [
+        "F17"
+      ],
+      "contexts": [],
+      "opt": [],
+      "tf": "Applicable PIL/REL; TF16–20; G01–10",
+      "work": "Separate pilot readiness and signed RC/release approvals; independent qualified content/security review, actual device/install/renewal route, supply chain and provenance, signed digest.",
+      "exit": "All applicable pilot gates before real data; G01–10 independently evidenced before stable; no unresolved high/critical exploitable or safety risks; explicit owner promotion, cost feasibility."
+    },
+    {
+      "id": "VS13",
+      "name": "Maintenance and sunset",
+      "kind": "Operational lifecycle",
+      "wp": [
+        "WP18"
+      ],
+      "dep": [
+        "VS12"
+      ],
+      "f": [
+        "F15",
+        "F17"
+      ],
+      "contexts": [],
+      "opt": [],
+      "tf": "TF17/18/20, G10",
+      "work": "Manual authentic update, migration/regression/incident recovery, support/renewal, data access and sunset plan.",
+      "exit": "Responsible maintainers and tested continuity/rollback, update and renewal evidence, no silent network or lost data."
+    }
+  ],
+  "contexts": [
+    {
+      "id": "boot",
+      "group": "Safe root",
+      "label": "Pemeriksaan awal",
+      "scope": "safe",
+      "uc": "UC01",
+      "features": "F13, F16, F17",
+      "selectedARQ": "ARQ-058, ARQ-094, ARQ-122, ARQ-142, ARQ-149",
+      "guard": "No private data; verified empty distinct from unavailable; root coordinator decides",
+      "module": "M11",
+      "primarySlice": "VS02"
+    },
+    {
+      "id": "locked",
+      "group": "Safe root",
+      "label": "Aplikasi terkunci",
+      "scope": "safe",
+      "uc": "UC02, UC03",
+      "features": "F13, F16",
+      "selectedARQ": "ARQ-097, ARQ-098, ARQ-100, ARQ-101, ARQ-122, ARQ-126, ARQ-148",
+      "guard": "Native authentication; no private stack or route restoration",
+      "module": "M10",
+      "primarySlice": "VS02"
+    },
+    {
+      "id": "recovery",
+      "group": "Safe root",
+      "label": "Pemulihan",
+      "scope": "safe",
+      "uc": "UC01, UC02, UC44, UC50",
+      "features": "F13, F14, F15, F16",
+      "selectedARQ": "ARQ-067, ARQ-081, ARQ-084, ARQ-100, ARQ-102, ARQ-149, ARQ-257",
+      "guard": "Generic safe help; eligible rollback/restore only via separately authorized recovery contract; exact entry unresolved",
+      "module": "M09",
+      "primarySlice": "VS02"
+    },
+    {
+      "id": "maintenance",
+      "group": "Safe root",
+      "label": "Operasi data berlangsung",
+      "scope": "safe",
+      "uc": "UC01, UC39, UC42, UC44, UC46, UC47",
+      "features": "F13, F14, F16",
+      "selectedARQ": "ARQ-071, ARQ-112, ARQ-113, ARQ-145, ARQ-150",
+      "guard": "Generic status; authorized detail only with current proof; cancel before safe boundary only",
+      "module": "M09",
+      "primarySlice": "VS02"
+    },
+    {
+      "id": "public-help",
+      "group": "Safe root",
+      "label": "Bantuan aman",
+      "scope": "safe",
+      "uc": "UC50",
+      "features": "F15",
+      "selectedARQ": "ARQ-142, ARQ-167",
+      "guard": "Bundled generic help/urgent guidance, no personal values",
+      "module": "M11",
+      "primarySlice": "VS02"
+    },
+    {
+      "id": "setup-profile",
+      "group": "Onboarding",
+      "label": "Profil awal & batasan",
+      "scope": "bootstrap",
+      "uc": "UC04, UC05, UC06",
+      "features": "F01, F12",
+      "selectedARQ": "ARQ-001, ARQ-002, ARQ-128",
+      "guard": "Verified first install; ephemeral before encrypted store; no durable plaintext; optional unknown",
+      "module": "M01",
+      "primarySlice": "VS05"
+    },
+    {
+      "id": "setup-gear",
+      "group": "Onboarding",
+      "label": "Peralatan awal",
+      "scope": "bootstrap",
+      "uc": "UC04, UC07, UC12",
+      "features": "F02",
+      "selectedARQ": "ARQ-005, ARQ-006, ARQ-008, ARQ-129",
+      "guard": "Persist only after protected store established; exact gear/rating unknown",
+      "module": "M02",
+      "primarySlice": "VS05"
+    },
+    {
+      "id": "setup-plan",
+      "group": "Onboarding",
+      "label": "Tinjau program awal",
+      "scope": "bootstrap",
+      "uc": "UC04, UC09, UC13, UC15",
+      "features": "F04, F08",
+      "selectedARQ": "ARQ-009, ARQ-010, ARQ-037, ARQ-128, ARQ-130",
+      "guard": "Unprescribed preview if facts insufficient; explicit reviewed initial plan, no auto-start",
+      "module": "M04",
+      "primarySlice": "VS05"
+    },
+    {
+      "id": "home",
+      "group": "Beranda",
+      "label": "Hari ini",
+      "scope": "private",
+      "uc": "UC08, UC09, UC10, UC19, UC37",
+      "features": "F01, F04, F05, F08, F09, F12, F14",
+      "selectedARQ": "ARQ-123, ARQ-125, ARQ-130, ARQ-140, ARQ-156, ARQ-258",
+      "guard": "Consistent snapshot; eligible start, resume, readiness and backup status; no duplicate ownership",
+      "module": "M11",
+      "primarySlice": "VS05"
+    },
+    {
+      "id": "readiness",
+      "group": "Shared training context",
+      "label": "Kesiapan & batasan",
+      "scope": "private",
+      "uc": "UC06, UC09",
+      "features": "F01, F08, F09",
+      "selectedARQ": "ARQ-002, ARQ-037, ARQ-136, ARQ-156, ARQ-165",
+      "guard": "Accessible from home/train/program/profile; immediate stop guidance even before save; unknown preserved",
+      "module": "M01",
+      "primarySlice": "VS05"
+    },
+    {
+      "id": "program",
+      "group": "Program",
+      "label": "Program & jadwal",
+      "scope": "private",
+      "uc": "UC13, UC15",
+      "features": "F04",
+      "selectedARQ": "ARQ-009, ARQ-010, ARQ-011, ARQ-130, ARQ-258",
+      "guard": "Week/day/phase and required vs optional; no pending->missed guess",
+      "module": "M04",
+      "primarySlice": "VS05"
+    },
+    {
+      "id": "plan-detail",
+      "group": "Program",
+      "label": "Rincian sesi terencana",
+      "scope": "private",
+      "uc": "UC09, UC12, UC13, UC14",
+      "features": "F02, F04, F06, F10",
+      "selectedARQ": "ARQ-010, ARQ-011, ARQ-012, ARQ-047, ARQ-130",
+      "guard": "Approved target vs candidate; no start by navigation; show gear/time constraints",
+      "module": "M04",
+      "primarySlice": "VS05"
+    },
+    {
+      "id": "cycle-review",
+      "group": "Program",
+      "label": "Tinjauan fase & siklus",
+      "scope": "private",
+      "uc": "UC15, UC14, UC27",
+      "features": "F04, F08",
+      "selectedARQ": "ARQ-013, ARQ-049, ARQ-053, ARQ-157",
+      "guard": "Eligibility/repeat/maintain/deload; no calendar promotion",
+      "module": "M04",
+      "primarySlice": "VS05"
+    },
+    {
+      "id": "plan-edit",
+      "group": "Program",
+      "label": "Sesuaikan program",
+      "scope": "private",
+      "uc": "UC12, UC14, UC23",
+      "features": "F04, F05, F06, F08, F20a, F20b",
+      "selectedARQ": "ARQ-012, ARQ-014, ARQ-025, ARQ-040, ARQ-042, ARQ-050, ARQ-255",
+      "guard": "Core reschedule/substitute Must distinct from optional editor/priorities; proposals only",
+      "module": "M04",
+      "primarySlice": "VS05"
+    },
+    {
+      "id": "catalog",
+      "group": "Program",
+      "label": "Pustaka latihan",
+      "scope": "private",
+      "uc": "UC16",
+      "features": "F03, F06, F10",
+      "selectedARQ": "ARQ-054, ARQ-168, ARQ-169, ARQ-176",
+      "guard": "Local alias, gear, mode/purpose filters; reviewed status; no automatic prescription",
+      "module": "M03",
+      "primarySlice": "VS04"
+    },
+    {
+      "id": "guide",
+      "group": "Program",
+      "label": "Panduan gerakan",
+      "scope": "private",
+      "uc": "UC17",
+      "features": "F03, F06, F10",
+      "selectedARQ": "ARQ-022, ARQ-023, ARQ-135, ARQ-170, ARQ-175, ARQ-252",
+      "guard": "Contextual from active/plan/history; exact version/purpose; retired history read-only",
+      "module": "M03",
+      "primarySlice": "VS04"
+    },
+    {
+      "id": "sport-schedule",
+      "group": "Program",
+      "label": "Jadwal voli & pemulihan",
+      "scope": "private",
+      "uc": "UC31, UC09",
+      "features": "F09, F10",
+      "selectedARQ": "ARQ-027, ARQ-028, ARQ-029, ARQ-136, ARQ-192",
+      "guard": "Event date/start known vs unknown, practice/match, conflicts; no forced jumps",
+      "module": "M06",
+      "primarySlice": "VS07"
+    },
+    {
+      "id": "sport-log",
+      "group": "Program",
+      "label": "Catat aktivitas voli",
+      "scope": "private",
+      "uc": "UC32, UC31",
+      "features": "F09",
+      "selectedARQ": "ARQ-026, ARQ-048, ARQ-136, ARQ-189, ARQ-190, ARQ-191",
+      "guard": "Observed/estimated/unknown exposure, role/duration/RPE/fatigue; correction not new event",
+      "module": "M06",
+      "primarySlice": "VS07"
+    },
+    {
+      "id": "train",
+      "group": "Latihan",
+      "label": "Sesi latihan",
+      "scope": "private",
+      "uc": "UC09, UC18, UC19, UC24",
+      "features": "F04, F05, F07, F08",
+      "selectedARQ": "ARQ-020, ARQ-123, ARQ-125, ARQ-156",
+      "guard": "Intent to start/resume; no mutation on route entry; existing session first",
+      "module": "M05",
+      "primarySlice": "VS06"
+    },
+    {
+      "id": "active",
+      "group": "Latihan",
+      "label": "Latihan aktif",
+      "scope": "session",
+      "uc": "UC19, UC20, UC21, UC22, UC23, UC24, UC25, UC26",
+      "features": "F05, F06, F07, F08, F10, F23a",
+      "selectedARQ": "ARQ-015, ARQ-016, ARQ-019, ARQ-020, ARQ-062, ARQ-131, ARQ-132, ARQ-133, ARQ-134, ARQ-141",
+      "guard": "One session owner, warmup/work/cooldown, immediate stop, no forced completion",
+      "module": "M05",
+      "primarySlice": "VS06"
+    },
+    {
+      "id": "set-entry",
+      "group": "Latihan",
+      "label": "Catat set",
+      "scope": "session",
+      "uc": "UC20, UC21",
+      "features": "F05, F06, F23a",
+      "selectedARQ": "ARQ-015, ARQ-016, ARQ-021, ARQ-057, ARQ-061, ARQ-063, ARQ-131, ARQ-132, ARQ-144",
+      "guard": "Mode-aware fields; prior vs target vs actual; partial/unknown/N/A; explicit confirm",
+      "module": "M05",
+      "primarySlice": "VS06"
+    },
+    {
+      "id": "rest",
+      "group": "Latihan",
+      "label": "Istirahat",
+      "scope": "session",
+      "uc": "UC26",
+      "features": "F07, F21a",
+      "selectedARQ": "ARQ-075, ARQ-139",
+      "guard": "Durable timer semantics; current adjustment not plan mutation; cue opt-in",
+      "module": "M05",
+      "primarySlice": "VS06"
+    },
+    {
+      "id": "session-actions",
+      "group": "Latihan",
+      "label": "Opsi sesi & penghentian",
+      "scope": "session",
+      "uc": "UC22, UC23, UC24, UC25, UC06",
+      "features": "F05, F08, F10, F23a",
+      "selectedARQ": "ARQ-020, ARQ-041, ARQ-134, ARQ-141, ARQ-165",
+      "guard": "Immediate physical stop; draft keep/discard/stay as applicable; governed extra/substitute",
+      "module": "M05",
+      "primarySlice": "VS06"
+    },
+    {
+      "id": "summary",
+      "group": "Latihan",
+      "label": "Ringkasan sesi",
+      "scope": "private",
+      "uc": "UC25, UC27, UC29, UC33, UC35",
+      "features": "F05, F08, F11",
+      "selectedARQ": "ARQ-017, ARQ-046, ARQ-062, ARQ-063, ARQ-137, ARQ-154",
+      "guard": "Committed completed/partial only; L1 internal effect never fabricated approval",
+      "module": "M05",
+      "primarySlice": "VS06"
+    },
+    {
+      "id": "decision-review",
+      "group": "Shared training context",
+      "label": "Tinjau rekomendasi",
+      "scope": "private",
+      "uc": "UC10, UC11, UC14, UC23, UC27, UC28, UC29, UC30",
+      "features": "F04, F08, F20a, F20b",
+      "selectedARQ": "ARQ-003, ARQ-038, ARQ-040, ARQ-045, ARQ-046, ARQ-072, ARQ-154, ARQ-155, ARQ-256",
+      "guard": "One canonical proposal view; exact delta/reason/context; accepted != applied; stale revalidate",
+      "module": "M07",
+      "primarySlice": "VS07"
+    },
+    {
+      "id": "progress",
+      "group": "Progres",
+      "label": "Ringkasan progres",
+      "scope": "private",
+      "uc": "UC33",
+      "features": "F11, F18a, F23b",
+      "selectedARQ": "ARQ-032, ARQ-033, ARQ-035, ARQ-137, ARQ-177, ARQ-184, ARQ-186",
+      "guard": "Read-only exact effective records; coverage and units; unknown not zero",
+      "module": "M08",
+      "primarySlice": "VS08"
+    },
+    {
+      "id": "metric-detail",
+      "group": "Progres",
+      "label": "Rincian metrik & laporan",
+      "scope": "private",
+      "uc": "UC33",
+      "features": "F11, F18a, F23b",
+      "selectedARQ": "ARQ-034, ARQ-181, ARQ-182, ARQ-183, ARQ-187, ARQ-188, ARQ-194, ARQ-206, ARQ-207",
+      "guard": "Comparable periods/side/PR/sport; no estimated 1RM or anatomical heatmap",
+      "module": "M08",
+      "primarySlice": "VS08"
+    },
+    {
+      "id": "history",
+      "group": "Progres",
+      "label": "Riwayat sesi",
+      "scope": "private",
+      "uc": "UC33, UC35",
+      "features": "F11",
+      "selectedARQ": "ARQ-060, ARQ-061, ARQ-177, ARQ-194, ARQ-258",
+      "guard": "Bounded history and original day; deleted results not accessible",
+      "module": "M08",
+      "primarySlice": "VS08"
+    },
+    {
+      "id": "history-detail",
+      "group": "Progres",
+      "label": "Rincian riwayat",
+      "scope": "private",
+      "uc": "UC35",
+      "features": "F11, F13",
+      "selectedARQ": "ARQ-018, ARQ-061, ARQ-086, ARQ-158",
+      "guard": "Frozen target, effective actual and revisions; historic guide read-only",
+      "module": "M08",
+      "primarySlice": "VS08"
+    },
+    {
+      "id": "correct-actual",
+      "group": "Progres",
+      "label": "Koreksi catatan",
+      "scope": "private",
+      "uc": "UC36",
+      "features": "F05, F11, F13",
+      "selectedARQ": "ARQ-018, ARQ-056, ARQ-060, ARQ-091, ARQ-158, ARQ-195",
+      "guard": "New revision, no target rewrite; preserve occurrence and invalidate decisions",
+      "module": "M08",
+      "primarySlice": "VS08"
+    },
+    {
+      "id": "measurements",
+      "group": "Progres",
+      "label": "Pengukuran opsional",
+      "scope": "private",
+      "uc": "UC34, UC33",
+      "features": "F18b, F19",
+      "selectedARQ": "ARQ-031, ARQ-138, ARQ-188, ARQ-193",
+      "guard": "Manual mass/jump type/method/context, no sensor/max test; decline valid",
+      "module": "M01",
+      "primarySlice": "VS09"
+    },
+    {
+      "id": "profile",
+      "group": "Profil",
+      "label": "Profil & pengaturan",
+      "scope": "private",
+      "uc": "UC05, UC06, UC11, UC48",
+      "features": "F01, F12",
+      "selectedARQ": "ARQ-001, ARQ-002, ARQ-003, ARQ-163, ARQ-250",
+      "guard": "Local athlete; no account; factual edits separate goal proposal",
+      "module": "M11",
+      "primarySlice": "VS05"
+    },
+    {
+      "id": "equipment",
+      "group": "Profil",
+      "label": "Peralatan",
+      "scope": "private",
+      "uc": "UC07, UC12",
+      "features": "F02, F06",
+      "selectedARQ": "ARQ-005, ARQ-006, ARQ-007, ARQ-008, ARQ-024, ARQ-129",
+      "guard": "Mass includes hardware, shared inventory, verified rating; gear changes hold dependent targets",
+      "module": "M02",
+      "primarySlice": "VS05"
+    },
+    {
+      "id": "goals",
+      "group": "Profil",
+      "label": "Tujuan & prioritas",
+      "scope": "private",
+      "uc": "UC11, UC14",
+      "features": "F01, F04, F08, F20b",
+      "selectedARQ": "ARQ-003, ARQ-014, ARQ-040, ARQ-042",
+      "guard": "Goal change L2; optional priorities governed, no direct mutation",
+      "module": "M07",
+      "primarySlice": "VS07"
+    },
+    {
+      "id": "preferences",
+      "group": "Profil",
+      "label": "Preferensi",
+      "scope": "private",
+      "uc": "UC48, UC49",
+      "features": "F07, F12, F14, F21a",
+      "selectedARQ": "ARQ-004, ARQ-139, ARQ-140, ARQ-163, ARQ-250",
+      "guard": "Language/theme/units/accessibility; foreground cue; no OS background reminders",
+      "module": "M11",
+      "primarySlice": "VS05"
+    },
+    {
+      "id": "backup",
+      "group": "Profil",
+      "label": "Cadangan & pemulihan",
+      "scope": "private",
+      "uc": "UC37, UC38, UC39, UC40",
+      "features": "F14, F16",
+      "selectedARQ": "ARQ-076, ARQ-077, ARQ-081, ARQ-110, ARQ-140, ARQ-146",
+      "guard": "Snapshot coverage vs readback/receipt; explicit independent backup; verify intent gap",
+      "module": "M09",
+      "primarySlice": "VS10"
+    },
+    {
+      "id": "export",
+      "group": "Profil",
+      "label": "Buat cadangan",
+      "scope": "scoped",
+      "uc": "UC38, UC39",
+      "features": "F14, F16",
+      "selectedARQ": "ARQ-099, ARQ-104, ARQ-106, ARQ-110, ARQ-115, ARQ-146, ARQ-164",
+      "guard": "Native picker then fresh auth; exact destination, passphrase secret; unverified distinct",
+      "module": "M09",
+      "primarySlice": "VS10"
+    },
+    {
+      "id": "import",
+      "group": "Profil",
+      "label": "Pilih cadangan",
+      "scope": "private",
+      "uc": "UC40",
+      "features": "F14",
+      "selectedARQ": "ARQ-107, ARQ-115, ARQ-164",
+      "guard": "Bounded encrypted stage; no private payload before proof",
+      "module": "M09",
+      "primarySlice": "VS10"
+    },
+    {
+      "id": "restore-preview",
+      "group": "Profil",
+      "label": "Tinjau pemulihan",
+      "scope": "scoped",
+      "uc": "UC41, UC42",
+      "features": "F13, F14, F16",
+      "selectedARQ": "ARQ-078, ARQ-099, ARQ-109, ARQ-111, ARQ-112, ARQ-127, ARQ-147, ARQ-166",
+      "guard": "Fresh preview proof; exact replace+second fresh activation proof; warn resurrection",
+      "module": "M09",
+      "primarySlice": "VS10"
+    },
+    {
+      "id": "security",
+      "group": "Profil",
+      "label": "Keamanan aplikasi",
+      "scope": "private",
+      "uc": "UC43, UC44, UC03",
+      "features": "F13, F16",
+      "selectedARQ": "ARQ-097, ARQ-098, ARQ-099, ARQ-101, ARQ-102, ARQ-121",
+      "guard": "Encryption independent of optional lock; sensitive proof, no fake PIN",
+      "module": "M10",
+      "primarySlice": "VS02"
+    },
+    {
+      "id": "key-rotation",
+      "group": "Profil",
+      "label": "Perbarui perlindungan kunci",
+      "scope": "scoped",
+      "uc": "UC44",
+      "features": "F13, F16",
+      "selectedARQ": "ARQ-095, ARQ-096, ARQ-099, ARQ-102, ARQ-145",
+      "guard": "Exact native mechanism pending; preserve sole eligible recovery, maintenance status",
+      "module": "M10",
+      "primarySlice": "VS10"
+    },
+    {
+      "id": "data-management",
+      "group": "Profil",
+      "label": "Kelola data",
+      "scope": "private",
+      "uc": "UC45, UC46, UC47",
+      "features": "F13, F14, F16",
+      "selectedARQ": "ARQ-068, ARQ-069, ARQ-070, ARQ-084, ARQ-114, ARQ-150",
+      "guard": "Scope and dependency impact; no direct destructive action",
+      "module": "M09",
+      "primarySlice": "VS10"
+    },
+    {
+      "id": "deletion-preview",
+      "group": "Profil",
+      "label": "Tinjau penghapusan",
+      "scope": "scoped",
+      "uc": "UC45, UC46",
+      "features": "F13, F16",
+      "selectedARQ": "ARQ-068, ARQ-099, ARQ-113, ARQ-114, ARQ-121, ARQ-150, ARQ-257",
+      "guard": "Fresh auth preview and separate commit proof; cleanup pending distinct",
+      "module": "M09",
+      "primarySlice": "VS10"
+    },
+    {
+      "id": "reset-confirm",
+      "group": "Profil",
+      "label": "Reset data lokal",
+      "scope": "scoped",
+      "uc": "UC47",
+      "features": "F13, F16",
+      "selectedARQ": "ARQ-069, ARQ-099, ARQ-113, ARQ-150, ARQ-257",
+      "guard": "Explicit full reset confirmation and fresh proof; external copies remain; no auto-empty",
+      "module": "M09",
+      "primarySlice": "VS10"
+    },
+    {
+      "id": "help-credits",
+      "group": "Profil",
+      "label": "Bantuan, privasi & kredit",
+      "scope": "private",
+      "uc": "UC50",
+      "features": "F15, F17",
+      "selectedARQ": "ARQ-104, ARQ-142, ARQ-167, ARQ-172, ARQ-242, ARQ-246",
+      "guard": "Offline vetted help/rights/manual update support; public subset separate, no remote updater",
+      "module": "M11",
+      "primarySlice": "VS05"
+    }
+  ],
+  "journeys": [
+    {
+      "id": "J01",
+      "name": "J01 Bootstrap, lock, resume & safe help",
+      "contexts": [
+        "boot",
+        "locked",
+        "recovery",
+        "maintenance",
+        "public-help"
+      ],
+      "uc": "UC01, UC02, UC03, UC50",
+      "arq": "ARQ-058, ARQ-067, ARQ-071, ARQ-081, ARQ-084, ARQ-094, ARQ-097, ARQ-098, ARQ-100, ARQ-101, ARQ-102, ARQ-112, ARQ-113, ARQ-122, ARQ-126, ARQ-142, ARQ-145, ARQ-148, ARQ-149, ARQ-150, ARQ-159, ARQ-160, ARQ-164, ARQ-167, ARQ-257",
+      "ast": "AST-001, AST-005, AST-021, AST-024, AST-027, AST-028, AST-038, AST-039, AST-043, AST-046, AST-047, AST-048, AST-052",
+      "slices": [
+        "VS02"
+      ]
+    },
+    {
+      "id": "J02",
+      "name": "J02 First-use onboarding & resumable setup",
+      "contexts": [
+        "setup-profile",
+        "setup-gear",
+        "setup-plan",
+        "readiness"
+      ],
+      "uc": "UC04, UC05, UC06, UC07, UC09, UC12, UC13, UC15",
+      "arq": "ARQ-001, ARQ-002, ARQ-005, ARQ-006, ARQ-008, ARQ-009, ARQ-010, ARQ-037, ARQ-123, ARQ-128, ARQ-129, ARQ-130, ARQ-136, ARQ-156, ARQ-165",
+      "ast": "AST-007, AST-008, AST-009, AST-049, AST-054, AST-055",
+      "slices": [
+        "VS05"
+      ]
+    },
+    {
+      "id": "J03",
+      "name": "J03 Daily preparation, start & resume",
+      "contexts": [
+        "home",
+        "train",
+        "readiness",
+        "active"
+      ],
+      "uc": "UC08, UC09, UC10, UC06, UC18, UC19, UC24, UC37",
+      "arq": "ARQ-002, ARQ-015, ARQ-016, ARQ-019, ARQ-020, ARQ-037, ARQ-062, ARQ-123, ARQ-125, ARQ-130, ARQ-131, ARQ-132, ARQ-133, ARQ-134, ARQ-136, ARQ-140, ARQ-141, ARQ-156, ARQ-165, ARQ-258",
+      "ast": "AST-002, AST-004, AST-009, AST-013, AST-035, AST-044, AST-049, AST-051",
+      "slices": [
+        "VS05",
+        "VS06"
+      ]
+    },
+    {
+      "id": "J04",
+      "name": "J04 Plan, schedule, cycle, equipment & substitutions",
+      "contexts": [
+        "program",
+        "plan-detail",
+        "cycle-review",
+        "plan-edit",
+        "equipment"
+      ],
+      "uc": "UC07, UC09, UC12, UC13, UC14, UC15, UC23, UC27",
+      "arq": "ARQ-005, ARQ-006, ARQ-007, ARQ-008, ARQ-009, ARQ-010, ARQ-011, ARQ-012, ARQ-013, ARQ-014, ARQ-024, ARQ-025, ARQ-040, ARQ-042, ARQ-047, ARQ-049, ARQ-050, ARQ-053, ARQ-129, ARQ-130, ARQ-153, ARQ-156, ARQ-157, ARQ-255, ARQ-258",
+      "ast": "AST-008, AST-009, AST-032, AST-035, AST-036, AST-055, AST-056",
+      "slices": [
+        "VS05"
+      ]
+    },
+    {
+      "id": "J05",
+      "name": "J05 Offline catalog & exact exercise guidance",
+      "contexts": [
+        "catalog",
+        "guide"
+      ],
+      "uc": "UC16, UC17",
+      "arq": "ARQ-022, ARQ-023, ARQ-054, ARQ-135, ARQ-142, ARQ-168, ARQ-169, ARQ-170, ARQ-175, ARQ-176, ARQ-252",
+      "ast": "AST-014, AST-021, AST-064",
+      "slices": [
+        "VS04"
+      ]
+    },
+    {
+      "id": "J06",
+      "name": "J06 Per-mode actual logging & durable confirmation",
+      "contexts": [
+        "active",
+        "set-entry"
+      ],
+      "uc": "UC19, UC20, UC21",
+      "arq": "ARQ-015, ARQ-016, ARQ-019, ARQ-020, ARQ-021, ARQ-057, ARQ-061, ARQ-062, ARQ-063, ARQ-131, ARQ-132, ARQ-133, ARQ-134, ARQ-141, ARQ-143, ARQ-144",
+      "ast": "AST-010, AST-011, AST-012, AST-022, AST-023, AST-057, AST-058, AST-059, AST-060, AST-061, AST-071, AST-072",
+      "slices": [
+        "VS06"
+      ]
+    },
+    {
+      "id": "J07",
+      "name": "J07 Rest timer & cue",
+      "contexts": [
+        "rest",
+        "active",
+        "preferences"
+      ],
+      "uc": "UC26, UC48, UC49",
+      "arq": "ARQ-004, ARQ-015, ARQ-016, ARQ-019, ARQ-020, ARQ-062, ARQ-075, ARQ-131, ARQ-132, ARQ-133, ARQ-134, ARQ-139, ARQ-140, ARQ-141, ARQ-152, ARQ-163, ARQ-250",
+      "ast": "AST-018, AST-019, AST-031, AST-067, AST-068",
+      "slices": [
+        "VS05",
+        "VS06"
+      ]
+    },
+    {
+      "id": "J08",
+      "name": "J08 Safety stop, partial finish, pause & summary",
+      "contexts": [
+        "session-actions",
+        "readiness",
+        "active",
+        "summary"
+      ],
+      "uc": "UC06, UC22, UC23, UC24, UC25, UC27, UC33, UC35",
+      "arq": "ARQ-002, ARQ-015, ARQ-016, ARQ-017, ARQ-019, ARQ-020, ARQ-037, ARQ-041, ARQ-046, ARQ-062, ARQ-063, ARQ-131, ARQ-132, ARQ-133, ARQ-134, ARQ-136, ARQ-137, ARQ-141, ARQ-154, ARQ-156, ARQ-165",
+      "ast": "AST-013, AST-020, AST-035, AST-044, AST-062, AST-063, AST-069",
+      "slices": [
+        "VS05",
+        "VS06"
+      ]
+    },
+    {
+      "id": "J09",
+      "name": "J09 Profile, goals, priorities & factual changes",
+      "contexts": [
+        "profile",
+        "goals",
+        "equipment",
+        "readiness"
+      ],
+      "uc": "UC05, UC06, UC07, UC11, UC12, UC14",
+      "arq": "ARQ-001, ARQ-002, ARQ-003, ARQ-005, ARQ-006, ARQ-007, ARQ-008, ARQ-014, ARQ-024, ARQ-037, ARQ-040, ARQ-042, ARQ-128, ARQ-129, ARQ-136, ARQ-155, ARQ-156, ARQ-157, ARQ-163, ARQ-165, ARQ-250",
+      "ast": "AST-007, AST-008, AST-034, AST-036, AST-042, AST-044, AST-055",
+      "slices": [
+        "VS05",
+        "VS07"
+      ]
+    },
+    {
+      "id": "J10",
+      "name": "J10 Adaptive recommendation, approval & application",
+      "contexts": [
+        "decision-review",
+        "summary",
+        "home",
+        "plan-edit",
+        "goals"
+      ],
+      "uc": "UC10, UC11, UC14, UC23, UC27, UC28, UC29, UC30",
+      "arq": "ARQ-003, ARQ-012, ARQ-014, ARQ-017, ARQ-025, ARQ-038, ARQ-040, ARQ-042, ARQ-045, ARQ-046, ARQ-050, ARQ-062, ARQ-063, ARQ-072, ARQ-123, ARQ-125, ARQ-130, ARQ-136, ARQ-137, ARQ-140, ARQ-153, ARQ-154, ARQ-155, ARQ-156, ARQ-157, ARQ-165, ARQ-255, ARQ-256, ARQ-258",
+      "ast": "AST-009, AST-032, AST-033, AST-034, AST-035, AST-036, AST-044, AST-065",
+      "slices": [
+        "VS05",
+        "VS06",
+        "VS07"
+      ]
+    },
+    {
+      "id": "J11",
+      "name": "J11 Volleyball schedule, recovery & actual exposure",
+      "contexts": [
+        "sport-schedule",
+        "sport-log",
+        "readiness",
+        "metric-detail"
+      ],
+      "uc": "UC31, UC32, UC06, UC09, UC27, UC33",
+      "arq": "ARQ-002, ARQ-026, ARQ-027, ARQ-028, ARQ-029, ARQ-034, ARQ-037, ARQ-048, ARQ-136, ARQ-156, ARQ-165, ARQ-181, ARQ-182, ARQ-183, ARQ-187, ARQ-188, ARQ-189, ARQ-190, ARQ-191, ARQ-192, ARQ-194, ARQ-206, ARQ-207",
+      "ast": "AST-015, AST-035, AST-044, AST-065",
+      "slices": [
+        "VS05",
+        "VS07",
+        "VS08"
+      ]
+    },
+    {
+      "id": "J12",
+      "name": "J12 Progress, comparable reports & history",
+      "contexts": [
+        "progress",
+        "metric-detail",
+        "history",
+        "history-detail"
+      ],
+      "uc": "UC33, UC35, UC17",
+      "arq": "ARQ-018, ARQ-032, ARQ-033, ARQ-034, ARQ-035, ARQ-060, ARQ-061, ARQ-086, ARQ-135, ARQ-137, ARQ-151, ARQ-158, ARQ-177, ARQ-181, ARQ-182, ARQ-183, ARQ-184, ARQ-186, ARQ-187, ARQ-188, ARQ-194, ARQ-206, ARQ-207, ARQ-258",
+      "ast": "AST-014, AST-016, AST-030, AST-037, AST-064, AST-066",
+      "slices": [
+        "VS08"
+      ]
+    },
+    {
+      "id": "J13",
+      "name": "J13 Historical actual correction",
+      "contexts": [
+        "history-detail",
+        "correct-actual",
+        "history",
+        "progress"
+      ],
+      "uc": "UC35, UC36, UC33, UC27",
+      "arq": "ARQ-018, ARQ-032, ARQ-033, ARQ-035, ARQ-056, ARQ-060, ARQ-061, ARQ-086, ARQ-091, ARQ-133, ARQ-137, ARQ-158, ARQ-177, ARQ-184, ARQ-186, ARQ-194, ARQ-195, ARQ-258",
+      "ast": "AST-016, AST-037, AST-060, AST-066",
+      "slices": [
+        "VS08"
+      ]
+    },
+    {
+      "id": "J14",
+      "name": "J14 Optional manual measurements",
+      "contexts": [
+        "measurements",
+        "metric-detail"
+      ],
+      "uc": "UC34, UC33",
+      "arq": "ARQ-031, ARQ-034, ARQ-137, ARQ-138, ARQ-181, ARQ-182, ARQ-183, ARQ-187, ARQ-188, ARQ-193, ARQ-194, ARQ-206, ARQ-207",
+      "ast": "AST-017, AST-016",
+      "slices": [
+        "VS08",
+        "VS09"
+      ]
+    },
+    {
+      "id": "J15",
+      "name": "J15 Preferences, reminders, offline support",
+      "contexts": [
+        "preferences",
+        "help-credits",
+        "public-help"
+      ],
+      "uc": "UC48, UC49, UC50, UC37",
+      "arq": "ARQ-004, ARQ-104, ARQ-124, ARQ-139, ARQ-140, ARQ-142, ARQ-163, ARQ-167, ARQ-172, ARQ-242, ARQ-246, ARQ-250",
+      "ast": "AST-003, AST-019, AST-021, AST-042, AST-046, AST-068, AST-070",
+      "slices": [
+        "VS02",
+        "VS05"
+      ]
+    },
+    {
+      "id": "J16",
+      "name": "J16 Create and verify portable backup",
+      "contexts": [
+        "backup",
+        "export",
+        "maintenance"
+      ],
+      "uc": "UC37, UC38, UC39",
+      "arq": "ARQ-071, ARQ-076, ARQ-077, ARQ-081, ARQ-099, ARQ-104, ARQ-106, ARQ-110, ARQ-112, ARQ-113, ARQ-115, ARQ-127, ARQ-140, ARQ-145, ARQ-146, ARQ-150, ARQ-160, ARQ-164",
+      "ast": "AST-006, AST-019, AST-024, AST-025, AST-039, AST-043, AST-074, AST-075",
+      "slices": [
+        "VS02",
+        "VS10"
+      ]
+    },
+    {
+      "id": "J17",
+      "name": "J17 Restore preview & replace activation",
+      "contexts": [
+        "backup",
+        "import",
+        "restore-preview",
+        "maintenance",
+        "recovery"
+      ],
+      "uc": "UC40, UC41, UC42, UC01, UC19",
+      "arq": "ARQ-067, ARQ-071, ARQ-076, ARQ-077, ARQ-078, ARQ-081, ARQ-084, ARQ-099, ARQ-100, ARQ-102, ARQ-107, ARQ-109, ARQ-110, ARQ-111, ARQ-112, ARQ-113, ARQ-115, ARQ-127, ARQ-140, ARQ-145, ARQ-146, ARQ-147, ARQ-148, ARQ-149, ARQ-150, ARQ-160, ARQ-164, ARQ-166, ARQ-257",
+      "ast": "AST-006, AST-024, AST-026, AST-027, AST-039, AST-043, AST-045, AST-053",
+      "slices": [
+        "VS02",
+        "VS10"
+      ]
+    },
+    {
+      "id": "J18",
+      "name": "J18 App lock & native authorization",
+      "contexts": [
+        "security",
+        "locked"
+      ],
+      "uc": "UC43, UC02, UC03",
+      "arq": "ARQ-097, ARQ-098, ARQ-099, ARQ-100, ARQ-101, ARQ-102, ARQ-121, ARQ-122, ARQ-126, ARQ-127, ARQ-148, ARQ-149, ARQ-164",
+      "ast": "AST-001, AST-005, AST-006, AST-027, AST-028, AST-043, AST-047, AST-052",
+      "slices": [
+        "VS02"
+      ]
+    },
+    {
+      "id": "J19",
+      "name": "J19 Key protection maintenance & eligible recovery",
+      "contexts": [
+        "key-rotation",
+        "security",
+        "maintenance",
+        "recovery",
+        "public-help"
+      ],
+      "uc": "UC44, UC01, UC02, UC50",
+      "arq": "ARQ-067, ARQ-071, ARQ-081, ARQ-084, ARQ-095, ARQ-096, ARQ-097, ARQ-098, ARQ-099, ARQ-100, ARQ-101, ARQ-102, ARQ-112, ARQ-113, ARQ-121, ARQ-122, ARQ-127, ARQ-142, ARQ-145, ARQ-148, ARQ-149, ARQ-150, ARQ-160, ARQ-164, ARQ-167, ARQ-257",
+      "ast": "AST-006, AST-024, AST-027, AST-028, AST-039, AST-043, AST-047, AST-048",
+      "slices": [
+        "VS02",
+        "VS10"
+      ]
+    },
+    {
+      "id": "J20",
+      "name": "J20 Selective deletion & full reset",
+      "contexts": [
+        "data-management",
+        "deletion-preview",
+        "reset-confirm",
+        "maintenance",
+        "recovery"
+      ],
+      "uc": "UC45, UC46, UC47, UC01",
+      "arq": "ARQ-067, ARQ-068, ARQ-069, ARQ-070, ARQ-071, ARQ-081, ARQ-084, ARQ-099, ARQ-100, ARQ-102, ARQ-112, ARQ-113, ARQ-114, ARQ-121, ARQ-124, ARQ-127, ARQ-145, ARQ-148, ARQ-149, ARQ-150, ARQ-160, ARQ-257",
+      "ast": "AST-006, AST-024, AST-027, AST-029, AST-039, AST-050, AST-053, AST-073",
+      "slices": [
+        "VS02",
+        "VS10"
+      ]
+    },
+    {
+      "id": "J21",
+      "name": "J21 Cross-journey interruption, uncertain writes & resume",
+      "contexts": [
+        "boot",
+        "locked",
+        "recovery",
+        "maintenance",
+        "active",
+        "set-entry",
+        "rest",
+        "home"
+      ],
+      "uc": "UC01, UC02, UC03, UC19, UC20, UC21, UC24, UC26",
+      "arq": "ARQ-015, ARQ-016, ARQ-019, ARQ-020, ARQ-021, ARQ-057, ARQ-058, ARQ-061, ARQ-062, ARQ-063, ARQ-067, ARQ-071, ARQ-075, ARQ-081, ARQ-084, ARQ-094, ARQ-097, ARQ-098, ARQ-100, ARQ-101, ARQ-102, ARQ-112, ARQ-113, ARQ-122, ARQ-123, ARQ-125, ARQ-126, ARQ-130, ARQ-131, ARQ-132, ARQ-133, ARQ-134, ARQ-139, ARQ-140, ARQ-141, ARQ-142, ARQ-143, ARQ-144, ARQ-145, ARQ-148, ARQ-149, ARQ-150, ARQ-151, ARQ-156, ARQ-160, ARQ-164, ARQ-165, ARQ-257, ARQ-258",
+      "ast": "AST-005, AST-011, AST-012, AST-018, AST-020, AST-023, AST-027, AST-030, AST-039, AST-043, AST-044, AST-052, AST-058, AST-059, AST-060, AST-061, AST-067, AST-069, AST-071, AST-072",
+      "slices": [
+        "VS02",
+        "VS05",
+        "VS06"
+      ]
+    }
+  ],
+  "originalWorkPackages": [
+    {
+      "id": "WP00",
+      "name": "Final design review and permission",
+      "dependsOn": "ARD-008 approved; technical review remains",
+      "scopeExit": "owner approved design; R17 semantic review and freeze plan remain; no code"
+    },
+    {
+      "id": "WP01",
+      "name": "Private feasibility planning",
+      "dependsOn": "WP00",
+      "scopeExit": "FV01 and authorized FV02–08 scope, actual devices, budget and reviewer"
+    },
+    {
+      "id": "WP02",
+      "name": "Synthetic feasibility + technical freeze",
+      "dependsOn": "WP01, separate permission",
+      "scopeExit": "TF applicable FZ resolved, pinned stack/wire/contract evidence; no real data"
+    },
+    {
+      "id": "WP03",
+      "name": "UI/UX design (not implementation)",
+      "dependsOn": "WP00, platform/safety constraints",
+      "scopeExit": "IA, wireframes/design system, error/recovery/accessibility, user review F12"
+    },
+    {
+      "id": "WP04",
+      "name": "Repo and build foundation",
+      "dependsOn": "WP02, explicit implementation/admin permissions",
+      "scopeExit": "owner-approved controls, reviewed toolchain, module seams, no credentials"
+    },
+    {
+      "id": "WP05",
+      "name": "Shared value/domain foundations",
+      "dependsOn": "WP04",
+      "scopeExit": "IDs/time/unknown/mode, pure decisions, DF/property fixtures, no unsafe default"
+    },
+    {
+      "id": "WP06",
+      "name": "Native crypto + persistence foundation",
+      "dependsOn": "WP02/04/05",
+      "scopeExit": "F13/F16/F17, provider, migrations, receipt, barriers, SAT/DBT"
+    },
+    {
+      "id": "WP07",
+      "name": "Backup interoperability/recovery core",
+      "dependsOn": "WP06",
+      "scopeExit": "F14, CV-009, strict payload/staging/replace, FI and cross-platform roundtrip; early critical path"
+    },
+    {
+      "id": "WP08",
+      "name": "Reviewed catalog/content pipeline",
+      "dependsOn": "WP02/05, rights/reviewer",
+      "scopeExit": "F03/F06/F15, exact reviewed manifest/seed/media; ≥60 before real guidance"
+    },
+    {
+      "id": "WP09",
+      "name": "App shell/onboarding/equipment",
+      "dependsOn": "WP03/05/06/08",
+      "scopeExit": "F01/F02/F12, lock/lifecycle, solver, scoped state"
+    },
+    {
+      "id": "WP10",
+      "name": "Program & workout logger/timer",
+      "dependsOn": "WP05/06/08/09",
+      "scopeExit": "F04–07, actual/partial/correction/draft/receipt and routine UX"
+    },
+    {
+      "id": "WP11",
+      "name": "Adaptive engine/volleyball",
+      "dependsOn": "WP05/08/10",
+      "scopeExit": "F08–10, safety authority, workload budget, no calendar unlock"
+    },
+    {
+      "id": "WP12",
+      "name": "Analytics/history",
+      "dependsOn": "WP06/08/10/11",
+      "scopeExit": "F11, 29 metric contracts, corrections, deletion, projection math"
+    },
+    {
+      "id": "WP13",
+      "name": "Data management/backup UX/privacy",
+      "dependsOn": "WP03/07/09/12",
+      "scopeExit": "F14–16, native picker, export reminders, deletion/reset and recovery help"
+    },
+    {
+      "id": "WP14",
+      "name": "Optional features",
+      "dependsOn": "relevant core + owner decision",
+      "scopeExit": "F18–23 approved or explicitly deferred; no effect on Must"
+    },
+    {
+      "id": "WP15",
+      "name": "Synthetic integrated QA",
+      "dependsOn": "WP04–13",
+      "scopeExit": "J01–12, all applicable safety/DB/security/UX/content tests and PB on both platforms"
+    },
+    {
+      "id": "WP16",
+      "name": "Protected personal pilot readiness",
+      "dependsOn": "WP15, separate owner approval",
+      "scopeExit": "applicable safety/privacy/durability/content review complete, independent security/professional reviewer, no open high/critical exploitable"
+    },
+    {
+      "id": "WP17",
+      "name": "Signed RC and personal release",
+      "dependsOn": "WP15/16, explicit signing/release permission",
+      "scopeExit": "G01–10, actual device matrix, provenance/SBOM/rights/renewal, exact digest, owner promotion"
+    },
+    {
+      "id": "WP18",
+      "name": "Maintenance and sunset",
+      "dependsOn": "WP17",
+      "scopeExit": "manual authentic update, migration/regression, incident, renewal, data access"
+    }
+  ],
+  "optionalScope": [
+    {
+      "id": "F18a",
+      "decision": "Include",
+      "boundary": "Observed personal records from comparable effective actuals; no max test/1RM"
+    },
+    {
+      "id": "F18b",
+      "decision": "Include",
+      "boundary": "Optional manual body mass tracking, no compulsory input or auto progression"
+    },
+    {
+      "id": "F19",
+      "decision": "Include",
+      "boundary": "Optional manual vertical jump trend, same reviewed type/method/context; no forced test"
+    },
+    {
+      "id": "F20a",
+      "decision": "Include",
+      "boundary": "Controlled future program editor with reviewed catalog, explicit L2 and fresh validation"
+    },
+    {
+      "id": "F20b",
+      "decision": "Include",
+      "boundary": "Muscle priorities within approved policy, dose, recovery and equipment constraints"
+    },
+    {
+      "id": "F21a",
+      "decision": "Include",
+      "boundary": "Foreground timer sound and vibration opt-in, best-effort, visual timer remains"
+    },
+    {
+      "id": "F23a",
+      "decision": "Include",
+      "boundary": "Optional structured skip reason and tempo/ROM details; required context remains Must"
+    },
+    {
+      "id": "F23b",
+      "decision": "Include",
+      "boundary": "Comparable advanced period reports; core metrics retained"
+    },
+    {
+      "id": "F18c",
+      "decision": "Defer",
+      "boundary": "Additional body measurements; no new photos/body composition scope approved"
+    },
+    {
+      "id": "F21b",
+      "decision": "Defer",
+      "boundary": "OS/background workout and sport reminders; core in-app schedule/backup reminder retained"
+    },
+    {
+      "id": "F22",
+      "decision": "Defer",
+      "boundary": "CSV export; encrypted portable backup and restore retained"
+    },
+    {
+      "id": "F23c",
+      "decision": "Defer",
+      "boundary": "Anatomical heatmap; core muscle roles and coverage remain available"
+    }
+  ]
+}

@@ -66,3 +66,6 @@ UX01 research/benchmarking: separately approved read-only public pattern review,
 
 
 2026-12-02: [Provisional design sign-off](../ux/UX08_OWNER_APPROVAL_AND_DESIGN_SIGNOFF.md) recorded; UX08 owner-review pending statement superseded. Development entry planning authorized, not implementation entry or independent validation.
+
+
+2026-12-02: [Master UI/UX specification](../ux/MASTER_UI_UX_SPECIFICATION.md) and [development entry planning](../planning/DEVELOPMENT_ENTRY_PLAN.md) consolidate owner-approved provisional design. Original UX contracts and gate requirements unchanged. Planning review pending; independent validation and technical implementation entry remain blocked.

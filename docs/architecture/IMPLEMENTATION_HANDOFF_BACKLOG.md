@@ -27,3 +27,6 @@ For every implementation change: linked ARQ/product/rule/ADR and oracle; exact a
 Feature complete: all applicable Must or enabled Should oracles pass on appropriate platforms; no silent fallback or scope removal; known optional deferrals documented; review independent where required. Protected pilot requires actual mandatory data/security/safety/content readiness. Stable release requires G01–10, no unresolved critical/high exploitable or safety risk, physical parity, actual signed digest and owner promotion. Design DoD separate: documented review, structural checks, no code or test execution, open technical gates explicit. 
 
 Readiness planning only: WP00 design approval recorded, WP01 capability/source review awaits explicit authorization; WP02–18 not started. No implementation permission.
+
+
+2026-12-02: [Development backlog overlay](../planning/DEVELOPMENT_IMPLEMENTATION_BACKLOG.md) maps WP00–18 to [proposed vertical slices](../planning/DEVELOPMENT_VERTICAL_SLICES.md). WP03 provisional design approved; WP00 design direction approved but technical review open; WP01 deferred/partial, WP02+ executable work blocked. Original prerequisites authoritative; no new implementation permission or freeze.
