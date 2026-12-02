@@ -127,6 +127,7 @@ class _SampleMetricsPreviewState extends State<SampleMetricsPreview> {
   @override
   Widget build(BuildContext context) {
     final rows = slotEvidence(widget.history.sessions, _slot);
+    final deltas = adjacentRepDeltas(rows);
     final complete = rows.where((r) => r.coverage == ObservationCoverage.complete).length;
     return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
       const PreviewNotice(title: 'Analytics deskriptif contoh', message: 'Aritmetika eksak per slot, bukan volume resistance yang direview, PR atau keputusan progres.'),
@@ -144,6 +145,11 @@ class _SampleMetricsPreviewState extends State<SampleMetricsPreview> {
               Text('${fieldLabel(e.key)}: ${e.value ?? 'Belum diketahui'}'),
           Text('Aritmetika eksternal: ${externalGramReps(row.actual)?.toString() ?? 'Tidak tersedia'} gram-reps'),
         ])),
+      LabSectionList(title:'Perbandingan dua sesi terakhir · slot dan massa fixture sama',rows:[
+        if(deltas.isEmpty) const Text('Tidak tersedia: perlu dua observasi bersebelahan lengkap dengan massa sama. Gap tidak diabaikan.'),
+        for(final d in deltas) Text('${fieldLabel(d.field)}: ${d.before} → ${d.after} · delta ${d.delta}'),
+        const Text('Deskriptif saja; bukan bukti comparability, PR atau progression.'),
+      ]),
       const Text('Tidak ada agregat lintas mode, estimasi 1RM, PR, atau gap yang diisi dengan nol.'),
     ]);
   }

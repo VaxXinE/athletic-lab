@@ -112,6 +112,14 @@ class PreviewNavigation {
   }
   final readiness = SampleReadiness();
   final sport = SampleSport();
+  bool _sportMutation(bool Function() mutation) {
+    if (!ready || current != 'sport-log') return false;
+    if (!mutation()) return false;
+    _planContextRevision++; return true;
+  }
+  bool prepareSportEvent() => _sportMutation(sport.prepare);
+  bool captureSportEvent() => _sportMutation(sport.capture);
+  bool cancelSportEvent() => _sportMutation(sport.cancel);
   bool selectSport(SportScenario scenario) {
     if (!ready || current != 'sport-log') return false;
     sport.select(scenario);

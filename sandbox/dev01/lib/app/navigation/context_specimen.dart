@@ -129,7 +129,9 @@ class ContextSpecimen extends StatelessWidget {
         PreviewNotice(title: 'Tinjauan contoh', message: 'Tidak ada perubahan fase, target atau prioritas yang diterapkan.'),
       ],
       'sport-schedule' => const <Widget>[SportSchedulePreview()],
-      'sport-log' => <Widget>[SportLogPreview(sport: nav.sport, onSelect: (value) => change(() => nav.selectSport(value)))],
+      'sport-log' => <Widget>[SportLogPreview(sport: nav.sport, onSelect: (value) => change(() => nav.selectSport(value)),
+        onPrepare: () => change(nav.prepareSportEvent), onCapture: () => change(nav.captureSportEvent),
+        onCancel: () => change(nav.cancelSportEvent))],
       'measurements' => const <Widget>[
         PreviewNotice(title: 'Pengukuran opsional', message: 'Tidak ada pengukuran atau tes maksimum yang dilakukan.'),
       ],

@@ -1,4 +1,4 @@
-/// One reviewer fixture event. No inferred contact count or match window.
+/// Reviewer fixture events. No inferred contact count or match window.
 enum SportProvenance { observed, estimated, unknown }
 enum SportScenario { unknown, observed, estimated, zeroContacts }
 class SportFact {
@@ -35,9 +35,59 @@ const sportFixtures = <SportScenario, SampleSportEvent>{
     SportFact(0, SportProvenance.observed)),
 };
 
+class SportHistoryEntry {
+  const SportHistoryEntry(this.sequence, this.event);
+  final int sequence;
+  final SampleSportEvent event;
+}
+/// Known-only subtotal; unknown never becomes zero.
+class SportHistoryTotals {
+  SportHistoryTotals(List<SportHistoryEntry> entries)
+      : count = entries.length,
+        observedSeconds = _sum(entries.map((e) => e.event.duration), SportProvenance.observed),
+        estimatedSeconds = _sum(entries.map((e) => e.event.duration), SportProvenance.estimated),
+        unknownDuration = entries.where((e) => e.event.duration.value == null).length,
+        observedContacts = _sum(entries.map((e) => e.event.contacts), SportProvenance.observed),
+        estimatedContacts = _sum(entries.map((e) => e.event.contacts), SportProvenance.estimated),
+        unknownContacts = entries.where((e) => e.event.contacts.value == null).length,
+        auNumerator = _sumKnown(entries.map((e) => e.event.loadNumerator)),
+        auKnown = entries.where((e) => e.event.loadNumerator != null).length;
+  final int count, unknownDuration, unknownContacts, auKnown;
+  final BigInt? observedSeconds, estimatedSeconds, observedContacts, estimatedContacts, auNumerator;
+  static BigInt? _sumKnown(Iterable<BigInt?> values) {
+    BigInt? total;
+    for (final v in values) {
+      if (v != null) total = (total ?? BigInt.zero) + v;
+    }
+    return total;
+  }
+  static BigInt? _sum(Iterable<SportFact> facts, SportProvenance provenance) =>
+    _sumKnown(facts.where((f) => f.provenance == provenance && f.value != null)
+      .map((f) => BigInt.from(f.value!)));
+}
+
 class SampleSport {
   SportScenario _scenario = SportScenario.unknown;
   int _revision = 0;
+  final _entries = <SportHistoryEntry>[];
+  bool _pending = false;
+  List<SportHistoryEntry> get entries => List.unmodifiable(_entries);
+  bool get pending => _pending;
+  SportHistoryTotals get totals => SportHistoryTotals(entries);
+  // Explicitly prepare a distinct fixture occurrence, even for identical facts.
+  bool prepare() {
+    if (_pending) return false;
+    _pending = true; _scenario = SportScenario.unknown; _revision++; return true;
+  }
+  bool capture() {
+    if (!_pending) return false;
+    _entries.add(SportHistoryEntry(_entries.length + 1, event));
+    _pending = false; _revision++; return true;
+  }
+  bool cancel() {
+    if (!_pending) return false;
+    _pending = false; _scenario = SportScenario.unknown; _revision++; return true;
+  }
   SportScenario get scenario => _scenario;
   int get revision => _revision;
   SampleSportEvent get event => sportFixtures[_scenario]!;
@@ -45,5 +95,5 @@ class SampleSport {
     if (_scenario == value) return;
     _scenario = value; _revision++;
   }
-  void clear() { _scenario = SportScenario.unknown; _revision++; }
+  void clear() { _entries.clear(); _pending = false; _scenario = SportScenario.unknown; _revision++; }
 }
