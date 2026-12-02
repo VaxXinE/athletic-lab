@@ -1,5 +1,7 @@
 import '../app_section.dart';
 import 'context_registry.dart';
+import '../../features/workout/application/sample_workout.dart';
+import '../../features/workout/domain/training_values.dart';
 import '../../features/program/domain/sample_program.dart';
 import '../../features/catalog/domain/sample_catalog.dart';
 
@@ -21,6 +23,13 @@ class PreviewNavigation {
   bool _help = false;
   int _step = 0;
   bool _finished = false;
+  final workout = SampleWorkout();
+  bool get canEditSet => ready && current == 'set-entry' && _session == PreviewSession.active && !_hold;
+  bool selectTarget(String id) => ready && current == 'active' && _session == PreviewSession.active && !_hold && workout.select(id);
+  bool editSet(Field field, String value) => canEditSet && workout.edit(field, value);
+  RecordResult recordSet() => canEditSet ? workout.record() : RecordResult.blocked;
+  bool skipSet() => canEditSet && workout.skip();
+  void discardSetDraft() { if (canEditSet) workout.discardDraft(); }
   SampleDay _day = SampleDay.mon;
   SampleDay get day => _day;
   bool selectDay(SampleDay day) {
@@ -70,6 +79,7 @@ class PreviewNavigation {
       if (_session == PreviewSession.active) _session = PreviewSession.paused;
     } else {
       _session = PreviewSession.idle;
+      workout.reset();
       _hold = false;
       _finished = false;
     }
@@ -160,6 +170,7 @@ class PreviewNavigation {
 
   bool startOrResume() {
     if (!ready || current != 'train' || _hold) return false;
+    if (_session == PreviewSession.idle) workout.reset();
     _session = PreviewSession.active;
     _finished = false;
     _dropSessionRoutes();
@@ -183,7 +194,8 @@ class PreviewNavigation {
   }
 
   bool finishFixture() {
-    if (!ready || current != 'session-actions' || _session != PreviewSession.active) return false;
+    if (!ready || current != 'session-actions' || _session != PreviewSession.active || workout.hasDrafts) return false;
+    workout.seal();
     _session = PreviewSession.idle;
     _finished = true;
     _dropSessionRoutes();

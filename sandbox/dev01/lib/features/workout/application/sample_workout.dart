@@ -1,0 +1,84 @@
+import '../domain/training_values.dart';
+
+/// Three explicitly synthetic slot specimens, not a complete prescribed session.
+const sampleTargets = <TrainingTarget>[
+  TrainingTarget('sample-1', 'goblet-squat', ExecutionMode.sharedExternal, '8–12 reps (candidate)'),
+  TrainingTarget('sample-2', 'floor-press', ExecutionMode.bilateralExternal, '8–12 reps (candidate)'),
+  TrainingTarget('sample-3', 'one-arm-row', ExecutionMode.unilateralExternal, '8–12/side (candidate)'),
+];
+String sampleExerciseName(String id) => switch (id) {
+  'goblet-squat' => 'Goblet Squat',
+  'floor-press' => 'DB Floor Press',
+  'one-arm-row' => 'Supported One-Arm DB Row',
+  _ => id,
+};
+String fieldLabel(Field field) => switch (field) {
+  Field.totalGrams => 'Massa total (g)',
+  Field.leftGrams => 'Massa kiri (g)',
+  Field.rightGrams => 'Massa kanan (g)',
+  Field.reps => 'Repetisi',
+  Field.leftReps => 'Repetisi kiri',
+  Field.rightReps => 'Repetisi kanan',
+  Field.seconds => 'Durasi (detik)',
+  Field.millimeters => 'Jarak (mm)',
+};
+
+enum RecordResult { recorded, invalid, empty, terminal, blocked }
+
+class SampleWorkout {
+  final _actuals = <String, SampleActual>{};
+  final _drafts = <String, Map<Field, String>>{};
+  int _selected = 0;
+  bool _sealed = false;
+  TrainingTarget get target => sampleTargets[_selected];
+  Map<String, SampleActual> get actuals => Map.unmodifiable(_actuals);
+  Map<Field, String> get draft => Map.unmodifiable(_drafts[target.id] ?? const <Field, String>{});
+  SampleActual? get actual => _actuals[target.id];
+  bool get sealed => _sealed;
+
+  void reset() {
+    _actuals.clear(); _drafts.clear(); _selected = 0; _sealed = false;
+  }
+  bool select(String id) {
+    final i = sampleTargets.indexWhere((t) => t.id == id);
+    if (_sealed || i < 0) return false;
+    _selected = i;
+    return true;
+  }
+  bool edit(Field field, String value) {
+    if (_sealed || !fieldsByMode[target.mode]!.contains(field) ||
+        actual?.outcome == SetOutcome.complete || actual?.outcome == SetOutcome.skipped ||
+        actual?.fields[field] != null || value.length > 16) return false;
+    (_drafts[target.id] ??= {})[field] = value;
+    return true;
+  }
+  RecordResult record() {
+    final existing = actual;
+    if (_sealed || existing?.outcome == SetOutcome.complete ||
+        existing?.outcome == SetOutcome.skipped) return RecordResult.terminal;
+    final fields = <Field, int?>{...?existing?.fields};
+    var added = false;
+    for (final entry in draft.entries) {
+      if (entry.value.isEmpty || fields[entry.key] != null) continue;
+      final n = parseWhole(entry.value);
+      if (n == null) return RecordResult.invalid;
+      fields[entry.key] = n;
+      added = true;
+    }
+    if (!added) return RecordResult.empty;
+    _actuals[target.id] = SampleActual.record(SetDraft(target, fields));
+    _drafts.remove(target.id);
+    return RecordResult.recorded;
+  }
+  bool skip() {
+    if (_sealed || actual != null || draft.values.any((s) => s.isNotEmpty)) return false;
+    _actuals[target.id] = SampleActual.skip(target);
+    _drafts.remove(target.id);
+    return true;
+  }
+  void discardDraft() {
+    if (!_sealed) _drafts.remove(target.id);
+  }
+  bool get hasDrafts => _drafts.values.any((d) => d.values.any((s) => s.isNotEmpty));
+  void seal() { _sealed = true; _drafts.clear(); }
+}

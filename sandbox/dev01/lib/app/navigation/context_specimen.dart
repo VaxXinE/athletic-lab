@@ -2,6 +2,8 @@ import 'package:flutter/material.dart';
 import '../../core/design/lab_components.dart';
 import '../../core/design/app_tokens.dart';
 import 'context_registry.dart';
+import '../../features/workout/presentation/sample_logging.dart';
+import '../../features/workout/application/sample_workout.dart';
 import '../../features/program/presentation/seed_preview.dart';
 import '../../features/catalog/presentation/catalog_preview.dart';
 import 'preview_navigation.dart';
@@ -68,26 +70,28 @@ class ContextSpecimen extends StatelessWidget {
       'plan-detail' => <Widget>[SeedDetails(day: nav.day)],
       'catalog' => <Widget>[CatalogPreview(onGuide: (id) => change(() => nav.openCatalogGuide(id)))],
       'guide' => <Widget>[CandidateGuide(id: nav.guideId)],
-      'active' => const <Widget>[
-        LabExerciseFocus(name: 'Goblet Squat', mode: 'Shared implement', target: '8–12 reps (contoh)', previous: '5 kg × 12 (contoh)'),
-        LabSessionOverview(items: [
-          LabRosterItem('Warmup', LabRosterState.pending),
-          LabRosterItem('Goblet Squat', LabRosterState.pending),
-          LabRosterItem('Cooldown', LabRosterState.pending),
-        ]),
-      ],
-      'set-entry' => <Widget>[
-        LabSetEntry(fields: const [Text('Beban aktual: belum dicatat'), Text('Repetisi aktual: belum dicatat')],
-          action: const LabAction(label: 'Konfirmasi belum tersedia', onPressed: null,
-            state: LabActionState.unavailable, reason: 'Belum ada workout engine atau receipt.')),
-      ],
+      'active' => <Widget>[ActiveSample(workout: nav.workout, onSelect: (id) => change(() => nav.selectTarget(id)))],
+      'set-entry' => <Widget>[SampleSetEditor(key: ValueKey(nav.workout.target.id),
+        workout: nav.workout, onEdit: nav.editSet, onRecord: () {
+          var result = RecordResult.blocked;
+          change(() => result = nav.recordSet());
+          return result;
+        }, onSkip: () {
+          var result = false;
+          change(() => result = nav.skipSet());
+          return result;
+        }, onDiscard: () => change(nav.discardSetDraft))],
       'rest' => <Widget>[
         LabTimer(remainingSeconds: null, onAdjust: () => change(nav.back), onSkip: () {}),
         const Text('Tidak ada clock atau countdown aktif.'),
       ],
       'session-actions' => <Widget>[
         action('Jeda sesi contoh', nav.pause),
-        action('Akhiri sesi contoh', nav.finishFixture),
+        if (nav.workout.hasDrafts) const PreviewNotice(title: 'Draft belum diputuskan',
+          message: 'Kembali ke slot yang memiliki draft; catat atau buang secara eksplisit.'),
+        LabAction(label: 'Akhiri sesi contoh', onPressed: nav.workout.hasDrafts ? null : () => change(nav.finishFixture),
+          state: nav.workout.hasDrafts ? LabActionState.unavailable : LabActionState.ready,
+          reason: nav.workout.hasDrafts ? 'Draft masih ada.' : null),
         const Text('Tidak menghasilkan workout aktual atau catatan tersimpan.'),
       ],
       'summary' => const <Widget>[
