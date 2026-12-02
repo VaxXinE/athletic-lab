@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import '../../core/design/lab_components.dart';
 import '../../core/design/app_tokens.dart';
 import 'context_registry.dart';
+import '../../features/measurements/presentation/body_mass_preview.dart';
 import '../../features/workout/presentation/session_lifecycle_preview.dart';
 import '../../features/catalog/presentation/equipment_fixture_preview.dart';
 import '../../features/program/presentation/plan_edit_preview.dart';
@@ -132,9 +133,11 @@ class ContextSpecimen extends StatelessWidget {
       'sport-log' => <Widget>[SportLogPreview(sport: nav.sport, onSelect: (value) => change(() => nav.selectSport(value)),
         onPrepare: () => change(nav.prepareSportEvent), onCapture: () => change(nav.captureSportEvent),
         onCancel: () => change(nav.cancelSportEvent))],
-      'measurements' => const <Widget>[
-        PreviewNotice(title: 'Pengukuran opsional', message: 'Tidak ada pengukuran atau tes maksimum yang dilakukan.'),
-      ],
+      'measurements' => <Widget>[BodyMassPreview(mass:nav.bodyMass,
+        onPrepare: () {var ok=false;change(()=>ok=nav.prepareBodyMass());return ok;},
+        onEdit: nav.editBodyMass,
+        onCapture: () {var ok=false;change(()=>ok=nav.captureBodyMass());return ok;},
+        onCancel: () {var ok=false;change(()=>ok=nav.cancelBodyMass());return ok;})],
       'equipment' => <Widget>[const EquipmentPreview(), EquipmentFixturePreview(gear: nav.gear, editable: nav.canEditGear,
         onMass: (fact, value) => change(() => nav.setGearMass(fact, value)),
         onPairs: (value) => change(() => nav.setGearPairs(value)),

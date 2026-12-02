@@ -1,5 +1,6 @@
 import '../app_section.dart';
 import 'context_registry.dart';
+import '../../features/measurements/domain/sample_body_mass.dart';
 import '../../features/workout/domain/sample_session_notes.dart';
 import '../../features/catalog/domain/sample_equipment.dart';
 import '../../features/program/domain/sample_plan_edit.dart';
@@ -32,6 +33,12 @@ class PreviewNavigation {
   bool _help = false;
   int _step = 0;
   bool _finished = false;
+  final bodyMass = SampleBodyMass();
+  bool _massMutation(bool Function() mutation) => ready && current == 'measurements' && mutation();
+  bool prepareBodyMass() => _massMutation(bodyMass.prepare);
+  bool editBodyMass(String value) => _massMutation(() => bodyMass.edit(value));
+  bool captureBodyMass() => _massMutation(bodyMass.capture);
+  bool cancelBodyMass() => _massMutation(bodyMass.cancel);
   final workout = SampleWorkout();
   final sessionNotes = SampleSessionNotes();
   bool reportSessionPart(SessionPart part, PartReport report) {
@@ -228,6 +235,7 @@ class PreviewNavigation {
       sessionNotes.clear();
       _expandedFixture = false;
       history.clear();
+      bodyMass.clear();
       readiness.clear();
       gear.clear();
       sport.clear();
