@@ -1,0 +1,16 @@
+# Unreviewed local trial outputs; never promote to production automatically.
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+coverage/
+android/
+ios/
+web/
+macos/
+linux/
+windows/
+.metadata
+.idea/
+*.iml
+pubspec.lock

@@ -348,3 +348,7 @@ UX01–08 owner-approved provisional design; development planning delivered for 
 
 
 2026-12-02: [DEV01 nonproduction authorization](docs/planning/DEV01_OWNER_AUTHORIZATION.md) approved. Owner-assumed host readiness (unverified); H0–H2 deferred. Isolated sandbox coding only; original production entry and mandatory gates remain blocked.
+
+
+## DEV01 — Nonproduction Flutter foundation
+[Source scaffold and local trial](sandbox/dev01/README.md) · [Delivery and verification](docs/planning/DEV01_DELIVERY_AND_VERIFICATION.md). Five synthetic previews and Graphite & Volt foundation delivered; Flutter tests NOT RUN (SDK unavailable). Original production gates retained.
