@@ -37,3 +37,6 @@ For each approved future run: provider/version/tag/source SHA, exact package and
 Readiness documentation delivered; candidate admission NOT READY. No new SDK tests authored/executed (96 prior declarations pending), no binary, install, resolver, DDL, native code, CI or application changes, no H0–H2 diagnostic. No source-version refresh or full current CVE audit; targeted vendor API cross-check only. EG01/02 NOT PASSED, EG03 NOT READY; both provider HOLD, 20 TF/14 EB/10 DD/6 EC/R17 open, 0/950 product checks, 45 contexts and full existing scope retained. Zero additional expenditure. DEV06.3+ not authorized.
 
 2026-12-02: [Owner approval](DEV06_2A_OWNER_AUTHORIZATION.md) recorded; both providers HOLD. DEV06.2A paper specification only authorized.
+
+
+2026-12-02: [DEV06.2A trial packet](DEV06_2A_FAULT_AND_TRIAL_PACKET.md), independent review and entry evidence pending.
