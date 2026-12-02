@@ -13,9 +13,38 @@ class SampleSession {
 
 class SampleHistory {
   final _sessions = <SampleSession>[];
+  final _corrections = <int, List<SampleSession>>{};
   int _revision = 0;
   int get revision => _revision;
-  List<SampleSession> get sessions => List.unmodifiable(_sessions);
+  List<SampleSession> get originals => List.unmodifiable(_sessions);
+  List<SampleSession> get sessions => List.unmodifiable(
+    _sessions.map((s) => _corrections[s.sequence]?.last ?? s));
+  int revisionFor(int sequence) => _corrections[sequence]?.length ?? 0;
+  SampleSession? find(int sequence) {
+    for (final s in sessions) {
+      if (s.sequence == sequence) return s;
+    }
+    return null;
+  }
+  List<SampleSession> revisionsFor(int sequence) => List.unmodifiable([
+    for (final s in _sessions) if (s.sequence == sequence) s,
+    ...?_corrections[sequence],
+  ]);
+
+  /// Review-only correction to an already known fact. Original session/order
+  /// and target remain unchanged; no adding missing facts or changing mode.
+  bool correct(int sequence, int expectedRevision, String slotId, Field field, int value) {
+    final current = find(sequence);
+    final old = current?.actuals[slotId];
+    if (current == null || old == null || revisionFor(sequence) != expectedRevision ||
+        old.outcome == SetOutcome.skipped || old.fields[field] == null ||
+        value < 0 || value > 9007199254740991 || old.fields[field] == value) return false;
+    final actual = SampleActual.record(SetDraft(old.target, {...old.fields, field: value}));
+    final next = SampleSession(sequence, {...current.actuals, slotId: actual});
+    (_corrections[sequence] ??= []).add(next);
+    _revision++;
+    return true;
+  }
   bool capture(int sequence, SampleWorkout workout) {
     if (!workout.sealed || sequence <= 0 ||
         (_sessions.isNotEmpty && sequence <= _sessions.last.sequence)) return false;
@@ -23,7 +52,7 @@ class SampleHistory {
     _revision++;
     return true;
   }
-  void clear() { _sessions.clear(); _revision++; }
+  void clear() { _sessions.clear(); _corrections.clear(); _revision++; }
 }
 
 enum ObservationCoverage { complete, partial, skipped, missing }

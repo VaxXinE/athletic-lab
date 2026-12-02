@@ -29,6 +29,16 @@ class PreviewNavigation {
   bool _finished = false;
   final workout = SampleWorkout();
   final history = SampleHistory();
+  final _historySelections = <AppSection, int>{};
+  int? get selectedHistory => ready ? _historySelections[_branch] : null;
+  bool openHistoryDetail(int sequence) {
+    if (current != 'history' || history.find(sequence) == null || !open('history-detail')) return false;
+    _historySelections[_branch] = sequence;
+    return true;
+  }
+  bool correctHistory(int sequence, int revision, String slot, Field field, int value) =>
+      ready && current == 'correct-actual' && selectedHistory == sequence &&
+      history.correct(sequence, revision, slot, field, value);
   final readiness = SampleReadiness();
   final sport = SampleSport();
   bool selectSport(SportScenario scenario) {
@@ -90,6 +100,7 @@ class PreviewNavigation {
     _branch = AppSection.home;
     _day = SampleDay.mon;
     _guideIds.clear();
+    _historySelections.clear();
     for (final entry in roots.entries) {
       _stacks[entry.key] = [entry.value];
     }
@@ -172,6 +183,10 @@ class PreviewNavigation {
     // A scoped destination renders only a generic HOLD specimen. No proof or operation.
     if (id == 'summary' && !_finished) return false;
     if (id == 'guide') _guideIds.remove(_branch);
+    if (id == 'history-detail') {
+      _historySelections.remove(_branch);
+      if (history.sessions.isNotEmpty) _historySelections[_branch] = history.sessions.last.sequence;
+    }
     _stacks[_branch]!.add(id);
     return true;
   }

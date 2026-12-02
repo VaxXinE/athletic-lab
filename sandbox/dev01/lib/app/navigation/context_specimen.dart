@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import '../../core/design/lab_components.dart';
 import '../../core/design/app_tokens.dart';
 import 'context_registry.dart';
+import '../../features/intelligence/presentation/history_preview.dart';
 import '../../features/sport/presentation/sport_preview.dart';
 import '../../features/readiness/presentation/readiness_preview.dart';
 import '../../features/intelligence/presentation/assistant_preview.dart';
@@ -99,15 +100,15 @@ class ContextSpecimen extends StatelessWidget {
       ],
       'summary' => <Widget>[SampleSummary(workout: nav.workout)],
       'decision-review' => <Widget>[AssistantPreview(history: nav.history)],
-      'metric-detail' => const <Widget>[
-        LabCountChart(maximum: 15, unit: 'reps', points: [
-          LabChartPoint('A · fixture', 8), LabChartPoint('B · fixture', null),
-        ]),
-      ],
-      'history' || 'history-detail' || 'correct-actual' => const <Widget>[
-        LabStateSurface(state: LabState.empty),
-        Text('Tidak ada riwayat nyata atau revisi yang dapat diubah.'),
-      ],
+      'metric-detail' => <Widget>[SampleMetricsPreview(history: nav.history)],
+      'history' => <Widget>[HistoryPreview(history: nav.history, onOpen: (id) => change(() => nav.openHistoryDetail(id)))],
+      'history-detail' => <Widget>[HistoryDetails(history: nav.history, sequence: nav.selectedHistory)],
+      'correct-actual' => <Widget>[CorrectionPreview(history: nav.history, sequence: nav.selectedHistory,
+        onCorrect: (sequence, revision, slot, field, value) {
+          var ok = false;
+          change(() => ok = nav.correctHistory(sequence, revision, slot, field, value));
+          return ok;
+        })],
       'backup' || 'import' || 'security' || 'data-management' => const <Widget>[
         PreviewNotice(title: 'Proteksi production belum tersedia', tone: NoticeTone.warning,
           message: 'Tidak ada file, penyimpanan, kunci, preview privat atau operasi data nyata.'),
