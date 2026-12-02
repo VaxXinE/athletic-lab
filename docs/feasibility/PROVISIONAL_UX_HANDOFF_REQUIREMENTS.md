@@ -63,3 +63,6 @@ UX01 research/benchmarking: separately approved read-only public pattern review,
 
 
 2026-12-02: [UX08 provisional design exit](../ux/UX08_DEVELOPER_HANDOFF.md) delivered with [audit](../ux/UX08_USABILITY_ACCESSIBILITY_AUDIT.md) and [mock verification](../ux/UX08_PROTOTYPE_QA.md). UX01–08 deliverables available; owner review, independent validation, applicable FZ/PIL/REL gates and separate implementation authorization outstanding.
+
+
+2026-12-02: [Provisional design sign-off](../ux/UX08_OWNER_APPROVAL_AND_DESIGN_SIGNOFF.md) recorded; UX08 owner-review pending statement superseded. Development entry planning authorized, not implementation entry or independent validation.

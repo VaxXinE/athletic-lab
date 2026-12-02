@@ -329,3 +329,6 @@ Graphite & Volt candidate desk design delivered; owner review and UX06 authoriza
 - [Prototype regression evidence](docs/ux/UX08_PROTOTYPE_QA.md)
 - [Developer handoff](docs/ux/UX08_DEVELOPER_HANDOFF.md)
 All eight provisional UX stages delivered; UX08 owner review pending. 43 prototype assertions and 270 context/theme/width visits; not product test evidence. H0–H2 deferred, gates retained, production not authorized.
+
+
+2026-12-02: Owner approved UX08 and the complete provisional UX01–08 design baseline; development entry planning (documentation only) authorized. [Sign-off](docs/ux/UX08_OWNER_APPROVAL_AND_DESIGN_SIGNOFF.md). Production not authorized, H0–H2 deferred, all gates retained.
