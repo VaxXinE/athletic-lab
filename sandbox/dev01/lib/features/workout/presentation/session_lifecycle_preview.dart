@@ -27,6 +27,28 @@ class SessionNotesSummary extends StatelessWidget {
     Text('Cooldown: ${partReportLabel(notes.cooldown)}'),
   ]);
 }
+/// Explicit synthetic finish result; never claims a durable save.
+class FixtureFinishAction extends StatefulWidget {
+  const FixtureFinishAction({super.key,required this.label,required this.hasDrafts,required this.onFinish});
+  final String label;
+  final bool hasDrafts;
+  final bool Function() onFinish;
+  @override
+  State<FixtureFinishAction> createState()=>_FixtureFinishActionState();
+}
+class _FixtureFinishActionState extends State<FixtureFinishAction> {
+  bool _rejected=false;
+  @override
+  Widget build(BuildContext context)=>Column(crossAxisAlignment:CrossAxisAlignment.stretch,children:[
+    LabAction(label:widget.label,onPressed:widget.hasDrafts?null:(){
+      final ok=widget.onFinish();
+      if(mounted)setState(()=>_rejected=!ok);
+    },state:widget.hasDrafts?LabActionState.unavailable:LabActionState.ready,
+      reason:widget.hasDrafts?'Draft masih ada.':null),
+    if(_rejected)const Semantics(liveRegion:true,child:Text('Akhir sesi tidak terkonfirmasi. Sesi dan catatan contoh tidak dihapus. Tinjau konteks sebelum mencoba lagi.')),
+  ]);
+}
+
 class PausedFinishPreview extends StatefulWidget {
   const PausedFinishPreview({super.key,required this.workout,required this.onDiscard,
     required this.onFinish});
@@ -50,10 +72,7 @@ class _PausedFinishPreviewState extends State<PausedFinishPreview>{
           if(widget.onDiscard(t.id)&&mounted)setState((){});
         }),
       if(widget.workout.hasDrafts) const Text('Draft belum diputuskan. Buang setiap draft secara eksplisit atau batalkan tinjauan.'),
-      LabAction(label:'Konfirmasi akhir sesi terjeda',onPressed:widget.workout.hasDrafts?null:(){
-        widget.onFinish();
-      },state:widget.workout.hasDrafts?LabActionState.unavailable:LabActionState.ready,
-        reason:'Draft masih ada.'),
+      FixtureFinishAction(label:'Konfirmasi akhir sesi terjeda',hasDrafts:widget.workout.hasDrafts,onFinish:widget.onFinish),
       LabAction(label:'Batalkan tinjauan akhir sesi',primary:false,onPressed:()=>setState(()=>_review=false)),
     ],
   ]);

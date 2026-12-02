@@ -149,8 +149,18 @@ class PreviewNavigation {
   bool get canEditSet => ready && current == 'set-entry' && _session == PreviewSession.active && !_hold;
   bool selectTarget(String id) => ready && current == 'active' && _session == PreviewSession.active && !_hold && workout.select(id);
   bool editSet(Field field, String value) => canEditSet && workout.edit(field, value);
-  RecordResult recordSet() => canEditSet ? workout.record() : RecordResult.blocked;
-  bool skipSet() => canEditSet && workout.skip();
+  void _actualChanged() { _sessionRevision++; _planContextRevision++; }
+  RecordResult recordSet() {
+    if (!canEditSet) return RecordResult.blocked;
+    final result = workout.record();
+    if (result == RecordResult.recorded) _actualChanged();
+    return result;
+  }
+  bool skipSet() {
+    if (!canEditSet || !workout.skip()) return false;
+    _actualChanged();
+    return true;
+  }
   void discardSetDraft() { if (canEditSet) workout.discardDraft(); }
   int _planContextRevision = 0;
   SamplePlanEdit? _planDraft;
@@ -283,7 +293,7 @@ class PreviewNavigation {
     if (!ready) return false;
     if (current == 'rest' && branch != _branch) rest.interrupt();
     // Scoped specimens never survive switching branches.
-    _dropScoped();
+    if (branch != _branch) _dropScoped();
     _branch = branch;
     return true;
   }
@@ -369,7 +379,16 @@ class PreviewNavigation {
     if (_hold != value) readiness.restrictionChanged();
     if (_hold != value) _planContextRevision++;
     _hold = value;
-    if (value) pause();
+    if (value) {
+      // A readiness screen reached from an active session must remain reviewable.
+      // Drop the session routes, then retain only the legal readiness child of train.
+      final origin = _branch;
+      final wasActive = _session == PreviewSession.active;
+      pause();
+      if (wasActive && origin == AppSection.workout && current == 'train') {
+        _stacks[origin]!.add('readiness');
+      }
+    }
     return true;
   }
 

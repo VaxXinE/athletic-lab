@@ -21,7 +21,8 @@ void main(){
   test('paused finish allowed under hold; drafts must be explicitly discarded',(){
     final n=PreviewNavigation()..openReadyFixture()..select(AppSection.workout)..startOrResume();
     n.open('set-entry');n.editSet(Field.totalGrams,'5000');n.recordSet();n.editSet(Field.reps,'12');
-    n.back();n.open('readiness');n.setHold(true);n.select(AppSection.workout);
+    n.back();n.open('readiness');n.setHold(true);
+    expect(n.current,'readiness');n.back();n.select(AppSection.workout);
     expect(n.session,PreviewSession.paused);expect(n.hold,isTrue);
     expect(n.finishPausedFixture(),isFalse);expect(n.workout.hasDrafts,isTrue);
     expect(n.discardPausedDraft('sample-2'),isFalse);

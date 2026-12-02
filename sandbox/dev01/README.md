@@ -58,3 +58,7 @@ Run the complete suite using an existing cached SDK in the temporary workspace a
 
 ## DEV06.1 storage port specimen
 Pure Dart query/command interfaces under lib/features/workout/application/ports. Test-only MemoryFixtureWorkoutStore under test/support, not imported by app. Explicit simulated receipt never durable. Run full suite with existing offline SDK; dedicated test `flutter test --no-pub test/fixture_storage_ports_test.dart`. No actual storage, provider, native proof, app wiring or real data. Current SDK evidence pending.
+
+
+## ISA-01 current regression boundary
+Owner-approved synthetic scope only. Current source includes CP-B1–B7, F18b and ISA reconciliation. Use an existing authorized temporary workspace with exact source from the revision under test, no generated or stale test files, existing cached SDK and package configuration. Run `flutter analyze --no-pub` and `flutter test --no-pub`; stop if configuration/cache is missing. Do not run pub resolution, SDK initialization downloads, native builds, provider code or signing under ISA authority. Record source SHA, SDK version already known/available, analyzer and suite result/count, and redacted failures; do not commit private paths or generated files. Historical DEV01 six-pass evidence is not current evidence. See ISA-01 report.

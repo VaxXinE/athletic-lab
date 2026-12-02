@@ -99,9 +99,9 @@ class ContextSpecimen extends StatelessWidget {
         action('Jeda sesi contoh', nav.pause),
         if (nav.workout.hasDrafts) const PreviewNotice(title: 'Draft belum diputuskan',
           message: 'Kembali ke slot yang memiliki draft; catat atau buang secara eksplisit.'),
-        LabAction(label: 'Akhiri sesi contoh', onPressed: nav.workout.hasDrafts ? null : () => change(nav.finishFixture),
-          state: nav.workout.hasDrafts ? LabActionState.unavailable : LabActionState.ready,
-          reason: nav.workout.hasDrafts ? 'Draft masih ada.' : null),
+        FixtureFinishAction(label:'Akhiri sesi contoh', hasDrafts:nav.workout.hasDrafts, onFinish: () {
+          var ok=false;change(()=>ok=nav.finishFixture());return ok;
+        }),
         const Text('Tidak menghasilkan workout aktual atau catatan tersimpan.'),
       ],
       'summary' => <Widget>[SampleSummary(workout: nav.workout), SessionNotesSummary(notes: nav.sessionNotes.value)],
