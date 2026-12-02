@@ -1,0 +1,2212 @@
+{
+  "status": "static provisional design specification; no application code",
+  "baseline": "02604267a56fcdbbe6b8be45c7253a9abf807702",
+  "referenceFrame": {
+    "width": 390,
+    "height": 844
+  },
+  "themes": [
+    "dark",
+    "light"
+  ],
+  "contexts": [
+    {
+      "id": "boot",
+      "eyebrow": "SAFE ROOT",
+      "title": "Pemeriksaan awal",
+      "primary": "",
+      "secondary": "Bantuan aman",
+      "tab": "",
+      "blocks": [
+        [
+          "p",
+          "AL",
+          "Pemeriksaan lokal"
+        ],
+        [
+          "n",
+          "info",
+          "Memeriksa penyimpanan",
+          "Belum ada informasi pribadi ditampilkan."
+        ],
+        [
+          "r",
+          "Status keamanan",
+          "Menunggu hasil pemeriksaan"
+        ]
+      ]
+    },
+    {
+      "id": "locked",
+      "eyebrow": "SAFE ROOT",
+      "title": "Aplikasi terkunci",
+      "primary": "Buka kunci",
+      "secondary": "Bantuan aman",
+      "tab": "",
+      "blocks": [
+        [
+          "p",
+          "LOCK",
+          "Akses privat dilindungi"
+        ],
+        [
+          "n",
+          "info",
+          "Autentikasi native",
+          "Gunakan prompt resmi sistem operasi."
+        ],
+        [
+          "r",
+          "Bantuan aman",
+          "Tanpa membuka data"
+        ]
+      ]
+    },
+    {
+      "id": "recovery",
+      "eyebrow": "SAFE ROOT",
+      "title": "Pemulihan",
+      "primary": "",
+      "secondary": "Bantuan aman",
+      "tab": "",
+      "blocks": [
+        [
+          "p",
+          "!",
+          "Data belum dapat dibuka"
+        ],
+        [
+          "n",
+          "warning",
+          "Penyimpanan perlu diperiksa",
+          "Data lama tidak dianggap instalasi kosong."
+        ],
+        [
+          "r",
+          "Opsi pemulihan",
+          "Belum eligible tanpa verifikasi"
+        ]
+      ]
+    },
+    {
+      "id": "maintenance",
+      "eyebrow": "SAFE ROOT",
+      "title": "Operasi data",
+      "primary": "",
+      "secondary": "Bantuan aman",
+      "tab": "",
+      "blocks": [
+        [
+          "p",
+          "…",
+          "Operasi sedang berlangsung"
+        ],
+        [
+          "n",
+          "info",
+          "Menunggu hasil operasi",
+          "Belum dapat dinyatakan selesai."
+        ],
+        [
+          "r",
+          "Pembatalan",
+          "Hanya sebelum batas commit yang aman"
+        ]
+      ]
+    },
+    {
+      "id": "public-help",
+      "eyebrow": "SAFE ROOT",
+      "title": "Bantuan aman",
+      "primary": "",
+      "secondary": "Kembali",
+      "tab": "",
+      "blocks": [
+        [
+          "r",
+          "Akses aplikasi",
+          "Panduan umum saat terkunci"
+        ],
+        [
+          "r",
+          "Pemulihan data",
+          "Informasi umum tanpa data pribadi"
+        ],
+        [
+          "r",
+          "Keselamatan latihan",
+          "Hentikan aktivitas jika tidak aman"
+        ],
+        [
+          "n",
+          "info",
+          "Bantuan offline",
+          "Tidak perlu mengirim diagnostik pribadi."
+        ]
+      ]
+    },
+    {
+      "id": "setup-profile",
+      "eyebrow": "LANGKAH 1 / 3",
+      "title": "Profil awal",
+      "primary": "Lanjut",
+      "secondary": "Kembali",
+      "tab": "",
+      "blocks": [
+        [
+          "h",
+          "PROFIL LOKAL",
+          "Mulai dengan konteks",
+          "Fakta opsional dapat dilewati."
+        ],
+        [
+          "s",
+          "Tujuan latihan",
+          "Belum dipilih",
+          "Tinjau tujuan"
+        ],
+        [
+          "f",
+          "Batasan latihan",
+          "Belum diketahui",
+          ""
+        ],
+        [
+          "f",
+          "Fakta opsional",
+          "Lewati jika perlu",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "setup-gear",
+      "eyebrow": "LANGKAH 2 / 3",
+      "title": "Peralatan awal",
+      "primary": "Lanjut",
+      "secondary": "Kembali",
+      "tab": "",
+      "blocks": [
+        [
+          "r",
+          "Dumbbell",
+          "Contoh alat · belum dikonfirmasi"
+        ],
+        [
+          "f",
+          "Jumlah",
+          "—",
+          "unit"
+        ],
+        [
+          "f",
+          "Massa termasuk hardware",
+          "—",
+          "kg"
+        ],
+        [
+          "f",
+          "Rating / kompatibilitas",
+          "Belum diketahui",
+          ""
+        ],
+        [
+          "n",
+          "warning",
+          "Peralatan perlu ditinjau",
+          "Jangan menebak kapasitas alat."
+        ]
+      ]
+    },
+    {
+      "id": "setup-plan",
+      "eyebrow": "LANGKAH 3 / 3",
+      "title": "Tinjau program",
+      "primary": "Konfirmasi program",
+      "secondary": "Kembali",
+      "tab": "",
+      "blocks": [
+        [
+          "h",
+          "PROGRAM AWAL",
+          "Pratinjau",
+          "Belum diresepkan jika fakta kurang."
+        ],
+        [
+          "r",
+          "Tujuan & alat",
+          "Tinjau fakta yang dikonfirmasi"
+        ],
+        [
+          "r",
+          "Fase & sesi",
+          "Target belum diterapkan"
+        ],
+        [
+          "n",
+          "info",
+          "Konfirmasi eksplisit",
+          "Tidak otomatis memulai latihan."
+        ]
+      ]
+    },
+    {
+      "id": "home",
+      "eyebrow": "ATHLETIC LAB",
+      "title": "Hari ini",
+      "primary": "Mulai latihan",
+      "secondary": "",
+      "tab": "Beranda",
+      "blocks": [
+        [
+          "n",
+          "info",
+          "Kesiapan sudah ditinjau",
+          "Contoh eligible; cek ulang saat mulai."
+        ],
+        [
+          "h",
+          "MINGGU 1 / ADAPTATION",
+          "Full Body A",
+          "6 gerakan · sesi terencana"
+        ],
+        [
+          "d",
+          "FASE",
+          "Adaptation",
+          "STATUS",
+          "Terencana"
+        ],
+        [
+          "r",
+          "Program minggu ini",
+          "Jadwal dan fase"
+        ],
+        [
+          "r",
+          "Rekomendasi",
+          "Tinjau usulan bila tersedia"
+        ],
+        [
+          "r",
+          "Voli / Cadangan",
+          "Status dan akses cepat"
+        ]
+      ]
+    },
+    {
+      "id": "readiness",
+      "eyebrow": "PERSIAPAN LATIHAN",
+      "title": "Kesiapan & batasan",
+      "primary": "Simpan fakta",
+      "secondary": "Hentikan aktivitas",
+      "tab": "",
+      "blocks": [
+        [
+          "n",
+          "info",
+          "Kondisi terkini",
+          "Pilih fakta, bukan tebakan."
+        ],
+        [
+          "s",
+          "Kesiapan",
+          "Belum diketahui",
+          "Tinjau kondisi"
+        ],
+        [
+          "f",
+          "Batasan / keluhan",
+          "Belum diisi",
+          ""
+        ],
+        [
+          "n",
+          "warning",
+          "Jika kondisi tidak aman",
+          "Hentikan aktivitas segera."
+        ]
+      ]
+    },
+    {
+      "id": "program",
+      "eyebrow": "MINGGU 1 / ADAPTATION",
+      "title": "Program",
+      "primary": "Rincian sesi",
+      "secondary": "",
+      "tab": "Program",
+      "blocks": [
+        [
+          "h",
+          "SIKLUS AKTIF",
+          "Adaptation",
+          "Fase tidak berubah otomatis."
+        ],
+        [
+          "s",
+          "Minggu",
+          "Minggu 1",
+          "Tinjau fase"
+        ],
+        [
+          "r",
+          "Senin · Full Body A",
+          "Wajib · terencana"
+        ],
+        [
+          "r",
+          "Rabu · Mobility",
+          "Opsional · terencana"
+        ],
+        [
+          "r",
+          "Jumat · Full Body B",
+          "Wajib · terencana"
+        ],
+        [
+          "r",
+          "Pustaka latihan",
+          "Cari panduan gerakan"
+        ],
+        [
+          "r",
+          "Jadwal voli",
+          "Aktivitas & pemulihan"
+        ]
+      ]
+    },
+    {
+      "id": "plan-detail",
+      "eyebrow": "PROGRAM / FULL BODY A",
+      "title": "Rincian sesi",
+      "primary": "Tinjau penyesuaian",
+      "secondary": "Kembali",
+      "tab": "",
+      "blocks": [
+        [
+          "h",
+          "TARGET DISETUJUI",
+          "Full Body A",
+          "Minggu 1 · contoh sintetis"
+        ],
+        [
+          "r",
+          "Goblet Squat",
+          "3 × 8–12 reps · panduan"
+        ],
+        [
+          "r",
+          "Floor Press",
+          "3 × 8–12 reps · panduan"
+        ],
+        [
+          "r",
+          "One-Arm Row",
+          "3 × 8–12 / sisi · panduan"
+        ],
+        [
+          "n",
+          "info",
+          "Peralatan & batasan",
+          "Tinjau kesiapan sebelum memulai."
+        ]
+      ]
+    },
+    {
+      "id": "cycle-review",
+      "eyebrow": "PROGRAM / EVALUASI",
+      "title": "Tinjauan fase",
+      "primary": "Tinjau rekomendasi",
+      "secondary": "Kembali",
+      "tab": "",
+      "blocks": [
+        [
+          "h",
+          "FASE SAAT INI",
+          "Adaptation",
+          "Tidak otomatis naik fase."
+        ],
+        [
+          "d",
+          "DATA TERSEDIA",
+          "2 sesi",
+          "STATUS",
+          "Tinjau"
+        ],
+        [
+          "r",
+          "Bukti latihan",
+          "Cakupan dan konteks sebanding"
+        ],
+        [
+          "n",
+          "info",
+          "Pertahankan / ulang / deload",
+          "Keputusan memerlukan bukti yang sesuai."
+        ]
+      ]
+    },
+    {
+      "id": "plan-edit",
+      "eyebrow": "PERUBAHAN MASA DEPAN",
+      "title": "Sesuaikan program",
+      "primary": "Tinjau perubahan",
+      "secondary": "Batal",
+      "tab": "",
+      "blocks": [
+        [
+          "r",
+          "Sesi terencana",
+          "Full Body A · contoh"
+        ],
+        [
+          "s",
+          "Jenis perubahan",
+          "Jadwal",
+          "Substitusi"
+        ],
+        [
+          "f",
+          "Usulan jadwal",
+          "Belum dipilih",
+          ""
+        ],
+        [
+          "f",
+          "Alasan / cakupan",
+          "Belum diisi",
+          ""
+        ],
+        [
+          "n",
+          "info",
+          "Belum diterapkan",
+          "Tinjau delta dan persetujuan L2."
+        ]
+      ]
+    },
+    {
+      "id": "catalog",
+      "eyebrow": "PANDUAN OFFLINE",
+      "title": "Pustaka latihan",
+      "primary": "Buka panduan",
+      "secondary": "Reset filter",
+      "tab": "",
+      "blocks": [
+        [
+          "f",
+          "Cari gerakan",
+          "Squat",
+          ""
+        ],
+        [
+          "s",
+          "Filter",
+          "Semua mode",
+          "Peralatan"
+        ],
+        [
+          "r",
+          "Goblet Squat",
+          "Shared implement · panduan"
+        ],
+        [
+          "r",
+          "Bodyweight Squat",
+          "Bodyweight · panduan"
+        ],
+        [
+          "r",
+          "Split Squat",
+          "Unilateral · panduan"
+        ],
+        [
+          "n",
+          "info",
+          "Status konten",
+          "Contoh; review teknik masih diperlukan."
+        ]
+      ]
+    },
+    {
+      "id": "guide",
+      "eyebrow": "GOBLET SQUAT",
+      "title": "Panduan gerakan",
+      "primary": "Kembali ke latihan",
+      "secondary": "",
+      "tab": "",
+      "blocks": [
+        [
+          "p",
+          "01",
+          "Placeholder ilustrasi teknik"
+        ],
+        [
+          "r",
+          "Varian & konteks",
+          "Shared implement · versi contoh"
+        ],
+        [
+          "r",
+          "Langkah & cue",
+          "Konten teknik menunggu review"
+        ],
+        [
+          "n",
+          "warning",
+          "Konten belum disahkan",
+          "Tidak ada klaim aman dari mockup."
+        ]
+      ]
+    },
+    {
+      "id": "sport-schedule",
+      "eyebrow": "PROGRAM / PEMULIHAN",
+      "title": "Jadwal voli",
+      "primary": "Catat aktivitas",
+      "secondary": "Tinjau kesiapan",
+      "tab": "",
+      "blocks": [
+        [
+          "h",
+          "AGENDA",
+          "Voli",
+          "Jadwal dan konflik latihan"
+        ],
+        [
+          "r",
+          "Latihan voli",
+          "Sabtu · waktu belum diketahui"
+        ],
+        [
+          "r",
+          "Pertandingan",
+          "Belum ada jadwal terkonfirmasi"
+        ],
+        [
+          "n",
+          "warning",
+          "Konteks belum lengkap",
+          "Jangan asumsikan pemulihan atau clearance."
+        ]
+      ]
+    },
+    {
+      "id": "sport-log",
+      "eyebrow": "OBSERVASI AKTUAL",
+      "title": "Catat aktivitas voli",
+      "primary": "Simpan catatan",
+      "secondary": "Batal",
+      "tab": "",
+      "blocks": [
+        [
+          "s",
+          "Jenis",
+          "Latihan",
+          "Pertandingan"
+        ],
+        [
+          "f",
+          "Peran",
+          "Belum diisi",
+          ""
+        ],
+        [
+          "f",
+          "Durasi",
+          "—",
+          "menit"
+        ],
+        [
+          "f",
+          "RPE / fatigue",
+          "Belum diketahui",
+          ""
+        ],
+        [
+          "s",
+          "Paparan / kontak",
+          "Unknown",
+          "Observed / estimated"
+        ]
+      ]
+    },
+    {
+      "id": "train",
+      "eyebrow": "ATHLETIC LAB",
+      "title": "Sesi latihan",
+      "primary": "Lanjutkan sesi",
+      "secondary": "",
+      "tab": "Latihan",
+      "blocks": [
+        [
+          "h",
+          "SESI AKTIF",
+          "Full Body A",
+          "Contoh sesi terjeda"
+        ],
+        [
+          "n",
+          "info",
+          "Lanjut setelah revalidasi",
+          "Tidak memulai sesi kedua."
+        ],
+        [
+          "r",
+          "Goblet Squat",
+          "Set 1 dari 3 · tersimpan"
+        ],
+        [
+          "r",
+          "Floor Press",
+          "Set belum dimulai"
+        ],
+        [
+          "r",
+          "Daftar sesi",
+          "Warmup · work · cooldown"
+        ]
+      ]
+    },
+    {
+      "id": "active",
+      "eyebrow": "LATIHAN AKTIF · 2 / 6",
+      "title": "Full Body A",
+      "primary": "Konfirmasi set",
+      "secondary": "Hentikan aktivitas",
+      "tab": "",
+      "blocks": [
+        [
+          "h",
+          "GOBLET SQUAT",
+          "Set 2 / 3",
+          "Shared implement · beban total"
+        ],
+        [
+          "d",
+          "TARGET",
+          "8–12 reps",
+          "PREVIOUS",
+          "5 kg × 12"
+        ],
+        [
+          "d",
+          "BEBAN AKTUAL",
+          "— kg",
+          "REPETISI",
+          "—"
+        ],
+        [
+          "n",
+          "info",
+          "Draft belum tersimpan",
+          "Konfirmasi set untuk mencatat aktual."
+        ],
+        [
+          "r",
+          "Daftar sesi · Panduan",
+          "Timer tersedia setelah konfirmasi"
+        ]
+      ]
+    },
+    {
+      "id": "set-entry",
+      "eyebrow": "GOBLET SQUAT · SET 2 / 3",
+      "title": "Catat set",
+      "primary": "Konfirmasi set",
+      "secondary": "Hentikan aktivitas",
+      "tab": "",
+      "blocks": [
+        [
+          "d",
+          "TARGET",
+          "8–12 reps",
+          "PREVIOUS",
+          "5 kg × 12"
+        ],
+        [
+          "f",
+          "Beban aktual total",
+          "—",
+          "kg"
+        ],
+        [
+          "f",
+          "Repetisi aktual",
+          "—",
+          "reps"
+        ],
+        [
+          "s",
+          "Status aktual",
+          "Draft",
+          "Partial / unknown"
+        ],
+        [
+          "n",
+          "info",
+          "Belum tersimpan",
+          "Tunggu konfirmasi penyimpanan."
+        ]
+      ]
+    },
+    {
+      "id": "rest",
+      "eyebrow": "FULL BODY A",
+      "title": "Istirahat",
+      "primary": "Lewati istirahat",
+      "secondary": "Hentikan aktivitas",
+      "tab": "",
+      "blocks": [
+        [
+          "t",
+          "01:30",
+          "Timer contoh · waktu tersisa"
+        ],
+        [
+          "d",
+          "SET SEBELUMNYA",
+          "Tersimpan",
+          "BERIKUTNYA",
+          "Set 3"
+        ],
+        [
+          "r",
+          "Sesuaikan waktu",
+          "Cue suara / haptic opsional"
+        ],
+        [
+          "n",
+          "info",
+          "Timer visual",
+          "Jika clock tidak pasti, tinjau ulang."
+        ]
+      ]
+    },
+    {
+      "id": "session-actions",
+      "eyebrow": "FULL BODY A",
+      "title": "Opsi sesi",
+      "primary": "Hentikan aktivitas",
+      "secondary": "Kembali",
+      "tab": "",
+      "blocks": [
+        [
+          "r",
+          "Jeda sesi",
+          "Lanjutkan setelah revalidasi"
+        ],
+        [
+          "r",
+          "Lewati / kurangi",
+          "Catat hasil sebagian jika tersedia"
+        ],
+        [
+          "r",
+          "Substitusi / tambahan",
+          "Hanya jika eligible"
+        ],
+        [
+          "r",
+          "Selesaikan sebagian",
+          "Tidak memaksa semua set"
+        ],
+        [
+          "n",
+          "danger",
+          "Stop sekarang",
+          "Tidak bergantung pada keberhasilan simpan."
+        ]
+      ]
+    },
+    {
+      "id": "summary",
+      "eyebrow": "FULL BODY A / CONTOH",
+      "title": "Ringkasan sesi",
+      "primary": "Tinjau rekomendasi",
+      "secondary": "Riwayat",
+      "tab": "",
+      "blocks": [
+        [
+          "h",
+          "HASIL TERSIMPAN",
+          "Sesi sebagian",
+          "Tidak semua set selesai."
+        ],
+        [
+          "d",
+          "SET TERSIMPAN",
+          "9",
+          "DILEWATI",
+          "2"
+        ],
+        [
+          "r",
+          "Goblet Squat",
+          "5 kg × 12 · contoh actual"
+        ],
+        [
+          "r",
+          "Floor Press",
+          "Partial · cakupan tercatat"
+        ],
+        [
+          "n",
+          "info",
+          "Tinjau rekomendasi",
+          "Perubahan signifikan tidak otomatis."
+        ]
+      ]
+    },
+    {
+      "id": "decision-review",
+      "eyebrow": "L2 / BELUM DITERAPKAN",
+      "title": "Tinjau rekomendasi",
+      "primary": "Setujui perubahan",
+      "secondary": "Tolak · Tunda",
+      "tab": "",
+      "blocks": [
+        [
+          "n",
+          "info",
+          "Usulan perubahan",
+          "Contoh sintetis, bukan resep latihan."
+        ],
+        [
+          "d",
+          "SAAT INI",
+          "5 kg",
+          "USULAN",
+          "6 kg"
+        ],
+        [
+          "r",
+          "Alasan & bukti",
+          "Tinjau konteks yang sebanding"
+        ],
+        [
+          "r",
+          "Cakupan perubahan",
+          "Sesi mendatang · perlu revalidasi"
+        ],
+        [
+          "n",
+          "warning",
+          "Persetujuan ≠ penerapan",
+          "Jika konteks berubah, tinjau kembali."
+        ]
+      ]
+    },
+    {
+      "id": "progress",
+      "eyebrow": "ATHLETIC LAB",
+      "title": "Progres",
+      "primary": "Rincian metrik",
+      "secondary": "",
+      "tab": "Progres",
+      "blocks": [
+        [
+          "s",
+          "Periode",
+          "4 minggu",
+          "Mode / sisi"
+        ],
+        [
+          "h",
+          "GOBLET SQUAT",
+          "12 reps",
+          "Observed · contoh sintetis"
+        ],
+        [
+          "c",
+          "Repetisi pada beban sama",
+          "Contoh 3 observasi · 5 kg"
+        ],
+        [
+          "r",
+          "Riwayat & personal record",
+          "Data yang sebanding"
+        ],
+        [
+          "r",
+          "Pengukuran opsional",
+          "Massa tubuh / lompatan"
+        ]
+      ]
+    },
+    {
+      "id": "metric-detail",
+      "eyebrow": "GOBLET SQUAT",
+      "title": "Rincian metrik",
+      "primary": "Lihat riwayat",
+      "secondary": "Kembali",
+      "tab": "",
+      "blocks": [
+        [
+          "s",
+          "Perbandingan",
+          "5 kg",
+          "Shared implement"
+        ],
+        [
+          "c",
+          "Repetisi per sesi",
+          "Contoh 8 / 10 / 12 · 3 observasi"
+        ],
+        [
+          "r",
+          "Cakupan",
+          "3 observasi sebanding"
+        ],
+        [
+          "r",
+          "Nilai tepat",
+          "8 · 10 · 12 reps"
+        ],
+        [
+          "n",
+          "info",
+          "Tidak ada estimasi 1RM",
+          "Metrik bukan izin menaikkan target."
+        ]
+      ]
+    },
+    {
+      "id": "history",
+      "eyebrow": "PROGRES",
+      "title": "Riwayat sesi",
+      "primary": "Buka rincian",
+      "secondary": "",
+      "tab": "",
+      "blocks": [
+        [
+          "s",
+          "Periode",
+          "Semua",
+          "Filter mode"
+        ],
+        [
+          "r",
+          "Senin · Full Body A",
+          "Contoh · sebagian tersimpan"
+        ],
+        [
+          "r",
+          "Jumat · Full Body B",
+          "Contoh · selesai"
+        ],
+        [
+          "r",
+          "Rabu · Mobility",
+          "Contoh · selesai"
+        ],
+        [
+          "n",
+          "info",
+          "Riwayat faktual",
+          "Tanggal asal dan revisi dipertahankan."
+        ]
+      ]
+    },
+    {
+      "id": "history-detail",
+      "eyebrow": "FULL BODY A",
+      "title": "Rincian riwayat",
+      "primary": "Koreksi catatan",
+      "secondary": "Panduan",
+      "tab": "",
+      "blocks": [
+        [
+          "h",
+          "GOBLET SQUAT",
+          "5 kg × 12",
+          "Actual efektif · contoh"
+        ],
+        [
+          "d",
+          "TARGET ASLI",
+          "8–12 reps",
+          "REVISI",
+          "1"
+        ],
+        [
+          "r",
+          "Konteks alat & mode",
+          "Shared implement"
+        ],
+        [
+          "r",
+          "Panduan historis",
+          "Versi tepat · read-only"
+        ]
+      ]
+    },
+    {
+      "id": "correct-actual",
+      "eyebrow": "REVISI AKTUAL",
+      "title": "Koreksi catatan",
+      "primary": "Tinjau & simpan",
+      "secondary": "Batal",
+      "tab": "",
+      "blocks": [
+        [
+          "d",
+          "ACTUAL LAMA",
+          "5 kg × 12",
+          "TARGET ASLI",
+          "8–12 reps"
+        ],
+        [
+          "f",
+          "Beban aktual revisi",
+          "—",
+          "kg"
+        ],
+        [
+          "f",
+          "Repetisi revisi",
+          "—",
+          "reps"
+        ],
+        [
+          "n",
+          "info",
+          "Membuat revisi baru",
+          "Metrik dan keputusan ditinjau ulang."
+        ]
+      ]
+    },
+    {
+      "id": "measurements",
+      "eyebrow": "OPSIONAL / MANUAL",
+      "title": "Pengukuran",
+      "primary": "Catat",
+      "secondary": "Lewati",
+      "tab": "",
+      "blocks": [
+        [
+          "n",
+          "info",
+          "Pengukuran tidak wajib",
+          "Latihan tetap tersedia jika dilewati."
+        ],
+        [
+          "f",
+          "Massa tubuh",
+          "—",
+          "kg"
+        ],
+        [
+          "f",
+          "Jenis lompatan",
+          "Belum dipilih",
+          ""
+        ],
+        [
+          "f",
+          "Hasil manual",
+          "—",
+          "cm"
+        ],
+        [
+          "f",
+          "Metode & konteks",
+          "Belum diisi",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "profile",
+      "eyebrow": "ATHLETIC LAB",
+      "title": "Profil",
+      "primary": "",
+      "secondary": "",
+      "tab": "Profil",
+      "blocks": [
+        [
+          "h",
+          "PROFIL LOKAL",
+          "Pengaturan",
+          "Offline · tanpa akun online"
+        ],
+        [
+          "r",
+          "Peralatan",
+          "Inventaris & rating"
+        ],
+        [
+          "r",
+          "Tujuan & prioritas",
+          "Tinjau perubahan program"
+        ],
+        [
+          "r",
+          "Preferensi",
+          "Tema · unit · aksesibilitas"
+        ],
+        [
+          "r",
+          "Cadangan & pemulihan",
+          "Status backup lokal"
+        ],
+        [
+          "r",
+          "Keamanan & kelola data",
+          "Lock · hapus · reset"
+        ],
+        [
+          "r",
+          "Bantuan & privasi",
+          "Panduan & kredit"
+        ]
+      ]
+    },
+    {
+      "id": "equipment",
+      "eyebrow": "PROFIL LOKAL",
+      "title": "Peralatan",
+      "primary": "Tinjau perubahan",
+      "secondary": "Kembali",
+      "tab": "",
+      "blocks": [
+        [
+          "r",
+          "Dumbbell",
+          "Contoh inventaris · belum diverifikasi"
+        ],
+        [
+          "f",
+          "Jumlah",
+          "—",
+          "unit"
+        ],
+        [
+          "f",
+          "Massa termasuk handle/collar",
+          "—",
+          "kg"
+        ],
+        [
+          "f",
+          "Rating / kompatibilitas",
+          "Belum diketahui",
+          ""
+        ],
+        [
+          "n",
+          "warning",
+          "Target perlu ditinjau",
+          "Rating tidak diketahui bukan verified."
+        ]
+      ]
+    },
+    {
+      "id": "goals",
+      "eyebrow": "PROFIL / USULAN",
+      "title": "Tujuan & prioritas",
+      "primary": "Tinjau rekomendasi",
+      "secondary": "Batal",
+      "tab": "",
+      "blocks": [
+        [
+          "r",
+          "Tujuan saat ini",
+          "Kekuatan · contoh"
+        ],
+        [
+          "f",
+          "Tujuan baru",
+          "Belum dipilih",
+          ""
+        ],
+        [
+          "s",
+          "Prioritas opsional",
+          "Belum dipilih",
+          "Tinjau"
+        ],
+        [
+          "n",
+          "info",
+          "Perubahan signifikan",
+          "Perlu persetujuan L2 dan revalidasi."
+        ]
+      ]
+    },
+    {
+      "id": "preferences",
+      "eyebrow": "PENGATURAN LOKAL",
+      "title": "Preferensi",
+      "primary": "Simpan",
+      "secondary": "Kembali",
+      "tab": "",
+      "blocks": [
+        [
+          "s",
+          "Tema",
+          "Sistem",
+          "Dark / Light"
+        ],
+        [
+          "s",
+          "Bahasa",
+          "Indonesia",
+          "Pilihan bahasa"
+        ],
+        [
+          "s",
+          "Unit",
+          "Metrik",
+          "Tinjau"
+        ],
+        [
+          "r",
+          "Ukuran teks",
+          "Ikuti pengaturan aksesibilitas"
+        ],
+        [
+          "r",
+          "Cue timer",
+          "Opsional · foreground"
+        ],
+        [
+          "n",
+          "info",
+          "Timer visual tetap tersedia",
+          "Tidak membutuhkan izin audio."
+        ]
+      ]
+    },
+    {
+      "id": "backup",
+      "eyebrow": "DATA LOKAL",
+      "title": "Cadangan & pemulihan",
+      "primary": "Buat cadangan",
+      "secondary": "Pilih cadangan",
+      "tab": "",
+      "blocks": [
+        [
+          "h",
+          "STATUS BACKUP",
+          "Belum terverifikasi",
+          "Contoh status; bukan data pengguna"
+        ],
+        [
+          "r",
+          "Cakupan snapshot",
+          "Tinjau data yang termasuk"
+        ],
+        [
+          "n",
+          "warning",
+          "File belum terverifikasi",
+          "Pengingat belum direset."
+        ],
+        [
+          "r",
+          "Pilih cadangan",
+          "Pemulihan dari file terenkripsi"
+        ]
+      ]
+    },
+    {
+      "id": "export",
+      "eyebrow": "OPERASI TERLINDUNGI",
+      "title": "Buat cadangan",
+      "primary": "Konfirmasi ekspor",
+      "secondary": "Batal",
+      "tab": "",
+      "blocks": [
+        [
+          "r",
+          "Cakupan snapshot",
+          "Tinjau data yang akan disertakan"
+        ],
+        [
+          "f",
+          "Passphrase",
+          "••••••",
+          "rahasia"
+        ],
+        [
+          "r",
+          "Lokasi file",
+          "Picker sistem operasi"
+        ],
+        [
+          "n",
+          "warning",
+          "Penyedia file eksternal",
+          "Lokasi bisa disinkronkan oleh penyedia."
+        ],
+        [
+          "r",
+          "Autentikasi baru",
+          "Prompt asli OS, bukan UI aplikasi"
+        ]
+      ]
+    },
+    {
+      "id": "import",
+      "eyebrow": "FILE TERENKRIPSI",
+      "title": "Pilih cadangan",
+      "primary": "Pilih file",
+      "secondary": "Batal",
+      "tab": "",
+      "blocks": [
+        [
+          "p",
+          "FILE",
+          "Pilih file dari sistem"
+        ],
+        [
+          "n",
+          "info",
+          "Tidak ada preview privat",
+          "Sebelum pemeriksaan & autentikasi."
+        ],
+        [
+          "r",
+          "Format cadangan",
+          "File terenkripsi yang didukung"
+        ],
+        [
+          "r",
+          "File salah / rusak",
+          "Status generik jika tidak terverifikasi"
+        ]
+      ]
+    },
+    {
+      "id": "restore-preview",
+      "eyebrow": "PREVIEW SETELAH PROOF",
+      "title": "Tinjau pemulihan",
+      "primary": "Lanjut autentikasi",
+      "secondary": "Batal",
+      "tab": "",
+      "blocks": [
+        [
+          "n",
+          "warning",
+          "Mengganti data lokal",
+          "Bukan penggabungan data."
+        ],
+        [
+          "r",
+          "Cakupan cadangan",
+          "Contoh snapshot terverifikasi"
+        ],
+        [
+          "r",
+          "Data yang pernah dihapus",
+          "Dapat muncul kembali dari cadangan"
+        ],
+        [
+          "n",
+          "info",
+          "Autentikasi terpisah",
+          "Preview bukan izin aktivasi."
+        ],
+        [
+          "r",
+          "Sesi dipulihkan",
+          "Dalam keadaan jeda"
+        ]
+      ]
+    },
+    {
+      "id": "security",
+      "eyebrow": "PROFIL / DATA LOKAL",
+      "title": "Keamanan aplikasi",
+      "primary": "Kelola lock",
+      "secondary": "",
+      "tab": "",
+      "blocks": [
+        [
+          "h",
+          "PERLINDUNGAN DATA",
+          "Status lokal",
+          "Contoh; bukan bukti enkripsi."
+        ],
+        [
+          "r",
+          "App lock",
+          "Opsional · pengaturan native"
+        ],
+        [
+          "r",
+          "Tindakan sensitif",
+          "Autentikasi baru wajib"
+        ],
+        [
+          "r",
+          "Perlindungan kunci",
+          "Tinjau prasyarat"
+        ],
+        [
+          "n",
+          "info",
+          "Kunci tidak tersedia",
+          "Masuk pemulihan, bukan reset otomatis."
+        ]
+      ]
+    },
+    {
+      "id": "key-rotation",
+      "eyebrow": "OPERASI TERLINDUNGI",
+      "title": "Perlindungan kunci",
+      "primary": "",
+      "secondary": "Kembali",
+      "tab": "",
+      "blocks": [
+        [
+          "r",
+          "Cakupan perubahan",
+          "Tinjau perlindungan kunci"
+        ],
+        [
+          "r",
+          "Prasyarat pemulihan",
+          "Belum diverifikasi"
+        ],
+        [
+          "n",
+          "warning",
+          "Belum dapat dilanjutkan",
+          "Jangan hapus kunci lama sebelum aman."
+        ],
+        [
+          "r",
+          "Autentikasi baru",
+          "Prompt OS jika prasyarat terpenuhi"
+        ]
+      ]
+    },
+    {
+      "id": "data-management",
+      "eyebrow": "PROFIL / DATA LOKAL",
+      "title": "Kelola data",
+      "primary": "Tinjau penghapusan",
+      "secondary": "Kembali",
+      "tab": "",
+      "blocks": [
+        [
+          "r",
+          "Catatan latihan",
+          "Tinjau cakupan penghapusan"
+        ],
+        [
+          "r",
+          "Pengukuran manual",
+          "Tinjau cakupan penghapusan"
+        ],
+        [
+          "r",
+          "Reset data lokal",
+          "Operasi terpisah"
+        ],
+        [
+          "n",
+          "warning",
+          "Tidak langsung menghapus",
+          "Periksa dampak dan otorisasi dahulu."
+        ]
+      ]
+    },
+    {
+      "id": "deletion-preview",
+      "eyebrow": "OPERASI TERLINDUNGI",
+      "title": "Tinjau penghapusan",
+      "primary": "Konfirmasi penghapusan",
+      "secondary": "Batal",
+      "tab": "",
+      "blocks": [
+        [
+          "n",
+          "danger",
+          "Penghapusan permanen",
+          "Setelah batas commit terlewati."
+        ],
+        [
+          "r",
+          "Cakupan contoh",
+          "Catatan yang dipilih"
+        ],
+        [
+          "r",
+          "Dampak",
+          "Riwayat & metrik terkait berubah"
+        ],
+        [
+          "r",
+          "Autentikasi baru",
+          "Diperlukan sebelum operasi"
+        ],
+        [
+          "n",
+          "info",
+          "Cleanup pending",
+          "Tidak dianggap selesai."
+        ]
+      ]
+    },
+    {
+      "id": "reset-confirm",
+      "eyebrow": "OPERASI TERLINDUNGI",
+      "title": "Reset data lokal",
+      "primary": "Konfirmasi reset",
+      "secondary": "Batal",
+      "tab": "",
+      "blocks": [
+        [
+          "n",
+          "danger",
+          "Reset seluruh data lokal",
+          "Bukan solusi otomatis atas error."
+        ],
+        [
+          "r",
+          "Cakupan",
+          "Data lokal yang diatur kontrak"
+        ],
+        [
+          "r",
+          "Status cadangan",
+          "Belum terverifikasi"
+        ],
+        [
+          "r",
+          "Autentikasi baru",
+          "Diperlukan sebelum reset"
+        ],
+        [
+          "n",
+          "warning",
+          "Setelah commit",
+          "Pembatalan tidak tersedia."
+        ]
+      ]
+    },
+    {
+      "id": "help-credits",
+      "eyebrow": "PROFIL",
+      "title": "Bantuan & privasi",
+      "primary": "",
+      "secondary": "Kembali",
+      "tab": "",
+      "blocks": [
+        [
+          "r",
+          "Panduan penggunaan",
+          "Bantuan lokal"
+        ],
+        [
+          "r",
+          "Aksesibilitas",
+          "Ukuran teks & cue"
+        ],
+        [
+          "r",
+          "Privasi",
+          "Data lokal · ekspor eksplisit"
+        ],
+        [
+          "r",
+          "Kredit konten",
+          "Sumber & status review"
+        ],
+        [
+          "n",
+          "info",
+          "Tidak ada upload diagnostik",
+          "Tidak perlu akun atau koneksi."
+        ]
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "home-held",
+      "eyebrow": "ATHLETIC LAB",
+      "title": "Hari ini",
+      "primary": "Tinjau kesiapan",
+      "secondary": "",
+      "tab": "Beranda",
+      "blocks": [
+        [
+          "n",
+          "danger",
+          "Latihan ditahan",
+          "Kesiapan atau peralatan perlu ditinjau."
+        ],
+        [
+          "h",
+          "SESI TERENCANA",
+          "Full Body A",
+          "Belum eligible"
+        ],
+        [
+          "r",
+          "Kesiapan & batasan",
+          "Perbarui fakta"
+        ],
+        [
+          "r",
+          "Peralatan",
+          "Tinjau rating yang belum diketahui"
+        ]
+      ],
+      "parent": "home"
+    },
+    {
+      "id": "set-uncertain",
+      "eyebrow": "PENYIMPANAN BELUM PASTI",
+      "title": "Catat set",
+      "primary": "Periksa status",
+      "secondary": "Hentikan aktivitas",
+      "tab": "",
+      "blocks": [
+        [
+          "d",
+          "TARGET",
+          "8–12 reps",
+          "DRAFT",
+          "5 kg × 12"
+        ],
+        [
+          "n",
+          "warning",
+          "Status simpan belum pasti",
+          "Periksa hasil sebelum mengulangi."
+        ],
+        [
+          "r",
+          "Rekonsiliasi",
+          "Gunakan intent yang sama"
+        ],
+        [
+          "r",
+          "Set berikutnya",
+          "Belum tersedia"
+        ]
+      ],
+      "parent": "set-entry"
+    },
+    {
+      "id": "set-committed",
+      "eyebrow": "HASIL TERKONFIRMASI",
+      "title": "Catat set",
+      "primary": "Lanjut istirahat",
+      "secondary": "Hentikan aktivitas",
+      "tab": "",
+      "blocks": [
+        [
+          "n",
+          "success",
+          "Set tersimpan",
+          "Receipt terkonfirmasi · contoh"
+        ],
+        [
+          "h",
+          "ACTUAL EFEKTIF",
+          "5 kg × 12",
+          "Set 2 / 3"
+        ],
+        [
+          "r",
+          "Istirahat",
+          "Timer tersedia"
+        ],
+        [
+          "r",
+          "Daftar sesi",
+          "Lihat gerakan lainnya"
+        ]
+      ],
+      "parent": "set-entry"
+    },
+    {
+      "id": "active-paused",
+      "eyebrow": "FULL BODY A",
+      "title": "Latihan terjeda",
+      "primary": "Tinjau & lanjutkan",
+      "secondary": "Hentikan aktivitas",
+      "tab": "",
+      "blocks": [
+        [
+          "n",
+          "info",
+          "Sesi belum selesai",
+          "Revalidasi sebelum lanjut."
+        ],
+        [
+          "r",
+          "Actual terkonfirmasi",
+          "Set 1 tersimpan"
+        ],
+        [
+          "r",
+          "Draft",
+          "Hanya draft durable dapat dipulihkan"
+        ],
+        [
+          "r",
+          "Kesiapan",
+          "Tinjau konteks terkini"
+        ]
+      ],
+      "parent": "active"
+    },
+    {
+      "id": "timer-uncertain",
+      "eyebrow": "WAKTU BELUM PASTI",
+      "title": "Istirahat",
+      "primary": "Tinjau waktu",
+      "secondary": "Hentikan aktivitas",
+      "tab": "",
+      "blocks": [
+        [
+          "t",
+          "—:—",
+          "Clock belum terverifikasi"
+        ],
+        [
+          "n",
+          "warning",
+          "Waktu perlu ditinjau",
+          "Tidak menebak durasi yang berlalu."
+        ],
+        [
+          "r",
+          "Sesuaikan / reset",
+          "Tinjau timer saat ini"
+        ]
+      ],
+      "parent": "rest"
+    },
+    {
+      "id": "decision-stale",
+      "eyebrow": "L2 / KONTEKS BERUBAH",
+      "title": "Tinjau rekomendasi",
+      "primary": "Tinjau ulang",
+      "secondary": "Tunda",
+      "tab": "",
+      "blocks": [
+        [
+          "n",
+          "warning",
+          "Usulan tidak aktual",
+          "Persetujuan sebelumnya tidak berlaku."
+        ],
+        [
+          "r",
+          "Konteks berubah",
+          "Tinjau bukti & batasan terbaru"
+        ],
+        [
+          "r",
+          "Penerapan",
+          "Tidak dilakukan"
+        ]
+      ],
+      "parent": "decision-review"
+    },
+    {
+      "id": "progress-empty",
+      "eyebrow": "ATHLETIC LAB",
+      "title": "Progres",
+      "primary": "Lihat program",
+      "secondary": "",
+      "tab": "Progres",
+      "blocks": [
+        [
+          "n",
+          "info",
+          "Belum ada catatan",
+          "Berbeda dengan data tidak diketahui."
+        ],
+        [
+          "r",
+          "Riwayat",
+          "Belum tersedia"
+        ],
+        [
+          "r",
+          "Pengukuran",
+          "Opsional"
+        ]
+      ],
+      "parent": "progress"
+    },
+    {
+      "id": "progress-recalculating",
+      "eyebrow": "ATHLETIC LAB",
+      "title": "Progres",
+      "primary": "Lihat riwayat",
+      "secondary": "",
+      "tab": "Progres",
+      "blocks": [
+        [
+          "n",
+          "info",
+          "Metrik dihitung ulang",
+          "Catatan efektif telah berubah."
+        ],
+        [
+          "r",
+          "Periode & cakupan",
+          "Menunggu hasil baru"
+        ],
+        [
+          "r",
+          "Metrik sebelumnya",
+          "Tidak digunakan untuk keputusan"
+        ]
+      ],
+      "parent": "progress"
+    },
+    {
+      "id": "backup-unverified",
+      "eyebrow": "HASIL OPERASI",
+      "title": "Cadangan",
+      "primary": "",
+      "secondary": "Kembali",
+      "tab": "",
+      "blocks": [
+        [
+          "n",
+          "warning",
+          "File belum terverifikasi",
+          "File ditulis, readback belum berhasil."
+        ],
+        [
+          "r",
+          "Cakupan snapshot",
+          "Status receipt terpisah"
+        ],
+        [
+          "r",
+          "Pengingat",
+          "Belum direset"
+        ],
+        [
+          "r",
+          "Verifikasi mandiri",
+          "Kontrak intent masih terbuka"
+        ]
+      ],
+      "parent": "backup"
+    },
+    {
+      "id": "restore-failed",
+      "eyebrow": "SAFE ROOT",
+      "title": "Pemulihan",
+      "primary": "",
+      "secondary": "Bantuan aman",
+      "tab": "",
+      "blocks": [
+        [
+          "p",
+          "!",
+          "Pemulihan belum selesai"
+        ],
+        [
+          "n",
+          "warning",
+          "Data tidak dapat diverifikasi",
+          "Pertahankan data lama jika aman."
+        ],
+        [
+          "r",
+          "Bantuan aman",
+          "Tidak ada rincian privat"
+        ]
+      ],
+      "parent": "recovery"
+    },
+    {
+      "id": "cleanup-pending",
+      "eyebrow": "SAFE ROOT",
+      "title": "Operasi data",
+      "primary": "",
+      "secondary": "Bantuan aman",
+      "tab": "",
+      "blocks": [
+        [
+          "p",
+          "…",
+          "Pembersihan berlangsung"
+        ],
+        [
+          "n",
+          "info",
+          "Cleanup pending",
+          "Belum selesai; tidak dapat dibatalkan."
+        ],
+        [
+          "r",
+          "Data sebelumnya",
+          "Tidak ditampilkan"
+        ]
+      ],
+      "parent": "maintenance"
+    },
+    {
+      "id": "unilateral-partial",
+      "eyebrow": "UNILATERAL / CONTOH",
+      "title": "Catat set",
+      "primary": "Konfirmasi partial",
+      "secondary": "Hentikan aktivitas",
+      "tab": "",
+      "blocks": [
+        [
+          "d",
+          "TARGET / SISI",
+          "8–12 reps",
+          "MODE",
+          "Unilateral"
+        ],
+        [
+          "f",
+          "Kiri · aktual",
+          "12",
+          "reps"
+        ],
+        [
+          "f",
+          "Kiri · beban",
+          "5",
+          "kg"
+        ],
+        [
+          "f",
+          "Kanan · aktual",
+          "Belum diketahui",
+          ""
+        ],
+        [
+          "n",
+          "info",
+          "Partial",
+          "Sisi tidak dicatat bukan nol."
+        ]
+      ],
+      "parent": "set-entry"
+    },
+    {
+      "id": "timed-entry",
+      "eyebrow": "TIMED / CONTOH",
+      "title": "Catat set",
+      "primary": "Konfirmasi set",
+      "secondary": "Hentikan aktivitas",
+      "tab": "",
+      "blocks": [
+        [
+          "d",
+          "TARGET",
+          "30 s",
+          "PREVIOUS",
+          "25 s"
+        ],
+        [
+          "f",
+          "Durasi aktual",
+          "—",
+          "s"
+        ],
+        [
+          "f",
+          "Konteks / mode",
+          "Belum dikonfirmasi",
+          ""
+        ],
+        [
+          "n",
+          "info",
+          "Draft",
+          "Tidak mengubah durasi menjadi repetisi."
+        ]
+      ],
+      "parent": "set-entry"
+    },
+    {
+      "id": "bodyweight-entry",
+      "eyebrow": "BODYWEIGHT / CONTOH",
+      "title": "Catat set",
+      "primary": "Konfirmasi set",
+      "secondary": "Hentikan aktivitas",
+      "tab": "",
+      "blocks": [
+        [
+          "d",
+          "TARGET",
+          "8–12 reps",
+          "PREVIOUS",
+          "10 reps"
+        ],
+        [
+          "f",
+          "Aktual",
+          "—",
+          "reps"
+        ],
+        [
+          "f",
+          "Konfigurasi / konteks",
+          "Belum dikonfirmasi",
+          ""
+        ],
+        [
+          "n",
+          "info",
+          "Beban eksternal",
+          "Tidak diisi jika tidak berlaku."
+        ]
+      ],
+      "parent": "set-entry"
+    },
+    {
+      "id": "bilateral-entry",
+      "eyebrow": "BILATERAL / CONTOH",
+      "title": "Catat set",
+      "primary": "Konfirmasi set",
+      "secondary": "Hentikan aktivitas",
+      "tab": "",
+      "blocks": [
+        [
+          "f",
+          "Beban kiri",
+          "—",
+          "kg"
+        ],
+        [
+          "f",
+          "Beban kanan",
+          "—",
+          "kg"
+        ],
+        [
+          "f",
+          "Repetisi bersama",
+          "—",
+          "reps"
+        ],
+        [
+          "n",
+          "info",
+          "Satu hitungan performa",
+          "Tidak menggandakan reps per sisi."
+        ]
+      ],
+      "parent": "set-entry"
+    },
+    {
+      "id": "carry-entry",
+      "eyebrow": "CARRY / CONTOH",
+      "title": "Catat set",
+      "primary": "Konfirmasi set",
+      "secondary": "Hentikan aktivitas",
+      "tab": "",
+      "blocks": [
+        [
+          "f",
+          "Mode terencana",
+          "Jarak",
+          ""
+        ],
+        [
+          "f",
+          "Jarak aktual",
+          "—",
+          "m"
+        ],
+        [
+          "f",
+          "Beban / konfigurasi",
+          "—",
+          "kg"
+        ],
+        [
+          "n",
+          "info",
+          "Konteks tetap terpisah",
+          "Tidak menebak durasi dari jarak."
+        ]
+      ],
+      "parent": "set-entry"
+    },
+    {
+      "id": "jump-entry",
+      "eyebrow": "JUMP / CONTACT / CONTOH",
+      "title": "Catat set",
+      "primary": "Konfirmasi set",
+      "secondary": "Hentikan aktivitas",
+      "tab": "",
+      "blocks": [
+        [
+          "f",
+          "Kontak aktual",
+          "—",
+          "count"
+        ],
+        [
+          "f",
+          "Tujuan / konteks",
+          "Belum dikonfirmasi",
+          ""
+        ],
+        [
+          "n",
+          "warning",
+          "Tidak ada forced jump",
+          "Rehearsal nonairborne bukan kontak."
+        ]
+      ],
+      "parent": "set-entry"
+    },
+    {
+      "id": "warmup-entry",
+      "eyebrow": "WARMUP / MOBILITY",
+      "title": "Catat aktivitas",
+      "primary": "Konfirmasi aktual",
+      "secondary": "Hentikan aktivitas",
+      "tab": "",
+      "blocks": [
+        [
+          "f",
+          "Tujuan",
+          "Warmup",
+          ""
+        ],
+        [
+          "f",
+          "Durasi aktual",
+          "—",
+          "s"
+        ],
+        [
+          "f",
+          "Konteks",
+          "Belum dikonfirmasi",
+          ""
+        ],
+        [
+          "n",
+          "info",
+          "Klasifikasi aktivitas",
+          "Tidak otomatis dihitung sebagai resistance work."
+        ]
+      ],
+      "parent": "set-entry"
+    }
+  ],
+  "checks": {
+    "contextCount": 45,
+    "variantCount": 18,
+    "frameCount": 126,
+    "boardCount": 20,
+    "verticalExtentCheck": "pass, declared extents only",
+    "actualRenderQA": "not performed"
+  }
+}

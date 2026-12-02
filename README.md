@@ -301,3 +301,10 @@ Graphite & Volt candidate desk design delivered; owner review and UX06 authoriza
 
 
 2026-12-02: UX05 Graphite & Volt owner-approved as provisional design system; UX06 static high-fidelity design authorized. [Approval](docs/ux/UX05_OWNER_APPROVAL.md). H0–H2 deferred, gates retained.
+
+
+## UX06 — High-Fidelity UI Design (provisional)
+- [Artboard index and design decisions](docs/ux/UX06_HIGH_FIDELITY_UI_DESIGN.md)
+- [Traceability and review](docs/ux/UX06_TRACEABILITY_AND_REVIEW.md)
+- [Screen specifications](docs/ux/UX06_SCREEN_SPECIFICATIONS.json)
+45 contexts + 18 representative variants per theme (126 static frames, 20 SVG boards); owner review pending. No UX07, implementation or freeze. H0–H2 deferred, mandatory gates retained.
