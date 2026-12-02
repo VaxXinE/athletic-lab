@@ -166,3 +166,6 @@ Owner chose B — Controlled Parallel Feasibility on 2026-12-01. EA-CONTRACT app
 
 
 2026-12-02: [DEV05 delivery](../planning/DEV05_6_DECISION_REVIEW_AND_DELIVERY.md) under scoped synthetic authorization. No positive recommendation, production code promotion, SDK evidence or gate closure. DEV06 requires separate authority and original applicable evidence.
+
+
+2026-12-02: [DEV06.0–06.1 authorization](../planning/DEV06_OWNER_AUTHORIZATION.md); no provider/native admission, production gates unchanged, H0–H2 not repeated.

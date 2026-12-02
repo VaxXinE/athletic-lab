@@ -8,3 +8,6 @@ Seven mode specimens, NOT full seed roster or final reviewed execution profile. 
 
 ## Follow-up lifecycle revision fix
 Review dependency stamp now includes a monotonic synthetic lifecycle revision, incremented on root transitions, explicit start/resume/re-entry, pause and finish. A prior review cannot become fresh again solely because session state returns to the previous name. Added one regression case for pause/resume (not executed); no actual change authorization. Source patch checks confirm the stamp field and revision increments. No SDK or production gate evidence.
+
+
+2026-12-02: [Owner approval](DEV06_OWNER_AUTHORIZATION.md) recorded with SDK verification pending; only DEV06.0–06.1 authorized.

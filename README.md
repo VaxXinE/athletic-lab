@@ -380,3 +380,6 @@ UX01–08 owner-approved provisional design; development planning delivered for 
 
 ## DEV05 — Training intelligence (synthetic)
 [Delivery and limitations](docs/planning/DEV05_6_DECISION_REVIEW_AND_DELIVERY.md). Seven mode specimens, immutable session history and corrections, HOLD-only assistant, readiness/sport facts, exact descriptive arithmetic and revision-bound review. SDK verification pending; production gates unchanged.
+
+
+2026-12-02: [DEV05 approved; DEV06.0–06.1 authorized](docs/planning/DEV06_OWNER_AUTHORIZATION.md). Nonproduction contracts and test doubles only.
