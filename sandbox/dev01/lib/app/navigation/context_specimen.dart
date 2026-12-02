@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import '../../core/design/lab_components.dart';
 import '../../core/design/app_tokens.dart';
 import 'context_registry.dart';
+import '../../features/catalog/presentation/equipment_fixture_preview.dart';
 import '../../features/program/presentation/plan_edit_preview.dart';
 import '../../core/design/protected_hold_panel.dart';
 import '../../features/intelligence/presentation/review_preview.dart';
@@ -130,7 +131,10 @@ class ContextSpecimen extends StatelessWidget {
       'measurements' => const <Widget>[
         PreviewNotice(title: 'Pengukuran opsional', message: 'Tidak ada pengukuran atau tes maksimum yang dilakukan.'),
       ],
-      'equipment' => const <Widget>[EquipmentPreview()],
+      'equipment' => <Widget>[const EquipmentPreview(), EquipmentFixturePreview(gear: nav.gear, editable: nav.canEditGear,
+        onMass: (fact, value) => change(() => nav.setGearMass(fact, value)),
+        onPairs: (value) => change(() => nav.setGearPairs(value)),
+        onBasis: (value) => change(() => nav.setGearBasis(value)))],
       'preferences' => const <Widget>[
         PreviewPanel(child: Text('Tema dapat diubah dari top bar; preferensi hanya di memori.')),
       ],

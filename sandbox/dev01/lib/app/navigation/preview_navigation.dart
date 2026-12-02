@@ -1,5 +1,6 @@
 import '../app_section.dart';
 import 'context_registry.dart';
+import '../../features/catalog/domain/sample_equipment.dart';
 import '../../features/program/domain/sample_plan_edit.dart';
 import '../../features/intelligence/domain/sample_review.dart';
 import '../../features/intelligence/domain/sample_assistant.dart';
@@ -60,8 +61,35 @@ class PreviewNavigation {
     return true;
   }
   bool correctHistory(int sequence, int revision, String slot, Field field, int value) =>
-      ready && current == 'correct-actual' && selectedHistory == sequence &&
-      history.correct(sequence, revision, slot, field, value);
+      _correctHistory(sequence, revision, slot, field, value);
+  bool _correctHistory(int sequence, int revision, String slot, Field field, int value) {
+    if (!ready || current != 'correct-actual' || selectedHistory != sequence ||
+        !history.correct(sequence, revision, slot, field, value)) return false;
+    _planContextRevision++; return true;
+  }
+  final gear = SampleEquipment();
+  bool get canEditGear => ready && current == 'equipment' && _session == PreviewSession.idle && !_hold;
+  bool setGearMass(FixtureGearFact fact, int? value) {
+    if (!canEditGear) return false;
+    final before = gear.revision;
+    final ok = gear.setMass(fact, value);
+    if (gear.revision != before) _planContextRevision++;
+    return ok;
+  }
+  bool setGearPairs(int? value) {
+    if (!canEditGear) return false;
+    final before = gear.revision;
+    final ok = gear.setPairs(value);
+    if (gear.revision != before) _planContextRevision++;
+    return ok;
+  }
+  bool setGearBasis(FixtureRatingBasis value) {
+    if (!canEditGear) return false;
+    final before = gear.revision;
+    gear.setBasis(value);
+    if (gear.revision != before) _planContextRevision++;
+    return true;
+  }
   final readiness = SampleReadiness();
   final sport = SampleSport();
   bool selectSport(SportScenario scenario) {
@@ -172,6 +200,7 @@ class PreviewNavigation {
       _expandedFixture = false;
       history.clear();
       readiness.clear();
+      gear.clear();
       sport.clear();
       rest.reset();
       _hold = false;

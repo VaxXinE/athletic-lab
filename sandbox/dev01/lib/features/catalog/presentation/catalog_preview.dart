@@ -59,6 +59,6 @@ class EquipmentPreview extends StatelessWidget {
     Text('Push-up board — rating belum diketahui'),
     Text('Bodyweight — konteks gerakan belum direview'),
     LabStateSurface(state: LabState.unknown),
-    Text('Tidak ada solver atau clearance; tidak mengasumsikan bench/pull-up bar.'),
+    Text('Tidak ada solver atau clearance; konfigurasi fixture satu handle di bawah tidak mengubah inventaris nyata. Tidak mengasumsikan bench/pull-up bar.'),
   ]);
 }

@@ -22,7 +22,9 @@ class _PlanEditPreviewState extends State<PlanEditPreview> {
   Widget build(BuildContext context) {
     final rows = candidateRoster(widget.day, widget.ceiling)
       .where((r) => r.source.priority.startsWith('optional')).toList();
-    final selected = rows.where((r)=>r.id == _row).firstOrNull;
+    CandidateRosterRow? match;
+    for (final r in rows) { if (r.id == _row) match = r; }
+    final selected = match;
     final draft = widget.draft;
     return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
       PreviewNotice(title: 'Usulan program masa depan · HOLD',
@@ -32,11 +34,11 @@ class _PlanEditPreviewState extends State<PlanEditPreview> {
         options: {for(final r in rows) r.id:r.source.movement},
         onSelected: (id)=>setState((){_row=id;_after=null;})),
       if (selected != null) ...[
-        LabSelection<int>(label:'Ceiling usulan', selected:_after,
+        LabSelection<int>(label:'Ceiling usulan', selected:_after != null && _after! < selected.slots ? _after : null,
           options:{for(var i=0;i<selected.slots;i++) i:'$i slot'},
           onSelected:(v)=>setState(()=>_after=v)),
-        LabAction(label:'Tinjau perubahan contoh', onPressed:_after==null?null:()=>widget.onPropose(selected.id,_after!),
-          state:_after==null?LabActionState.unavailable:LabActionState.ready,
+        LabAction(label:'Tinjau perubahan contoh', onPressed:_after==null||_after!>=selected.slots?null:()=>widget.onPropose(selected.id,_after!),
+          state:_after==null||_after!>=selected.slots?LabActionState.unavailable:LabActionState.ready,
           reason:'Pilih jumlah slot usulan terlebih dahulu.'),
       ],
       if (draft != null) ...[
