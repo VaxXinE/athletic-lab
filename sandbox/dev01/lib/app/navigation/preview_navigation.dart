@@ -34,7 +34,7 @@ class PreviewNavigation {
   SampleReview? _review;
   SampleReview? get review => ready && current == 'decision-review' ? _review : null;
   ReviewStamp get reviewStamp => (history: history.revision, readiness: readiness.revision,
-    sport: sport.revision, run: _runSequence, session: _session.name);
+    sport: sport.revision, run: _runSequence, session: _session.name, lifecycle: _sessionRevision);
   bool captureReview(String slotId) {
     if (!ready || current != 'decision-review' || !sampleTargets.any((t) => t.id == slotId)) return false;
     _review = SampleReview(slotId: slotId, stamp: reviewStamp, assessment: assessSample(history, slotId));
@@ -67,6 +67,7 @@ class PreviewNavigation {
     return true;
   }
   int _runSequence = 0;
+  int _sessionRevision = 0;
   final rest = SampleRest();
   bool get canUseRest => ready && current == 'rest' && _session == PreviewSession.active && !_hold;
   bool startRest(int now) => canUseRest && rest.start(now);
@@ -126,6 +127,7 @@ class PreviewNavigation {
   void enterRoot(PreviewRoot value) {
     if (value == PreviewRoot.ready) return;
     rest.interrupt();
+    _sessionRevision++;
     if (value == PreviewRoot.locked) {
       if (_session == PreviewSession.active) _session = PreviewSession.paused;
     } else {
@@ -233,6 +235,7 @@ class PreviewNavigation {
     if (!ready || current != 'train' || _hold) return false;
     if (_session == PreviewSession.idle) { workout.reset(); rest.reset(); _runSequence++; }
     rest.interrupt();
+    _sessionRevision++;
     _session = PreviewSession.active;
     _finished = false;
     _dropSessionRoutes();
@@ -244,6 +247,7 @@ class PreviewNavigation {
   bool pause() {
     if (!ready || _session != PreviewSession.active) return false;
     rest.interrupt();
+    _sessionRevision++;
     _session = PreviewSession.paused;
     _dropSessionRoutes();
     return true;
@@ -262,6 +266,7 @@ class PreviewNavigation {
     rest.reset();
     workout.seal();
     history.capture(_runSequence, workout);
+    _sessionRevision++;
     _session = PreviewSession.idle;
     _finished = true;
     _dropSessionRoutes();

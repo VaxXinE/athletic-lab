@@ -43,6 +43,17 @@ void main() {
     expect(n.respondReview(ReviewChoice.deferred), isFalse);
     expect(n.history.originals.single.actuals['sample-1']!.fields[Field.reps], 12);
   });
+  test('pause-resume cannot revive stale review when session state returns active', () {
+    final n = PreviewNavigation()..openReadyFixture()..select(AppSection.workout)..startOrResume();
+    n.select(AppSection.home); n.open('decision-review'); n.captureReview('sample-1');
+    final stamp = n.reviewStamp;
+    n.pause(); n.select(AppSection.workout); n.startOrResume();
+    n.select(AppSection.home);
+    expect(n.session, PreviewSession.active);
+    expect(n.reviewStamp.session, stamp.session);
+    expect(n.review!.isStale(n.reviewStamp), isTrue);
+    expect(n.respondReview(ReviewChoice.acknowledged), isFalse);
+  });
   test('lock discards review context and no response outside ready', () {
     final n = PreviewNavigation()..openReadyFixture()..open('decision-review')..captureReview('sample-1');
     n.enterRoot(PreviewRoot.locked);
