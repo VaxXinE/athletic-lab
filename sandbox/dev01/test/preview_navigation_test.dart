@@ -121,5 +121,12 @@ void main() {
     expect(nav.current, 'summary');
     expect(nav.session, PreviewSession.idle);
     expect(nav.finished, isTrue);
+    nav.back();
+    expect(nav.current, 'train');
+    expect(nav.open('summary'), isTrue);
+    nav.back();
+    nav.startOrResume();
+    nav.back();
+    expect(nav.open('summary'), isFalse);
   });
 }

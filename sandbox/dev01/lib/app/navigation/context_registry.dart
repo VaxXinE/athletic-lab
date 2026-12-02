@@ -29,7 +29,7 @@ const labContexts = <String, LabContext>{
   "guide": LabContext("guide", "Panduan gerakan", ContextScope.privatePreview, "Program", []),
   "sport-schedule": LabContext("sport-schedule", "Jadwal voli & pemulihan", ContextScope.privatePreview, "Program", ["sport-log","readiness"]),
   "sport-log": LabContext("sport-log", "Catat aktivitas voli", ContextScope.privatePreview, "Program", []),
-  "train": LabContext("train", "Sesi latihan", ContextScope.privatePreview, "Latihan", ["readiness"]),
+  "train": LabContext("train", "Sesi latihan", ContextScope.privatePreview, "Latihan", ["readiness","summary"]),
   "active": LabContext("active", "Latihan aktif", ContextScope.session, "Latihan", ["set-entry","rest","session-actions","guide","readiness"]),
   "set-entry": LabContext("set-entry", "Catat set", ContextScope.session, "Latihan", ["rest"]),
   "rest": LabContext("rest", "Istirahat", ContextScope.session, "Latihan", []),

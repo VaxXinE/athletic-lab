@@ -41,13 +41,18 @@ class _AppShellState extends State<AppShell> {
     final current = _nav.current;
     final links = <Widget>[
       for (final id in labContexts[current]!.links)
+        if (id != 'summary' || _nav.finished)
         LabAction(label: 'Buka ${labContexts[id]!.label}', primary: false,
           onPressed: () => _change(() => _nav.open(id))),
     ];
     final Widget page = switch (current) {
       'home' => HomePreview(onViewWorkout: () => _select(AppSection.workout), extra: links),
       'program' => ProgramPreview(extra: links),
-      'train' => WorkoutPreview(extra: [
+      'train' => WorkoutPreview(sessionLabel: switch (_nav.session) {
+        PreviewSession.idle => 'Belum ada sesi contoh aktif',
+        PreviewSession.active => 'Sesi contoh aktif',
+        PreviewSession.paused => 'Sesi contoh terjeda',
+      }, extra: [
         if (_nav.hold) const LabStateSurface(state: LabState.held),
         LabAction(label: _nav.session == PreviewSession.idle ? 'Mulai sesi contoh' :
             _nav.session == PreviewSession.paused ? 'Lanjutkan sesi contoh' : 'Buka sesi contoh aktif',
