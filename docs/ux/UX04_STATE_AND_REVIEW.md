@@ -20,3 +20,6 @@ Ordinary eligible Home: explicit start (1), final explicit confirmation if requi
 - Compare focused layout with whole-session list: choose focused + visible overview for reduced attention burden hypothesis, preserve all exercise selection/warmup/cooldown and no forced sequence. No user validation.
 - Pending TF04/05 exact native prompts and recovery; TF06/08 schema/receipt/typed state; TF07 domain thresholds; FV05 verify intent and eligible recovery route/UC; media rights and performance. Render as conceptual unavailable/review-only until contract resolved; no hidden scope grant. 
 - Owner review of layout, then separate UX05 visual system permission. H0–H2 deferred, not passed. No implementation or gate waiver.
+
+
+2026-12-02: Owner approval recorded in [UX04 approval](UX04_OWNER_APPROVAL.md); independent review, usability, render and device verification remain pending.

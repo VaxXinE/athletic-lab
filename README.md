@@ -286,3 +286,6 @@ Owner-approved provisional five-branch IA retained; UX03 desk deliverables compl
 - [State and review atlas](docs/ux/UX04_STATE_AND_REVIEW.md)
 - [Traceability](docs/ux/UX04_WIREFRAME_TRACEABILITY.md)
 Owner explicitly resumed UX04 and deferred H0–H2 without passing or waiving gates. Desk design delivered; UX05 awaits separate review/authorization. No implementation or freeze.
+
+
+2026-12-02: UX04 owner approved; UX05 provisional visual design system authorized. [Approval](docs/ux/UX04_OWNER_APPROVAL.md). H0–H2 remain deferred, no gate waiver.

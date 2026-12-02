@@ -767,3 +767,6 @@ Profil · destination · scope: private · UC50
 **Alternate / guard:** Tidak ada telemetry, upload, atau diagnostik pribadi.
 
 **Inherited purpose:** Offline vetted help/rights/manual update support; public subset separate, no remote updater
+
+
+2026-12-02: [Owner approved the provisional UX04 baseline](UX04_OWNER_APPROVAL.md). No change to IA, sketches, or acceptance evidence; UX05 authorized separately.
