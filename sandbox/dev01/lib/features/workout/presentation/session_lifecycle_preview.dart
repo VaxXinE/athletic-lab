@@ -45,7 +45,7 @@ class _FixtureFinishActionState extends State<FixtureFinishAction> {
       if(mounted)setState(()=>_rejected=!ok);
     },state:widget.hasDrafts?LabActionState.unavailable:LabActionState.ready,
       reason:widget.hasDrafts?'Draft masih ada.':null),
-    if(_rejected)const Semantics(liveRegion:true,child:Text('Akhir sesi tidak terkonfirmasi. Sesi dan catatan contoh tidak dihapus. Tinjau konteks sebelum mencoba lagi.')),
+    if(_rejected)Semantics(liveRegion:true,child:const Text('Akhir sesi tidak terkonfirmasi. Sesi dan catatan contoh tidak dihapus. Tinjau konteks sebelum mencoba lagi.')),
   ]);
 }
 
