@@ -434,3 +434,6 @@ UX01–08 owner-approved provisional design; development planning delivered for 
 
 
 2026-12-02: [ISA-03–05 delivery and residual disposition](docs/planning/ISA_03_05_DELIVERY.md). Baseline 133/133 remains historical; new SDK verification pending.
+
+
+2026-12-02: [ISA-06 authorization and SDK evidence receipt](docs/planning/ISA_06_OWNER_AUTHORIZATION.md). Owner reported 137 tests passed; revision/count reconciliation pending.
