@@ -217,3 +217,6 @@ Owner chose B — Controlled Parallel Feasibility on 2026-12-01. EA-CONTRACT app
 
 
 2026-12-02: [ISA-06 authorization and SDK evidence receipt](../planning/ISA_06_OWNER_AUTHORIZATION.md). Owner reported 137 tests passed; revision/count reconciliation pending.
+
+
+2026-12-02: ISA-06 SDK checkpoint evidence reconciled against repository follow-up commit `e8dcad6e005ed70ba2638c0384a595df10d0ce55`: owner reports `flutter analyze --no-pub` clean (2.0s) and `flutter test --no-pub` +155 all passed (8s), consistent with recorded SDK follow-up. Expected declaration count 155 matches reported execution count; earlier 137-run provenance remains unknown, not retroactively validated. Owner output does not independently include tested SHA; repository report links the fixes and successful retest to the follow-up source. No assistant-executed SDK run, no native/device or independent QA, no alpha acceptance or ISA-07 execution authority, no production gate closure. See [ISA-06 accessibility audit](../planning/ISA_06_ACCESSIBILITY_AUDIT.md).
