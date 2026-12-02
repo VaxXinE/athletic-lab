@@ -359,3 +359,6 @@ UX01–08 owner-approved provisional design; development planning delivered for 
 
 ## DEV02 — Graphite & Volt component library
 [Component gallery and local trial](sandbox/dev01/README.md) · [Coverage and verification](docs/planning/DEV02_COMPONENT_LIBRARY_DELIVERY.md). 18/26 families represented in source, 8 deferred; 13 new widget tests NOT RUN in assistant environment. No production gate change.
+
+
+2026-12-02: [DEV02 approved; DEV03 authorized](docs/planning/DEV03_OWNER_AUTHORIZATION.md), synthetic shell and context navigation only. SDK verification pending, production gates unchanged.

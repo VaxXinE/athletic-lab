@@ -148,3 +148,6 @@ Owner chose B — Controlled Parallel Feasibility on 2026-12-01. EA-CONTRACT app
 
 
 2026-12-02: [DEV02 component library source](../planning/DEV02_COMPONENT_LIBRARY_DELIVERY.md) delivered, synthetic gallery and test definitions only. No new SDK execution evidence; production entry blocked, mandatory gates unchanged. Next scope requires approval.
+
+
+2026-12-02: [DEV03 authorization](../planning/DEV03_OWNER_AUTHORIZATION.md) permits isolated synthetic shell, navigation and tests. No H0–H2 repeat, production integration or gate waiver.
