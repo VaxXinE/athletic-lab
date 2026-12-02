@@ -1,5 +1,6 @@
 import '../app_section.dart';
 import 'context_registry.dart';
+import '../../features/readiness/domain/sample_readiness.dart';
 import '../../features/intelligence/domain/sample_evidence.dart';
 import '../../features/workout/domain/sample_rest.dart';
 import '../../features/workout/application/sample_workout.dart';
@@ -27,6 +28,12 @@ class PreviewNavigation {
   bool _finished = false;
   final workout = SampleWorkout();
   final history = SampleHistory();
+  final readiness = SampleReadiness();
+  bool setFatigue(SampleRegion region, FatigueReport value) {
+    if (!ready || current != 'readiness') return false;
+    readiness.setReport(region, value);
+    return true;
+  }
   int _runSequence = 0;
   final rest = SampleRest();
   bool get canUseRest => ready && current == 'rest' && _session == PreviewSession.active && !_hold;
@@ -91,6 +98,7 @@ class PreviewNavigation {
       _session = PreviewSession.idle;
       workout.reset();
       history.clear();
+      readiness.clear();
       rest.reset();
       _hold = false;
       _finished = false;
@@ -204,6 +212,7 @@ class PreviewNavigation {
 
   bool setHold(bool value) {
     if (!ready || current != 'readiness') return false;
+    if (_hold != value) readiness.restrictionChanged();
     _hold = value;
     if (value) pause();
     return true;

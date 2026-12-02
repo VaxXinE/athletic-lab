@@ -1,0 +1,2 @@
+# DEV05.3 — Readiness and recovery fixture
+TF07 and MET27: categorical region observations (shoulder, knee, ankle, calf, hip), distinguish unknown from none reported, no averaging/clinical score. Explicit existing reviewer hold pauses and blocks resume; reporting none cannot clear it, only explicit reviewer transition. Changes increment fixture context revision; no real check-in time, safety evaluation, restriction resolution, medical guidance or clearance. No automatic escalation or clinical inference. Two test definitions, not run; existing hold labels retained.

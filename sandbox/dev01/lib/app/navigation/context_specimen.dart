@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import '../../core/design/lab_components.dart';
 import '../../core/design/app_tokens.dart';
 import 'context_registry.dart';
+import '../../features/readiness/presentation/readiness_preview.dart';
 import '../../features/intelligence/presentation/assistant_preview.dart';
 import '../../features/workout/presentation/sample_rest_summary.dart';
 import '../../features/workout/presentation/sample_logging.dart';
@@ -65,11 +66,9 @@ class ContextSpecimen extends StatelessWidget {
         const PreviewPanel(child: Text('Full Body A · fixture tampilan; bukan prescription yang disetujui.')),
         action('Selesai onboarding contoh', nav.nextSetup, primary: true),
       ],
-      'readiness' => <Widget>[
-        LabStateSurface(state: nav.hold ? LabState.held : LabState.unknown),
-        action(nav.hold ? 'Hapus hold contoh' : 'Aktifkan hold contoh', () => nav.setHold(!nav.hold)),
-        const Text('Mengubah fixture tidak menentukan kesiapan berolahraga.'),
-      ],
+      'readiness' => <Widget>[ReadinessPreview(readiness: nav.readiness, held: nav.hold,
+        onReport: (region, value) => change(() => nav.setFatigue(region, value)),
+        onHold: (value) => change(() => nav.setHold(value)))],
       'plan-detail' => <Widget>[SeedDetails(day: nav.day)],
       'catalog' => <Widget>[CatalogPreview(onGuide: (id) => change(() => nav.openCatalogGuide(id)))],
       'guide' => <Widget>[CandidateGuide(id: nav.guideId)],
