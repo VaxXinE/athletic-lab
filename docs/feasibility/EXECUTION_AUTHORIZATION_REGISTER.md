@@ -202,3 +202,6 @@ Owner chose B — Controlled Parallel Feasibility on 2026-12-01. EA-CONTRACT app
 
 
 2026-12-02: [Nonproduction feature completeness audit](../planning/NONPRODUCTION_FEATURE_COMPLETENESS_AUDIT.md). CP-B6/B7 initial source and F18b specimen delivered, SDK verification pending, no gate or original WP dependency closed.
+
+
+2026-12-02: [ISA owner authorization](../planning/ISA_OWNER_AUTHORIZATION.md): CP-B6/B7, F18b and audit accepted with limitations; ISA-01/02 authorized, no gate closure.
