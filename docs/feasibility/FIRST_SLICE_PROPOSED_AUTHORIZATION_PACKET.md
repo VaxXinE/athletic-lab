@@ -26,3 +26,6 @@ Continue targeted metadata and independent review only where actual evidence can
 
 
 [Host-independent follow-up](H2_HOST_INDEPENDENT_SOURCE_DELTA.md): H0 pending, source evidence expanded without executable activity; H1/H2 remain blocked/not authorized. No new authority.
+
+
+2026-12-02: [H0 generic diagnostic assessment](H0_LIMITED_OWNER_DIAGNOSTIC_STATUS.md) records owner-side output received, partial review, host NOT ADMITTED. Previous output-pending/blanket H0 unauthorized wording is historical; only the narrow owner-side diagnostic scope was approved. No additional execution authority. H1/H2 deferred, blocked/not authorized/not run; UX03 desk deliverables complete, UX04 awaits separate authorization. All gates unchanged.

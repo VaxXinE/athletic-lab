@@ -67,3 +67,6 @@ Owner chose B — Controlled Parallel Feasibility on 2026-12-01. EA-CONTRACT app
 
 
 2026-12-02: Owner explicitly approved provisional five-branch IA and authorized UX03 journey/task-flow Markdown push only; [UX03 journeys](../ux/UX03_USER_JOURNEYS_AND_TASK_FLOWS.md), [task trace](../ux/UX03_TASK_FLOW_TRACEABILITY.md), [state/accessibility](../ux/UX03_STATE_ACCESSIBILITY_AND_ACCEPTANCE.md). No UX04, wireframe, visual UI, code, production assets, experiment, install, CI/build/signing/spend/freeze. Existing gate restrictions and H0–H2 deferred unchanged.
+
+
+2026-12-02: [H0 generic diagnostic assessment](H0_LIMITED_OWNER_DIAGNOSTIC_STATUS.md) records owner-side output received, partial review, host NOT ADMITTED. Previous output-pending/blanket H0 unauthorized wording is historical; only the narrow owner-side diagnostic scope was approved. No additional execution authority. H1/H2 deferred, blocked/not authorized/not run; UX03 desk deliverables complete, UX04 awaits separate authorization. All gates unchanged.
