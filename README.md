@@ -298,3 +298,6 @@ Owner explicitly resumed UX04 and deferred H0–H2 without passing or waiving ga
 - [Contrast and context traceability](docs/ux/UX05_CONTRAST_AND_TRACEABILITY.md)
 - [Light/dark component specimens](docs/ux/UX05_COMPONENT_SPECIMENS.svg)
 Graphite & Volt candidate desk design delivered; owner review and UX06 authorization pending. H0–H2 deferred, no implementation/freeze.
+
+
+2026-12-02: UX05 Graphite & Volt owner-approved as provisional design system; UX06 static high-fidelity design authorized. [Approval](docs/ux/UX05_OWNER_APPROVAL.md). H0–H2 deferred, gates retained.

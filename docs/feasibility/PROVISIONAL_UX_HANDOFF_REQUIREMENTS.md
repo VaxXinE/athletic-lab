@@ -45,3 +45,6 @@ UX01 research/benchmarking: separately approved read-only public pattern review,
 
 
 2026-12-02: UX05 [visual system](../ux/UX05_VISUAL_DESIGN_SYSTEM.md), [components](../ux/UX05_COMPONENT_AND_STATE_SPEC.md), [trace and contrast](../ux/UX05_CONTRAST_AND_TRACEABILITY.md) delivered for owner review. No actual UI/device verification, implementation or technical freeze. UX06 requires separate authorization.
+
+
+2026-12-02: [UX05 owner approval](../ux/UX05_OWNER_APPROVAL.md) recorded; UX06 static design authorized. UX05 pending-approval status superseded. No UX07 or technical authorization.

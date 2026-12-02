@@ -106,3 +106,6 @@ Owner chose B — Controlled Parallel Feasibility on 2026-12-01. EA-CONTRACT app
 
 
 2026-12-02: UX05 provisional visual system delivered under owner-approved scope; [design system](../ux/UX05_VISUAL_DESIGN_SYSTEM.md). Candidate tokens, component specifications, static specimens and arithmetic/structural review only. UX06 not authorized; all executable scopes and mandatory gates unchanged.
+
+
+2026-12-02: Owner approved UX05 Graphite & Volt and explicitly authorized UX06 provisional static high-fidelity UI design covering all 45 IA contexts, zero-cost and documentation push. [Approval](../ux/UX05_OWNER_APPROVAL.md). No UX07 interactive prototype, Figma, production implementation/assets, installs, acquisition, experiments, CI/build/signing/spend/freeze. H0–H2 deferred, not passed; no gate waiver.
