@@ -31,9 +31,11 @@ class PreviewPanel extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final p = AppPalette.of(context);
-    return DecoratedBox(
-      decoration: BoxDecoration(color: p.surface,
-        borderRadius: BorderRadius.circular(AppTokens.radiusPanel), border: Border.all(color: p.border)),
+    return Material(
+      color: p.surface,
+      clipBehavior: Clip.antiAlias,
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(AppTokens.radiusPanel), side: BorderSide(color: p.border)),
       child: Padding(padding: const EdgeInsets.all(AppTokens.spaceLg), child: child),
     );
   }

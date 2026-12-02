@@ -32,6 +32,7 @@ class LabInput extends StatelessWidget {
       Text(caption, style: AppTokens.label.copyWith(color: p.text)),
       const SizedBox(height: AppTokens.spaceXs),
       TextField(
+        key: PageStorageKey('input/$caption'),
         controller: controller,
         focusNode: focusNode,
         onChanged: onChanged,

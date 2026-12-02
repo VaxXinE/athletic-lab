@@ -437,3 +437,6 @@ UX01–08 owner-approved provisional design; development planning delivered for 
 
 
 2026-12-02: [ISA-06 authorization and SDK evidence receipt](docs/planning/ISA_06_OWNER_AUTHORIZATION.md). Owner reported 137 tests passed; revision/count reconciliation pending.
+
+
+2026-12-02: [ISA-06 SDK follow-up](docs/planning/ISA_06_ACCESSIBILITY_AUDIT.md): Flutter analyzer clean and 155/155 sandbox tests passed after widget and `PageStorage` fixes. Native/device and production acceptance remain open.

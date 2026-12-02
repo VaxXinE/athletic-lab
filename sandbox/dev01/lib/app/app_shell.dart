@@ -88,7 +88,8 @@ class _AppShellState extends State<AppShell> with WidgetsBindingObserver {
             options: const {false: '7 slot · 1 per mode', true: '14 slot · 2 per mode'},
             onSelected: (value) => _change(() => _nav.selectFixtureSize(value))),
           const Text('Pilihan hanya berlaku untuk sesi contoh berikutnya. Terpisah dari ceiling program A/B/C.'),
-          ExpansionTile(title: Text('Pilih slot contoh (${_nav.selectedFixtureSlots.length})'),
+          ExpansionTile(key: const PageStorageKey('fixture-slot-picker'),
+            title: Text('Pilih slot contoh (${_nav.selectedFixtureSlots.length})'),
             children: [
               const Text('Pilihan manual fixture, bukan perubahan prescription. Minimal satu slot.'),
               for (final t in _nav.availableFixtureSlots)

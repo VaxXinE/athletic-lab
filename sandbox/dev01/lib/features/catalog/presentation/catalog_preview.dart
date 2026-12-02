@@ -17,7 +17,8 @@ class _CatalogPreviewState extends State<CatalogPreview> {
     return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
       const PreviewNotice(title: '79 kandidat · review pending',
         message: 'Filter metadata, bukan rekomendasi atau verifikasi kelayakan peralatan.'),
-      TextField(decoration: const InputDecoration(labelText: 'Cari nama atau peralatan contoh'),
+      TextField(key: const PageStorageKey('catalog-search'),
+        decoration: const InputDecoration(labelText: 'Cari nama atau peralatan contoh'),
         onChanged: (value) => setState(() => _query = value)),
       LabSelection<String>(label: 'Kelompok', selected: _group ?? '',
         options: {'': 'Semua', for (final e in sampleCatalog) e.group: e.group},
