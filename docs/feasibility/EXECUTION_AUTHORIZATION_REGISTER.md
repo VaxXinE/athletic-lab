@@ -76,3 +76,6 @@ Owner chose B — Controlled Parallel Feasibility on 2026-12-01. EA-CONTRACT app
 
 
 2026-12-02: Owner requests completing H0–H2 before UX04. UX04 remains paused, UX01–03 retained. Additional private H0 evidence received, generic assessment only ([H0 status](H0_LIMITED_OWNER_DIAGNOSTIC_STATUS.md)); H0 HOLD, H1/H2 not authorized or run. Existing read-only owner diagnostic scope unchanged; no configuration changes, acquisition, experiments, build or spend authorized. No mandatory gate waiver.
+
+
+2026-12-02: Additional private owner-run patch availability evidence received ([H0 status](H0_LIMITED_OWNER_DIAGNOSTIC_STATUS.md)); applicable updates offered, no remediation verified or authorized. Generic disposition only. H0 HOLD, H1/H2 blocked/not authorized/not run, UX04 paused. No configuration change, acquisition, experiment, build, signing or spend; all gates unchanged.
