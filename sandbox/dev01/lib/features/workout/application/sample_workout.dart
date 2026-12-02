@@ -10,6 +10,16 @@ const sampleTargets = <TrainingTarget>[
   TrainingTarget('sample-6', 'farmer-carry', ExecutionMode.carryTime, 'Fixture · no target'),
   TrainingTarget('sample-7', 'suitcase-carry', ExecutionMode.carryDistance, 'Fixture · no target'),
 ];
+/// Expanded reviewer fixture only; second-set identities are stable and distinct.
+final expandedSampleTargets = List<TrainingTarget>.unmodifiable([
+  for (final t in sampleTargets) ...[
+    t,
+    TrainingTarget('${t.id}-set-2', t.exerciseId, t.mode, t.label),
+  ],
+]);
+String sampleSlotLabel(TrainingTarget target) =>
+    '${sampleExerciseName(target.exerciseId)} · Set ${target.id.endsWith('-set-2') ? 2 : 1}';
+
 String sampleExerciseName(String id) => switch (id) {
   'goblet-squat' => 'Goblet Squat',
   'floor-press' => 'DB Floor Press',
@@ -38,17 +48,21 @@ class SampleWorkout {
   final _drafts = <String, Map<Field, String>>{};
   int _selected = 0;
   bool _sealed = false;
-  TrainingTarget get target => sampleTargets[_selected];
+  List<TrainingTarget> _targets = sampleTargets;
+  List<TrainingTarget> get targets => _targets;
+  TrainingTarget get target => _targets[_selected];
+  bool hasDraftFor(String id) => _drafts[id]?.values.any((v) => v.isNotEmpty) ?? false;
   Map<String, SampleActual> get actuals => Map.unmodifiable(_actuals);
   Map<Field, String> get draft => Map.unmodifiable(_drafts[target.id] ?? const <Field, String>{});
   SampleActual? get actual => _actuals[target.id];
   bool get sealed => _sealed;
 
-  void reset() {
+  void reset({bool expanded = false}) {
+    _targets = expanded ? expandedSampleTargets : sampleTargets;
     _actuals.clear(); _drafts.clear(); _selected = 0; _sealed = false;
   }
   bool select(String id) {
-    final i = sampleTargets.indexWhere((t) => t.id == id);
+    final i = _targets.indexWhere((t) => t.id == id);
     if (_sealed || i < 0) return false;
     _selected = i;
     return true;

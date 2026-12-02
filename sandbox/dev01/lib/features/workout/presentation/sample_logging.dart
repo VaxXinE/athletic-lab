@@ -10,15 +10,15 @@ class ActiveSample extends StatelessWidget {
   @override
   Widget build(BuildContext context) => Column(
     crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-      const PreviewNotice(title: 'Tujuh slot logger sintetis',
-        message: 'Specimen field mode, bukan profil gerakan yang direview atau roster program lengkap. Tidak ada durable save.'),
+      PreviewNotice(title: '${workout.targets.length} slot logger sintetis',
+        message: 'Roster dibekukan untuk sesi contoh. Bukan profil gerakan yang direview atau roster program lengkap. Tidak ada durable save.'),
       LabSelection<String>(label: 'Pilih slot contoh', selected: workout.target.id,
-        options: {for (final t in sampleTargets) t.id: sampleExerciseName(t.exerciseId)}, onSelected: onSelect),
+        options: {for (final t in workout.targets) t.id: sampleSlotLabel(t)}, onSelected: onSelect),
       LabExerciseFocus(name: sampleExerciseName(workout.target.exerciseId),
         mode: workout.target.mode.name, target: workout.target.label,
         previous: workout.target.id == 'sample-1' ? '5 kg × 12 (fixture)' : null),
-      for (final t in sampleTargets)
-        Text('${sampleExerciseName(t.exerciseId)}: ${workout.actuals[t.id]?.outcome.name ?? 'pending'}'),
+      for (final t in workout.targets)
+        Text('${sampleSlotLabel(t)}: ${workout.actuals[t.id]?.outcome.name ?? 'pending'}${workout.hasDraftFor(t.id) ? ' · Draft belum dicatat' : ''}'),
     ],
   );
 }
@@ -81,7 +81,7 @@ class _SampleSetEditorState extends State<SampleSetEditor> {
     final actual = widget.workout.actual;
     final terminal = actual?.outcome == SetOutcome.complete || actual?.outcome == SetOutcome.skipped;
     return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-      Text(sampleExerciseName(widget.workout.target.exerciseId)),
+      Text(sampleSlotLabel(widget.workout.target)),
       Text('Target: ${widget.workout.target.label}'),
       const Text('Masukkan bilangan bulat contoh dalam unit yang tertera. Kosong = unknown.'),
       if (actual != null) ...[

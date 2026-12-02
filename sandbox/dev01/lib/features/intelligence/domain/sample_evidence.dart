@@ -3,12 +3,13 @@ import '../../workout/domain/training_values.dart';
 
 /// Immutable sealed session projection. Sequence is fixture chronology, not UTC.
 class SampleSession {
-  SampleSession(this.sequence, Map<String, SampleActual> actuals)
-      : actuals = Map.unmodifiable(actuals);
+  SampleSession(this.sequence, Map<String, SampleActual> actuals, {List<TrainingTarget> roster = sampleTargets})
+      : actuals = Map.unmodifiable(actuals), roster = List.unmodifiable(roster);
+  final List<TrainingTarget> roster;
   final int sequence;
   final Map<String, SampleActual> actuals;
   int count(SetOutcome outcome) => actuals.values.where((a) => a.outcome == outcome).length;
-  int get pending => sampleTargets.length - actuals.length;
+  int get pending => roster.length - actuals.length;
 }
 
 class SampleHistory {
@@ -40,7 +41,7 @@ class SampleHistory {
         old.outcome == SetOutcome.skipped || old.fields[field] == null ||
         value < 0 || value > 9007199254740991 || old.fields[field] == value) return false;
     final actual = SampleActual.record(SetDraft(old.target, {...old.fields, field: value}));
-    final next = SampleSession(sequence, {...current.actuals, slotId: actual});
+    final next = SampleSession(sequence, {...current.actuals, slotId: actual}, roster: current.roster);
     (_corrections[sequence] ??= []).add(next);
     _revision++;
     return true;
@@ -49,20 +50,22 @@ class SampleHistory {
       (_sessions.isEmpty || sequence > _sessions.last.sequence);
   bool capture(int sequence, SampleWorkout workout) {
     if (!workout.sealed || !canCaptureSequence(sequence)) return false;
-    _sessions.add(SampleSession(sequence, workout.actuals));
+    _sessions.add(SampleSession(sequence, workout.actuals, roster: workout.targets));
     _revision++;
     return true;
   }
   void clear() { _sessions.clear(); _corrections.clear(); _revision++; }
 }
 
-enum ObservationCoverage { complete, partial, skipped, missing }
+enum ObservationCoverage { complete, partial, skipped, missing, notInRoster }
+String coverageLabel(ObservationCoverage coverage) => coverage == ObservationCoverage.notInRoster ? 'Tidak termasuk roster' : coverage.name;
 
 class SlotEvidence {
-  const SlotEvidence(this.sequence, this.actual);
+  const SlotEvidence(this.sequence, this.actual, {this.inRoster = true});
+  final bool inRoster;
   final int sequence;
   final SampleActual? actual;
-  ObservationCoverage get coverage => switch (actual?.outcome) {
+  ObservationCoverage get coverage => !inRoster ? ObservationCoverage.notInRoster : switch (actual?.outcome) {
     SetOutcome.complete => ObservationCoverage.complete,
     SetOutcome.partial => ObservationCoverage.partial,
     SetOutcome.skipped => ObservationCoverage.skipped,
@@ -73,7 +76,7 @@ class SlotEvidence {
 /// Retain every session in original fixture order, including adverse gaps.
 /// Matching a fixture slot is NOT proof of reviewed comparison context.
 List<SlotEvidence> slotEvidence(List<SampleSession> sessions, String slotId) =>
-    List.unmodifiable(sessions.map((s) => SlotEvidence(s.sequence, s.actuals[slotId])));
+    List.unmodifiable(sessions.map((s) => SlotEvidence(s.sequence, s.actuals[slotId], inRoster: s.roster.any((t) => t.id == slotId))));
 
 /// Only identical structural slot/mode and same known external masses.
 /// Descriptive candidate pairs, never production-comparable evidence.

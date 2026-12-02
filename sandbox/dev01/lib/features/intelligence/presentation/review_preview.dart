@@ -15,10 +15,10 @@ class ReviewPreview extends StatelessWidget {
       message: 'Pilih slot dan ambil snapshot. Tidak ada delta program yang bisa disetujui.');
     final stale = snapshot.isStale(stamp);
     final available = !stale && snapshot.choice == null;
-    final target = sampleTargets.firstWhere((t) => t.id == snapshot.slotId);
+    final target = expandedSampleTargets.firstWhere((t) => t.id == snapshot.slotId);
     return PreviewPanel(child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-      Text('Review contoh · ${sampleExerciseName(target.exerciseId)}'),
-      Text('Snapshot: ${snapshot.assessment.complete}/${snapshot.assessment.evidence.length} sesi field lengkap'),
+      Text('Review contoh · ${sampleSlotLabel(target)}'),
+      Text('Snapshot: ${snapshot.assessment.complete}/${snapshot.assessment.evidence.where((e) => e.inRoster).length} sesi ber-roster field lengkap'),
       for (final reason in snapshot.assessment.reasons) Text(reason),
       if (stale) const LabStateSurface(state: LabState.stale),
       Text(switch (snapshot.choice) {

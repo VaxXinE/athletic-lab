@@ -66,6 +66,12 @@ class _AppShellState extends State<AppShell> with WidgetsBindingObserver {
         PreviewSession.paused => 'Sesi contoh terjeda',
       }, extra: [
         if (_nav.hold) const LabStateSurface(state: LabState.held),
+        if (_nav.session == PreviewSession.idle && !_nav.hold) ...[
+          LabSelection<bool>(label: 'Ukuran roster sintetis (bukan prescription)', selected: _nav.expandedFixture,
+            options: const {false: '7 slot · 1 per mode', true: '14 slot · 2 per mode'},
+            onSelected: (value) => _change(() => _nav.selectFixtureSize(value))),
+          const Text('Pilihan hanya berlaku untuk sesi contoh berikutnya. Terpisah dari ceiling program A/B/C.'),
+        ],
         LabAction(label: _nav.session == PreviewSession.idle ? 'Mulai sesi contoh' :
             _nav.session == PreviewSession.paused ? 'Lanjutkan sesi contoh' : 'Buka sesi contoh aktif',
           onPressed: _nav.hold ? null : () => _change(_nav.startOrResume),

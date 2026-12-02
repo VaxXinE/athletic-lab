@@ -34,9 +34,9 @@ class HistoryDetails extends StatelessWidget {
     return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
       Text('Sesi contoh ${session.sequence} · revisi efektif ${history.revisionFor(session.sequence)}'),
       Text('Snapshot tersimpan di memori: ${history.revisionsFor(session.sequence).length} versi termasuk asli.'),
-      for (final target in sampleTargets)
+      for (final target in session.roster)
         PreviewPanel(child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-          Text(sampleExerciseName(target.exerciseId)),
+          Text(sampleSlotLabel(target)),
           Text('Target tetap: ${target.label}'),
           Text('Status: ${session.actuals[target.id]?.outcome.name ?? 'pending'}'),
           if (session.actuals[target.id]?.outcome != SetOutcome.skipped)
@@ -78,7 +78,7 @@ class _CorrectionPreviewState extends State<CorrectionPreview> {
     return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
       const PreviewNotice(title: 'Koreksi fakta contoh', message: 'Hanya fakta yang sudah diketahui; target dan urutan sesi tetap, snapshot asli dipertahankan.'),
       LabSelection<String>(label: 'Slot observasi', selected: _slot,
-        options: {for (final e in eligible) e.key: sampleExerciseName(e.value.target.exerciseId)},
+        options: {for (final e in eligible) e.key: sampleSlotLabel(e.value.target)},
         onSelected: (slot) => setState(() {
           _slot = slot; _field = null; _expected = null; _value.clear(); _message = null;
         })),
@@ -129,14 +129,14 @@ class _SampleMetricsPreviewState extends State<SampleMetricsPreview> {
     return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
       const PreviewNotice(title: 'Analytics deskriptif contoh', message: 'Aritmetika eksak per slot, bukan volume resistance yang direview, PR atau keputusan progres.'),
       LabSelection<String>(label: 'Slot', selected: _slot,
-        options: {for (final t in sampleTargets) t.id: sampleExerciseName(t.exerciseId)},
+        options: {for (final t in expandedSampleTargets) t.id: sampleSlotLabel(t)},
         onSelected: (slot) => setState(() => _slot = slot)),
       LabMetricCard(label: 'Field lengkap', value: complete.toString(), unit: 'sesi',
-        contextLabel: 'Cakupan fixture · bukan work-set eligibility', coverage: '$complete / ${rows.length} sesi'),
+        contextLabel: 'Cakupan fixture · bukan work-set eligibility', coverage: '$complete / ${rows.where((r) => r.inRoster).length} sesi ber-roster · ${rows.length} total'),
       if (rows.isEmpty) const LabStateSurface(state: LabState.empty),
       for (final row in rows)
         PreviewPanel(child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-          Text('Sesi ${row.sequence} · ${row.coverage.name}'),
+          Text('Sesi ${row.sequence} · ${coverageLabel(row.coverage)}'),
           if (row.actual != null)
             for (final e in row.actual!.fields.entries)
               Text('${fieldLabel(e.key)}: ${e.value ?? 'Belum diketahui'}'),

@@ -30,13 +30,20 @@ class PreviewNavigation {
   int _step = 0;
   bool _finished = false;
   final workout = SampleWorkout();
+  bool _expandedFixture = false;
+  bool get expandedFixture => _expandedFixture;
+  bool selectFixtureSize(bool expanded) {
+    if (!ready || current != 'train' || _session != PreviewSession.idle || _hold) return false;
+    _expandedFixture = expanded;
+    return true;
+  }
   final history = SampleHistory();
   SampleReview? _review;
   SampleReview? get review => ready && current == 'decision-review' ? _review : null;
   ReviewStamp get reviewStamp => (history: history.revision, readiness: readiness.revision,
     sport: sport.revision, run: _runSequence, session: _session.name, lifecycle: _sessionRevision);
   bool captureReview(String slotId) {
-    if (!ready || current != 'decision-review' || !sampleTargets.any((t) => t.id == slotId)) return false;
+    if (!ready || current != 'decision-review' || !expandedSampleTargets.any((t) => t.id == slotId)) return false;
     _review = SampleReview(slotId: slotId, stamp: reviewStamp, assessment: assessSample(history, slotId));
     return true;
   }
@@ -141,6 +148,7 @@ class PreviewNavigation {
     } else {
       _session = PreviewSession.idle;
       workout.reset();
+      _expandedFixture = false;
       history.clear();
       readiness.clear();
       sport.clear();
@@ -241,7 +249,7 @@ class PreviewNavigation {
 
   bool startOrResume() {
     if (!ready || current != 'train' || _hold) return false;
-    if (_session == PreviewSession.idle) { workout.reset(); rest.reset(); _runSequence++; }
+    if (_session == PreviewSession.idle) { workout.reset(expanded: _expandedFixture); rest.reset(); _runSequence++; }
     rest.interrupt();
     _sessionRevision++;
     _session = PreviewSession.active;

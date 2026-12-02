@@ -58,15 +58,15 @@ class SampleSummary extends StatelessWidget {
     return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
       const PreviewNotice(title: 'Sesi contoh berakhir',
         message: 'Ringkasan hanya dari slot dalam memori. Bukan catatan workout durable atau bukti progres.'),
-      LabSectionList(title: 'Cakupan tujuh slot contoh', rows: [
+      LabSectionList(title: 'Cakupan ${workout.targets.length} slot contoh', rows: [
         Text('Lengkap: ${count(SetOutcome.complete)}'),
         Text('Sebagian: ${count(SetOutcome.partial)}'),
         Text('Dilewati: ${count(SetOutcome.skipped)}'),
-        Text('Belum dicatat: ${sampleTargets.length - records.length}'),
+        Text('Belum dicatat: ${workout.targets.length - records.length}'),
       ]),
-      for (final target in sampleTargets)
+      for (final target in workout.targets)
         PreviewPanel(child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-          Text(sampleExerciseName(target.exerciseId)),
+          Text(sampleSlotLabel(target)),
           Text('Target: ${target.label}'),
           Text('Status: ${records[target.id]?.outcome.name ?? 'pending'}'),
           if (records[target.id]?.outcome != SetOutcome.skipped)
