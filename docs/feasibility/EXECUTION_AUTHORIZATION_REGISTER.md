@@ -178,3 +178,6 @@ Owner chose B — Controlled Parallel Feasibility on 2026-12-01. EA-CONTRACT app
 
 
 2026-12-02: [DEV06.2 readiness review delivered](../planning/DEV06_2_VERIFICATION_AND_BLOCKERS.md), no gate closure, executable trial, provider admission or DEV06.3+ authority.
+
+
+2026-12-02: [DEV06.2A authorization](../planning/DEV06_2A_OWNER_AUTHORIZATION.md), documentation only; no provider acquisition, execution or gate waiver.
