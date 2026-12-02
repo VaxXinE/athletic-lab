@@ -25,3 +25,6 @@ Each board has individual 390 × 844 logical frames, no final route count implie
 ## Design acceptance
 45 context frames plus 18 representative variants in each theme = 126 static frames across 20 boards. Structural checks: exact context set from UX05, unique theme/id pairs, board membership, safe-root no tab, calculated vertical content/footer non-overlap and no scripts/external references. Geometry check uses declared block extents, not rendered font measurement. No independent render inspection, native screen sizing, accessibility testing, device or user testing, app build or runtime. 56 UX05 contrast pairs remain token-level evidence only. Owner review before UX07 separate authorization.
 [Trace and review](UX06_TRACEABILITY_AND_REVIEW.md) · [Design data](UX06_SCREEN_SPECIFICATIONS.json).
+
+
+2026-12-02: [Owner approval](UX06_OWNER_APPROVAL.md) recorded. Static baseline remains provisional; UX07 authorized, independent visual and device QA pending.

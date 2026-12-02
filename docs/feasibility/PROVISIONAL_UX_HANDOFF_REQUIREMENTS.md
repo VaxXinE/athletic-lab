@@ -51,3 +51,6 @@ UX01 research/benchmarking: separately approved read-only public pattern review,
 
 
 2026-12-02: [UX06 design boards](../ux/UX06_HIGH_FIDELITY_UI_DESIGN.md) and [trace/review](../ux/UX06_TRACEABILITY_AND_REVIEW.md) delivered for owner review, not render/device/independent QA or technical approval. UX07 requires separate authorization. All mandatory gates retained.
+
+
+2026-12-02: [UX06 owner approval](../ux/UX06_OWNER_APPROVAL.md); UX07 nonproduction prototype authorized. UX08 separately authorized later; no technical gate waiver.
