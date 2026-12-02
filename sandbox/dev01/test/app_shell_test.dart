@@ -6,8 +6,11 @@ import 'package:flutter_test/flutter_test.dart';
 void main() {
   testWidgets('five synthetic branches and preview CTA', (tester) async {
     await tester.pumpWidget(const AthleticLabApp());
+    await tester.ensureVisible(find.text('Buka contoh siap'));
+    await tester.tap(find.text('Buka contoh siap'));
+    await tester.pumpAndSettle();
     expect(find.text('Hari ini'), findsOneWidget);
-    expect(find.text('DEV01 · NONPRODUCTION · DATA SINTETIS'), findsOneWidget);
+    expect(find.text('DEV03 · NONPRODUCTION · DATA SINTETIS'), findsOneWidget);
     await tester.tap(find.text('Lihat preview latihan'));
     await tester.pumpAndSettle();
     expect(find.text('Latihan — preview'), findsOneWidget);
@@ -24,6 +27,9 @@ void main() {
   });
   testWidgets('theme changes preserve branch', (tester) async {
     await tester.pumpWidget(const AthleticLabApp());
+    await tester.ensureVisible(find.text('Buka contoh siap'));
+    await tester.tap(find.text('Buka contoh siap'));
+    await tester.pumpAndSettle();
     await tester.tap(find.text('Progres'));
     await tester.pumpAndSettle();
     for (final entry in {'Tema gelap': AppPalette.dark, 'Tema terang': AppPalette.light}.entries) {
@@ -43,6 +49,9 @@ void main() {
     addTearDown(tester.view.resetDevicePixelRatio);
     addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
     await tester.pumpWidget(const AthleticLabApp());
+    await tester.ensureVisible(find.text('Buka contoh siap'));
+    await tester.tap(find.text('Buka contoh siap'));
+    await tester.pumpAndSettle();
     await tester.pumpAndSettle();
     expect(tester.takeException(), isNull);
     await tester.tap(find.text('Profil'));

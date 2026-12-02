@@ -4,6 +4,9 @@ import 'package:flutter_test/flutter_test.dart';
 
 Future<void> openGallery(WidgetTester tester) async {
   await tester.pumpWidget(const AthleticLabApp());
+    await tester.ensureVisible(find.text('Buka contoh siap'));
+    await tester.tap(find.text('Buka contoh siap'));
+    await tester.pumpAndSettle();
   await tester.tap(find.text('Profil'));
   await tester.pumpAndSettle();
   await tester.ensureVisible(find.text('Buka component gallery'));

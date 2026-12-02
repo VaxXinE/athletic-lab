@@ -1,0 +1,174 @@
+import '../app_section.dart';
+import 'context_registry.dart';
+
+enum PreviewRoot { boot, locked, recovery, maintenance, onboarding, ready }
+enum PreviewSession { idle, active, paused }
+
+/// Pure Dart synthetic coordinator; no native auth, persistence, or real policy.
+class PreviewNavigation {
+  static const roots = <AppSection, String>{
+    AppSection.home: 'home', AppSection.program: 'program',
+    AppSection.workout: 'train', AppSection.progress: 'progress',
+    AppSection.profile: 'profile',
+  };
+  static const setup = ['setup-profile', 'setup-gear', 'setup-plan'];
+  PreviewRoot _root = PreviewRoot.boot;
+  PreviewSession _session = PreviewSession.idle;
+  AppSection _branch = AppSection.home;
+  bool _hold = false;
+  bool _help = false;
+  int _step = 0;
+  bool _finished = false;
+  final _stacks = <AppSection, List<String>>{
+    for (final entry in roots.entries) entry.key: [entry.value],
+  };
+  PreviewRoot get root => _root;
+  PreviewSession get session => _session;
+  AppSection get branch => _branch;
+  bool get hold => _hold;
+  bool get ready => _root == PreviewRoot.ready;
+  bool get finished => _finished;
+  String get current {
+    if (_help) return 'public-help';
+    return switch (_root) {
+      PreviewRoot.boot => 'boot',
+      PreviewRoot.locked => 'locked',
+      PreviewRoot.recovery => 'recovery',
+      PreviewRoot.maintenance => 'maintenance',
+      PreviewRoot.onboarding => setup[_step],
+      PreviewRoot.ready => _stacks[_branch]!.last,
+    };
+  }
+  bool get canBack => _help ||
+      (_root == PreviewRoot.onboarding && _step > 0) ||
+      (ready && _stacks[_branch]!.length > 1);
+
+  void _clearStacks() {
+    _branch = AppSection.home;
+    for (final entry in roots.entries) {
+      _stacks[entry.key] = [entry.value];
+    }
+  }
+
+  /// Reviewer-only fixture transition, never an authentication result.
+  void enterRoot(PreviewRoot value) {
+    if (value == PreviewRoot.ready) return;
+    if (value == PreviewRoot.locked) {
+      if (_session == PreviewSession.active) _session = PreviewSession.paused;
+    } else {
+      _session = PreviewSession.idle;
+      _hold = false;
+      _finished = false;
+    }
+    _root = value;
+    _step = 0;
+    _help = false;
+    _clearStacks();
+  }
+
+  bool openReadyFixture() {
+    if (_help || (_root != PreviewRoot.boot && _root != PreviewRoot.locked)) return false;
+    _root = PreviewRoot.ready;
+    _clearStacks();
+    return true;
+  }
+
+  bool beginSetup() {
+    if (_root != PreviewRoot.boot || _help) return false;
+    enterRoot(PreviewRoot.onboarding);
+    return true;
+  }
+
+  bool nextSetup() {
+    if (_root != PreviewRoot.onboarding || _help) return false;
+    if (_step < setup.length - 1) {
+      _step++;
+    } else {
+      _root = PreviewRoot.ready;
+      _clearStacks();
+    }
+    return true;
+  }
+
+  bool openHelp() {
+    if (ready || _help) return false;
+    _help = true;
+    return true;
+  }
+
+  bool select(AppSection branch) {
+    if (!ready) return false;
+    // Scoped specimens never survive switching branches.
+    _dropScoped();
+    _branch = branch;
+    return true;
+  }
+
+  void _dropScoped() {
+    for (final stack in _stacks.values) {
+      final index = stack.indexWhere((id) => labContexts[id]!.scope == ContextScope.scoped);
+      if (index >= 1) stack.removeRange(index, stack.length);
+    }
+  }
+
+  bool open(String id) {
+    if (!ready) return false;
+    final target = labContexts[id];
+    if (target == null || !labContexts[current]!.links.contains(id)) return false;
+    if (target.scope == ContextScope.safe || target.scope == ContextScope.bootstrap) return false;
+    if (target.scope == ContextScope.session && (_session != PreviewSession.active || _hold)) return false;
+    // A scoped destination renders only a generic HOLD specimen. No proof or operation.
+    if (id == 'summary' && !_finished) return false;
+    _stacks[_branch]!.add(id);
+    return true;
+  }
+
+  bool back() {
+    if (_help) { _help = false; return true; }
+    if (_root == PreviewRoot.onboarding && _step > 0) { _step--; return true; }
+    if (!ready || _stacks[_branch]!.length <= 1) return false;
+    _stacks[_branch]!.removeLast();
+    return true;
+  }
+
+  void _dropSessionRoutes() {
+    for (final stack in _stacks.values) {
+      final index = stack.indexWhere((id) => labContexts[id]!.scope == ContextScope.session);
+      if (index >= 1) stack.removeRange(index, stack.length);
+    }
+  }
+
+  bool startOrResume() {
+    if (!ready || current != 'train' || _hold) return false;
+    _session = PreviewSession.active;
+    _finished = false;
+    _dropSessionRoutes();
+    _stacks[AppSection.workout] = ['train', 'active'];
+    _branch = AppSection.workout;
+    return true;
+  }
+
+  bool pause() {
+    if (!ready || _session != PreviewSession.active) return false;
+    _session = PreviewSession.paused;
+    _dropSessionRoutes();
+    return true;
+  }
+
+  bool setHold(bool value) {
+    if (!ready || current != 'readiness') return false;
+    _hold = value;
+    if (value) pause();
+    return true;
+  }
+
+  bool finishFixture() {
+    if (!ready || current != 'session-actions' || _session != PreviewSession.active) return false;
+    _session = PreviewSession.idle;
+    _finished = true;
+    _dropSessionRoutes();
+    _branch = AppSection.workout;
+    _stacks[_branch] = ['train', 'summary'];
+    return true;
+  }
+}

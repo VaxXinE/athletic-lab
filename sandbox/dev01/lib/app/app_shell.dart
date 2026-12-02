@@ -8,6 +8,10 @@ import '../features/workout/presentation/workout_preview.dart';
 import '../features/progress/presentation/progress_preview.dart';
 import '../features/profile/presentation/profile_preview.dart';
 import 'app_section.dart';
+import '../core/design/lab_components.dart';
+import 'navigation/context_registry.dart';
+import 'navigation/context_specimen.dart';
+import 'navigation/preview_navigation.dart';
 
 class AppShell extends StatefulWidget {
   const AppShell({super.key, required this.themeMode, required this.onThemeChanged});
@@ -18,26 +22,54 @@ class AppShell extends StatefulWidget {
 }
 
 class _AppShellState extends State<AppShell> {
-  AppSection _selected = AppSection.home;
+  final _nav = PreviewNavigation();
+  PageStorageBucket _bucket = PageStorageBucket();
+  AppSection get _selected => _nav.branch;
+  void _change(VoidCallback action) => setState(action);
+  void _root(PreviewRoot root) => setState(() {
+    _nav.enterRoot(root);
+    _bucket = PageStorageBucket();
+  });
   static const labels = ['Beranda', 'Program', 'Latihan', 'Progres', 'Profil'];
   static const icons = [Icons.home_outlined, Icons.calendar_month_outlined,
     Icons.fitness_center, Icons.insights_outlined, Icons.person_outline];
-  void _select(AppSection section) => setState(() => _selected = section);
+  void _select(AppSection section) => _change(() => _nav.select(section));
   @override
   Widget build(BuildContext context) {
     final p = AppPalette.of(context);
     final scaler = MediaQuery.textScalerOf(context);
-    final Widget page = switch (_selected) {
-      AppSection.home => HomePreview(onViewWorkout: () => _select(AppSection.workout)),
-      AppSection.program => const ProgramPreview(),
-      AppSection.workout => const WorkoutPreview(),
-      AppSection.progress => const ProgressPreview(),
-      AppSection.profile => const ProfilePreview(),
+    final current = _nav.current;
+    final links = <Widget>[
+      for (final id in labContexts[current]!.links)
+        LabAction(label: 'Buka ${labContexts[id]!.label}', primary: false,
+          onPressed: () => _change(() => _nav.open(id))),
+    ];
+    final Widget page = switch (current) {
+      'home' => HomePreview(onViewWorkout: () => _select(AppSection.workout), extra: links),
+      'program' => ProgramPreview(extra: links),
+      'train' => WorkoutPreview(extra: [
+        if (_nav.hold) const LabStateSurface(state: LabState.held),
+        LabAction(label: _nav.session == PreviewSession.idle ? 'Mulai sesi contoh' :
+            _nav.session == PreviewSession.paused ? 'Lanjutkan sesi contoh' : 'Buka sesi contoh aktif',
+          onPressed: _nav.hold ? null : () => _change(_nav.startOrResume),
+          state: _nav.hold ? LabActionState.unavailable : LabActionState.ready,
+          reason: _nav.hold ? 'Hold contoh aktif.' : null),
+        ...links,
+      ]),
+      'progress' => ProgressPreview(extra: links),
+      'profile' => ProfilePreview(extra: links, allowGallery: _nav.session == PreviewSession.idle),
+      _ => ContextSpecimen(nav: _nav, change: _change),
     };
-    return Scaffold(
+    return PopScope<Object?>(
+      canPop: !_nav.canBack,
+      onPopInvokedWithResult: (didPop, _) {
+        if (!didPop && _nav.canBack) _change(_nav.back);
+      },
+      child: Scaffold(
       appBar: AppBar(
         backgroundColor: p.canvas, foregroundColor: p.text, surfaceTintColor: Colors.transparent,
         toolbarHeight: math.max(64.0, scaler.scale(20) * 2 + 16),
+        leading: _nav.canBack ? BackButton(onPressed: () => _change(_nav.back)) : null,
         title: const Text('Athletic Lab'),
         actions: [PopupMenuButton<ThemeMode>(
           tooltip: 'Pilih tema', initialValue: widget.themeMode,
@@ -47,15 +79,30 @@ class _AppShellState extends State<AppShell> {
             PopupMenuItem(value: ThemeMode.dark, child: Text('Tema gelap')),
             PopupMenuItem(value: ThemeMode.light, child: Text('Tema terang')),
           ], icon: const Icon(Icons.contrast),
+        ), if (_nav.ready) PopupMenuButton<PreviewRoot>(
+          tooltip: 'Skenario reviewer',
+          onSelected: _root,
+          itemBuilder: (context) => const [
+            PopupMenuItem(value: PreviewRoot.boot, child: Text('Awal simulasi')),
+            PopupMenuItem(value: PreviewRoot.locked, child: Text('Simulasi terkunci')),
+            PopupMenuItem(value: PreviewRoot.recovery, child: Text('Simulasi pemulihan')),
+            PopupMenuItem(value: PreviewRoot.maintenance, child: Text('Simulasi maintenance')),
+          ],
         )],
       ),
       body: SafeArea(bottom: false, child: Column(children: [
         Container(width: double.infinity, color: p.raised,
           padding: const EdgeInsets.all(AppTokens.spaceSm),
-          child: Text('DEV01 · NONPRODUCTION · DATA SINTETIS', style: AppTokens.caption.copyWith(color: p.warning))),
-        Expanded(child: KeyedSubtree(key: ValueKey(_selected), child: page)),
+          child: Text('DEV03 · NONPRODUCTION · DATA SINTETIS', style: AppTokens.caption.copyWith(color: p.warning))),
+        if (_nav.ready && _nav.session == PreviewSession.active)
+          Padding(padding: const EdgeInsets.symmetric(horizontal: AppTokens.spaceSm),
+            child: LabSafetyStop(label: 'Stop sesi contoh', onStop: () => _change(_nav.pause))),
+        if (_nav.ready && _nav.session == PreviewSession.paused && current != 'train')
+          TextButton(onPressed: () => _select(AppSection.workout), child: const Text('Tinjau sesi terjeda')),
+        Expanded(child: PageStorage(bucket: _bucket, child: KeyedSubtree(
+          key: PageStorageKey<String>('${_nav.branch.name}/$current'), child: page))),
       ])),
-      bottomNavigationBar: scaler.scale(12) > 18
+      bottomNavigationBar: !_nav.ready ? null : scaler.scale(12) > 18
         ? SafeArea(child: ColoredBox(color: p.surface,
             child: Wrap(alignment: WrapAlignment.center, children: [
               for (var i = 0; i < labels.length; i++)
@@ -72,6 +119,7 @@ class _AppShellState extends State<AppShell> {
             destinations: [
               for (var i = 0; i < labels.length; i++) NavigationDestination(icon: Icon(icons[i]), label: labels[i]),
             ]),
+      ),
     );
   }
 }
