@@ -16,7 +16,7 @@ class ActiveSample extends StatelessWidget {
         options: {for (final t in workout.targets) t.id: sampleSlotLabel(t)}, onSelected: onSelect),
       LabExerciseFocus(name: sampleExerciseName(workout.target.exerciseId),
         mode: workout.target.mode.name, target: workout.target.label,
-        previous: workout.target.id == 'sample-1' ? '5 kg × 12 (fixture)' : null),
+        previous: null),
       for (final t in workout.targets)
         Text('${sampleSlotLabel(t)}: ${workout.actuals[t.id]?.outcome.name ?? 'pending'}${workout.hasDraftFor(t.id) ? ' · Draft belum dicatat' : ''}'),
     ],
@@ -99,7 +99,7 @@ class _SampleSetEditorState extends State<SampleSetEditor> {
                     final c = _controllers[field]!;
                     c.text = widget.workout.draft[field] ?? '';
                   }
-                  setState(() => _message = null);
+                  setState(() => _message = widget.workout.draft[field] == value ? null : 'Input tidak diterima pada konteks atau batas representasi ini.');
                 }),
         ], action: LabAction(label: 'Catat observasi contoh', onPressed: _record)),
         LabAction(label: 'Buang draft contoh', primary: false, onPressed: () {

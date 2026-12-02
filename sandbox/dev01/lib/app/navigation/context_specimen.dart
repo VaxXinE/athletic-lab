@@ -151,7 +151,10 @@ class ContextSpecimen extends StatelessWidget {
       ...content,
       if (item.links.isNotEmpty) const SizedBox(height: AppTokens.spaceSm),
       for (final id in item.links)
-        action('Buka ${labContexts[id]!.label}', () => nav.open(id)),
+        LabAction(label: 'Buka ${labContexts[id]!.label}', primary:false,
+          onPressed: nav.canOpen(id) ? () => change(() => nav.open(id)) : null,
+          state: nav.canOpen(id) ? LabActionState.ready : LabActionState.unavailable,
+          reason: nav.canOpen(id) ? null : 'Konteks belum mengizinkan navigasi.'),
     ]);
   }
 }

@@ -56,7 +56,9 @@ class _AppShellState extends State<AppShell> with WidgetsBindingObserver {
       for (final id in labContexts[current]!.links)
         if (id != 'summary' || _nav.finished)
         LabAction(label: 'Buka ${labContexts[id]!.label}', primary: false,
-          onPressed: () => _change(() => _nav.open(id))),
+          onPressed: _nav.canOpen(id) ? () => _change(() => _nav.open(id)) : null,
+          state: _nav.canOpen(id) ? LabActionState.ready : LabActionState.unavailable,
+          reason: _nav.canOpen(id) ? null : 'Konteks belum mengizinkan navigasi.'),
     ];
     final Widget page = switch (current) {
       'home' => HomePreview(onViewWorkout: () => _select(AppSection.workout), extra: links),
@@ -98,7 +100,7 @@ class _AppShellState extends State<AppShell> with WidgetsBindingObserver {
         backgroundColor: p.canvas, foregroundColor: p.text, surfaceTintColor: Colors.transparent,
         toolbarHeight: math.max(64.0, scaler.scale(20) * 2 + 16),
         leading: _nav.canBack ? BackButton(onPressed: () => _change(_nav.back)) : null,
-        title: const Text('Athletic Lab'),
+        title: const Text('Athletic Lab', maxLines: 2, overflow: TextOverflow.ellipsis),
         actions: [PopupMenuButton<ThemeMode>(
           tooltip: 'Pilih tema', initialValue: widget.themeMode,
           onSelected: widget.onThemeChanged,
@@ -130,7 +132,7 @@ class _AppShellState extends State<AppShell> with WidgetsBindingObserver {
         Expanded(child: PageStorage(bucket: _bucket, child: KeyedSubtree(
           key: PageStorageKey<String>('${_nav.branch.name}/$current'), child: page))),
       ])),
-      bottomNavigationBar: !_nav.ready ? null : scaler.scale(12) > 18
+      bottomNavigationBar: !_nav.ready || MediaQuery.viewInsetsOf(context).bottom > 0 ? null : scaler.scale(12) > 18
         ? SafeArea(child: ColoredBox(color: p.surface,
             child: Wrap(alignment: WrapAlignment.center, children: [
               for (var i = 0; i < labels.length; i++)

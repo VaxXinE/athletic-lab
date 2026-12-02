@@ -10,7 +10,7 @@ class ProgramPreview extends StatelessWidget {
     const PreviewNotice(title: 'Contoh jadwal', message: 'Tidak ada prescription, perubahan fase atau rencana tersimpan.'),
     const PreviewPanel(child: Text('${PreviewFixtures.week} · ${PreviewFixtures.phase}')),
     for (final name in PreviewFixtures.exercises) PreviewPanel(child: Text(name)),
-    const PreviewPanel(child: Text('Pustaka latihan dan voli belum aktif.')),
+    const PreviewPanel(child: Text('Pustaka kandidat dan voli tersedia sebagai fixture; profil gerakan belum direview.')),
     ...extra,
   ]);
 }

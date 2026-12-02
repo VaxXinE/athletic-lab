@@ -9,7 +9,7 @@ class ProfilePreview extends StatelessWidget {
   @override
   Widget build(BuildContext context) => PreviewPage(title: 'Profil — preview', children: [
     const PreviewNotice(title: 'Tidak ada profil pengguna', message: 'Jangan memasukkan data pribadi. Tema di menu atas hanya disimpan di memori.'),
-    const PreviewPanel(child: Text('Peralatan dan tujuan — belum aktif')),
+    const PreviewPanel(child: Text('Peralatan — fixture tersedia; tujuan dan prioritas belum diterapkan')),
     const PreviewPanel(child: Text('Cadangan, keamanan dan kelola data — belum aktif')),
     const PreviewNotice(title: 'Proteksi production belum tersedia', tone: NoticeTone.warning,
       message: 'Tidak ada autentikasi, enkripsi atau penyimpanan lokal pada scaffold ini.'),

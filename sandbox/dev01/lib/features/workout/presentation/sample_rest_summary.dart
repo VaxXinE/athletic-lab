@@ -38,10 +38,13 @@ class _RestDemoState extends State<RestDemo> {
           const LabStateSurface(state: LabState.timerUncertain)
         else
           Text(widget.rest.state == SampleRestState.skipped ? 'Demo istirahat dilewati' : 'Timer contoh belum dimulai'),
+        if (widget.rest.state == SampleRestState.uncertain)
+          const Text('Waktu sebelumnya tidak diketahui; mulai ulang membuat timer contoh baru, bukan melanjutkan waktu lama.'),
         if (widget.rest.state == SampleRestState.running)
           LabAction(label: 'Tinjau ulang timer contoh', onPressed: widget.onReview)
         else
-          LabAction(label: 'Mulai timer contoh 90 detik', onPressed: widget.onStart),
+          LabAction(label: widget.rest.state == SampleRestState.uncertain
+            ? 'Mulai ulang timer contoh 90 detik' : 'Mulai timer contoh 90 detik', onPressed: widget.onStart),
       ],
       if (remaining == 0) const Text('Waktu contoh mencapai nol. Tidak ada auto-start atau cue.'),
     ]);

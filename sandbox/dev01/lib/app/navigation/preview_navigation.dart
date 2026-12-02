@@ -287,7 +287,7 @@ class PreviewNavigation {
     }
   }
 
-  bool open(String id) {
+  bool canOpen(String id) {
     if (!ready) return false;
     final target = labContexts[id];
     if (target == null || !labContexts[current]!.links.contains(id)) return false;
@@ -295,6 +295,12 @@ class PreviewNavigation {
     if (target.scope == ContextScope.session && (_session != PreviewSession.active || _hold)) return false;
     // A scoped destination renders only a generic HOLD specimen. No proof or operation.
     if (id == 'summary' && !_finished) return false;
+    return true;
+  }
+
+  bool open(String id) {
+    if (!canOpen(id)) return false;
+    if (current == 'rest') rest.interrupt();
     if (id == 'guide') _guideIds.remove(_branch);
     if (id == 'history-detail') {
       _historySelections.remove(_branch);

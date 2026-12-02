@@ -74,7 +74,28 @@ class LabSelection<T extends Object> extends StatelessWidget {
     return Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
       Text(label, style: AppTokens.label),
       const SizedBox(height: AppTokens.spaceSm),
-      Wrap(spacing: AppTokens.spaceSm, runSpacing: AppTokens.spaceSm, children: [
+      if (MediaQuery.textScalerOf(context).scale(14) > 21)
+        Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+          for (final entry in options.entries)
+            Padding(padding: const EdgeInsets.only(bottom: AppTokens.spaceXs), child: Semantics(
+              selected: selected == entry.key,
+              child: OutlinedButton(
+                onPressed: () => onSelected(entry.key),
+                style: OutlinedButton.styleFrom(
+                  minimumSize: const Size(AppTokens.touchMin, AppTokens.touchMin),
+                  foregroundColor: selected == entry.key ? p.onAccent : p.text,
+                  backgroundColor: selected == entry.key ? p.accent : p.surface,
+                  side: BorderSide(color: p.border),
+                ),
+                child: Row(children: [
+                  ExcludeSemantics(child: Icon(selected == entry.key ? Icons.check_circle_outline : Icons.radio_button_unchecked)),
+                  const SizedBox(width: AppTokens.spaceSm),
+                  Expanded(child: Text(entry.value, softWrap: true)),
+                ]),
+              ),
+            )),
+        ])
+      else Wrap(spacing: AppTokens.spaceSm, runSpacing: AppTokens.spaceSm, children: [
         for (final entry in options.entries)
           Semantics(
             selected: selected == entry.key,

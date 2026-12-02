@@ -9,7 +9,7 @@ class ProgressPreview extends StatelessWidget {
   Widget build(BuildContext context) => PreviewPage(title: 'Progres — preview', children: [
     const PreviewNotice(title: 'Belum ada data aktual', message: 'Nilai berikut hanya contoh visual, bukan pengukuran atau personal record.'),
     const PreviewMetric(label: 'Contoh nilai repetisi', value: PreviewFixtures.sampleReps, unit: 'reps'),
-    const PreviewPanel(child: Text('Riwayat, koreksi, PR dan laporan sebanding belum aktif.')),
+    const PreviewPanel(child: Text('Riwayat, koreksi dan perbandingan slot tersedia dalam memori; PR dan laporan production masih HOLD.')),
     ...extra,
   ]);
 }
