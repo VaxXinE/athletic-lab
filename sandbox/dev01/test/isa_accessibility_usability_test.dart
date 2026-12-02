@@ -13,6 +13,15 @@ Future<void> tapLabel(WidgetTester tester,String label) async {
   await tester.pumpAndSettle();
 }
 void main(){
+  test('active guide binds exact selected candidate ID and no stale guide on other branch',(){
+    final n=PreviewNavigation()..openReadyFixture()..select(AppSection.workout)..startOrResume();
+    expect(n.selectTarget('sample-2'),isTrue);expect(n.open('guide'),isTrue);
+    expect(n.guideId,'floor-press');n.back();
+    expect(n.selectTarget('sample-3'),isTrue);n.open('guide');expect(n.guideId,'one-arm-row');
+    n.select(AppSection.program);n.open('catalog');n.open('guide');expect(n.guideId,isNull);
+    n.select(AppSection.workout);expect(n.guideId,'one-arm-row');
+    n.pause();expect(n.current,'train');expect(n.guideId,isNull);
+  });
   test('paused shortcut clears stale workout subroute without resuming or losing draft',(){
     final n=PreviewNavigation()..openReadyFixture()..select(AppSection.workout);
     expect(n.reviewPausedSession(),isFalse);

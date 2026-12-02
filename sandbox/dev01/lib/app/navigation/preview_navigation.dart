@@ -369,7 +369,12 @@ class PreviewNavigation {
   bool open(String id) {
     if (!canOpen(id)) return false;
     if (current == 'rest') rest.interrupt();
-    if (id == 'guide') _guideIds.remove(_branch);
+    if (id == 'guide') {
+      _guideIds.remove(_branch);
+      if (current == 'active' && catalogById(workout.target.exerciseId) != null) {
+        _guideIds[_branch] = workout.target.exerciseId;
+      }
+    }
     if (id == 'history-detail') {
       _historySelections.remove(_branch);
       if (history.sessions.isNotEmpty) _historySelections[_branch] = history.sessions.last.sequence;

@@ -92,6 +92,27 @@ void main(){
     }
     await tester.pumpWidget(const SizedBox.shrink());
   });
+  testWidgets('root branches render at the same six viewport/theme combinations as nested contexts',(tester)async{
+    addTearDown(tester.view.resetPhysicalSize);addTearDown(tester.view.resetDevicePixelRatio);
+    tester.view.devicePixelRatio=1;
+    for(final brightness in Brightness.values){
+      for(final spec in [(320.0,2.0),(390.0,1.0),(768.0,2.0)]){
+        tester.view.physicalSize=Size(spec.$1,844);
+        await tester.pumpWidget(MaterialApp(key:ValueKey('${brightness.name}-${spec.$1}'),
+          theme:AppTheme.build(brightness),
+          builder:(context,child)=>MediaQuery(data:MediaQuery.of(context).copyWith(textScaler:TextScaler.linear(spec.$2)),child:child!),
+          home:AppShell(themeMode:ThemeMode.system,onThemeChanged:(_){})));
+        final ready=find.text('Buka contoh siap');
+        await tester.ensureVisible(ready);await tester.tap(ready);await tester.pumpAndSettle();
+        for(final entry in const {'Program':'Program latihan','Latihan':'Latihan — preview','Progres':'Progres — preview','Profil':'Profil — preview','Beranda':'Hari ini'}.entries){
+          await tester.tap(find.text(entry.key));await tester.pumpAndSettle();
+          expect(find.text(entry.value),findsOneWidget);
+          expect(tester.takeException(),isNull,reason:'${entry.key} ${brightness.name} ${spec.$1}');
+        }
+      }
+    }
+    await tester.pumpWidget(const SizedBox.shrink());
+  });
   testWidgets('large text selection wraps long label and reports chosen value',(tester)async{
     addTearDown(tester.view.resetPhysicalSize);addTearDown(tester.view.resetDevicePixelRatio);
     tester.view.devicePixelRatio=1;tester.view.physicalSize=const Size(320,844);
