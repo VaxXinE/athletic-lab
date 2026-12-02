@@ -390,3 +390,7 @@ UX01–08 owner-approved provisional design; development planning delivered for 
 
 
 2026-12-02: [DEV06.0–06.1 approval and DEV06.2 readiness authorization](docs/planning/DEV06_2_OWNER_AUTHORIZATION.md); documentation only, provider admission HOLD.
+
+
+## DEV06.2 — Targeted provider readiness
+[Compatibility matrix](docs/planning/DEV06_2_PROVIDER_COMPATIBILITY_MATRIX.md) · [Port reconciliation](docs/planning/DEV06_2_PORT_CONTRACT_RECONCILIATION.md) · [Verification/blockers](docs/planning/DEV06_2_VERIFICATION_AND_BLOCKERS.md). Both providers HOLD; documentation only, no SDK or native evidence.

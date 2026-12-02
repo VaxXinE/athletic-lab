@@ -23,3 +23,5 @@ CVM01–26 unchanged. Drift+sqlite3 lead candidate; codegen dev-only with exact 
 ## Read-only references
 Pinned sources: https://github.com/simolus3/sqlite3.dart/blob/ba8a8f13cdd8eb1507df66ba0a23b9b4c9e3c48d/sqlite3/lib/src/hook/compile/description.dart ; https://github.com/sqlcipher/sqlcipher/blob/355d4db92d3404e71faa8088d071a71d767807f4/src/sqlcipher.c ; https://github.com/utelle/SQLite3MultipleCiphers/blob/1bc3b686f5306cd110d364b253a30c3b0bf80b32/src/cipher_chacha20.c ; https://github.com/utelle/SQLite3MultipleCiphers/blob/1bc3b686f5306cd110d364b253a30c3b0bf80b32/src/cipher_common.h .
 Vendor/API: https://www.zetetic.net/sqlcipher/sqlcipher-api/ ; https://utelle.github.io/SQLite3MultipleCiphers/docs/configuration/config_capi/ ; https://utelle.github.io/SQLite3MultipleCiphers/docs/features/feat_rekey/ ; https://www.sqlite.org/wal.html ; https://www.sqlite.org/tempfiles.html . Public documentation, not a binary audit. EB05–10/12 and TF02/03 remain open; no provider or dependency admission.
+
+2026-12-02: [DEV06.2 compatibility delta](../planning/DEV06_2_PROVIDER_COMPATIBILITY_MATRIX.md) reconciles DEV06.1 ports; no version change or admission.
