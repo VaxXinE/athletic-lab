@@ -97,3 +97,6 @@ Owner chose B — Controlled Parallel Feasibility on 2026-12-01. EA-CONTRACT app
 
 
 2026-12-02: Owner approved [risk-based minimal remediation](H0_RISK_BASED_MINIMAL_REMEDIATION.md), owner-operated firewall activation and read-only status verification only for host changes; containment desk review and EA-READ/EA-CONTRACT plus generic docs push. No new account, installation, other configuration, acquisition/resolver, harness, experiment, CI/build/signing/spend/freeze. No H1/H2 execution authority or gate waiver. UX04 paused.
+
+
+2026-12-02: Owner explicitly requests deferring H0–H2 and proceeding to UX04. Prior UX04 pause superseded for provisional low-fidelity desk wireframes and generic docs push only. H0 NOT ADMITTED; H1/H2 NOT AUTHORIZED/NOT RUN; no gate passes/waivers, no further host diagnostics/remediation, Figma/prototype, code, install, experiments, CI/build/signing/spend/freeze. [UX04 atlas](../ux/UX04_LOW_FIDELITY_WIREFRAMES.md). UX05 awaits separate authorization.

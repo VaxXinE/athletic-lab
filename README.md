@@ -278,3 +278,11 @@ Owner-approved provisional five-branch IA retained; UX03 desk deliverables compl
 
 
 - [H0 Docker containment candidate](docs/feasibility/H0_DOCKER_CONTAINMENT_ASSESSMENT.md) — desk assessment only; no host admission or experiment permission.
+
+
+## UX04 — Low-Fidelity Wireframing (provisional)
+- [Wireframe atlas](docs/ux/UX04_LOW_FIDELITY_WIREFRAMES.md)
+- [Six grayscale layout previews](docs/ux/UX04_LAYOUT_PREVIEWS.svg)
+- [State and review atlas](docs/ux/UX04_STATE_AND_REVIEW.md)
+- [Traceability](docs/ux/UX04_WIREFRAME_TRACEABILITY.md)
+Owner explicitly resumed UX04 and deferred H0–H2 without passing or waiving gates. Desk design delivered; UX05 awaits separate review/authorization. No implementation or freeze.

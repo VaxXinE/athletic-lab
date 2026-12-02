@@ -36,3 +36,6 @@ UX01 research/benchmarking: separately approved read-only public pattern review,
 
 
 2026-12-02: UX03 authorized and delivered after approved provisional UX02 IA; [UX03 journeys](../ux/UX03_USER_JOURNEYS_AND_TASK_FLOWS.md), [task trace](../ux/UX03_TASK_FLOW_TRACEABILITY.md), [state/accessibility](../ux/UX03_STATE_ACCESSIBILITY_AND_ACCEPTANCE.md). No wireframe/visual design/prototype/implementation, UX04–08 not started. Actual gates remain pending.
+
+
+2026-12-02: Owner elected H0–H2 deferral and authorized UX04 provisional low-fidelity desk design only; prior pause superseded. [Wireframe atlas](../ux/UX04_LOW_FIDELITY_WIREFRAMES.md), [state review](../ux/UX04_STATE_AND_REVIEW.md), [trace](../ux/UX04_WIREFRAME_TRACEABILITY.md). No host admission, technical freeze, implementation or independent review claim. UX05 requires separate authorization.
