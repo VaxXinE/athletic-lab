@@ -2,7 +2,7 @@
 
 Personal Adaptive Fitness & Volleyball Training — Android and iOS.
 
-Status: Controlled Parallel Feasibility — EG01/EG02 partial; EA-READ and EA-CONTRACT approved; no executable authority; Master PRD v0.8 final Discovery baseline, DC-001–008 approved. Documentation only; no app implementation, build, or test execution yet.
+Status: Controlled Parallel Feasibility — EG01/EG02 partial; EA-READ and EA-CONTRACT approved; Master PRD v0.8 final Discovery baseline, DC-001–008 approved. Isolated synthetic [DEV01 Flutter sandbox](sandbox/dev01/README.md) is authorized outside production entry. On 2026-12-02, its offline dependency resolution, Flutter analysis, and six sandbox tests passed locally. No production implementation, build, device verification, or product acceptance tests yet.
 
 Athletic Lab is a local-only workout system with offline exercise guidance, equipment-aware logging and adaptive recommendations under user control. No server, online account, telemetry, advertising, cloud AI or automatic cloud sync.
 
@@ -351,4 +351,4 @@ UX01–08 owner-approved provisional design; development planning delivered for 
 
 
 ## DEV01 — Nonproduction Flutter foundation
-[Source scaffold and local trial](sandbox/dev01/README.md) · [Delivery and verification](docs/planning/DEV01_DELIVERY_AND_VERIFICATION.md). Five synthetic previews and Graphite & Volt foundation delivered; Flutter tests NOT RUN (SDK unavailable). Original production gates retained.
+[Source scaffold and local trial](sandbox/dev01/README.md) · [Delivery and verification](docs/planning/DEV01_DELIVERY_AND_VERIFICATION.md). Five synthetic previews and Graphite & Volt foundation delivered; Flutter analysis passed and all six sandbox tests passed locally on 2026-12-02. Original production gates retained.
