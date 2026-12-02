@@ -1,5 +1,6 @@
 import '../app_section.dart';
 import 'context_registry.dart';
+import '../../features/catalog/domain/sample_catalog.dart';
 
 enum PreviewRoot { boot, locked, recovery, maintenance, onboarding, ready }
 enum PreviewSession { idle, active, paused }
@@ -19,6 +20,8 @@ class PreviewNavigation {
   bool _help = false;
   int _step = 0;
   bool _finished = false;
+  final _guideIds = <AppSection, String>{};
+  String? get guideId => current == 'guide' ? _guideIds[_branch] : null;
   final _stacks = <AppSection, List<String>>{
     for (final entry in roots.entries) entry.key: [entry.value],
   };
@@ -45,6 +48,7 @@ class PreviewNavigation {
 
   void _clearStacks() {
     _branch = AppSection.home;
+    _guideIds.clear();
     for (final entry in roots.entries) {
       _stacks[entry.key] = [entry.value];
     }
@@ -119,7 +123,14 @@ class PreviewNavigation {
     if (target.scope == ContextScope.session && (_session != PreviewSession.active || _hold)) return false;
     // A scoped destination renders only a generic HOLD specimen. No proof or operation.
     if (id == 'summary' && !_finished) return false;
+    if (id == 'guide') _guideId = null;
     _stacks[_branch]!.add(id);
+    return true;
+  }
+
+  bool openCatalogGuide(String id) {
+    if (current != 'catalog' || catalogById(id) == null || !open('guide')) return false;
+    _guideIds[_branch] = id;
     return true;
   }
 

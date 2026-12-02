@@ -1,0 +1,97 @@
+/// Candidate metadata copied from EXERCISE_CATALOG.md; no reviewed exercise advice.
+class CatalogEntry {
+  const CatalogEntry(this.id, this.name, this.gear, this.skill, this.group);
+  final String id, name, gear, skill, group;
+}
+const sampleCatalog = <CatalogEntry>[
+  CatalogEntry("floor-press", "DB Floor Press", "DB pair", "B", "Upper push"),
+  CatalogEntry("paused-floor", "Paused DB Floor Press", "DB pair", "I", "Upper push"),
+  CatalogEntry("wall-push", "Wall Push-Up", "BW, wall", "B", "Upper push"),
+  CatalogEntry("incline-push", "Incline Push-Up", "BW, stable support", "B", "Upper push"),
+  CatalogEntry("knee-board", "Knee Push-Up Board", "board, BW", "B", "Upper push"),
+  CatalogEntry("board-push", "Standard Push-Up Board", "board, BW", "B", "Upper push"),
+  CatalogEntry("paused-board", "Paused Push-Up Board", "board, BW", "I", "Upper push"),
+  CatalogEntry("tempo-board", "Tempo Push-Up Board", "board, BW", "I", "Upper push"),
+  CatalogEntry("close-board", "Close-Grip Push-Up Board", "board, BW", "I", "Upper push"),
+  CatalogEntry("wide-board", "Moderately Wide Push-Up Board", "board, BW", "I", "Upper push"),
+  CatalogEntry("shoulder-press", "Standing DB Shoulder Press", "DB pair", "B", "Upper push"),
+  CatalogEntry("one-arm-row", "Supported One-Arm DB Row", "DB, own thigh support", "B", "Upper pull and arms"),
+  CatalogEntry("bent-row", "Two-DB Bent-Over Row", "DB pair", "B", "Upper pull and arms"),
+  CatalogEntry("pullover", "DB Floor Pullover", "DB single", "I", "Upper pull and arms"),
+  CatalogEntry("lateral-raise", "DB Lateral Raise", "DB pair", "B", "Upper pull and arms"),
+  CatalogEntry("reverse-fly", "DB Reverse Fly", "DB pair", "B", "Upper pull and arms"),
+  CatalogEntry("shrug", "DB Shrug", "DB pair", "B", "Upper pull and arms"),
+  CatalogEntry("curl", "DB Biceps Curl", "DB pair", "B", "Upper pull and arms"),
+  CatalogEntry("hammer-curl", "DB Hammer Curl", "DB pair", "B", "Upper pull and arms"),
+  CatalogEntry("triceps-extension", "Lying DB Triceps Extension", "DB pair", "B", "Upper pull and arms"),
+  CatalogEntry("wrist-curl", "DB Wrist Curl", "DB single", "B", "Upper pull and arms"),
+  CatalogEntry("reverse-wrist", "Reverse DB Wrist Curl", "DB single", "B", "Upper pull and arms"),
+  CatalogEntry("bw-squat", "Bodyweight Squat", "BW", "B", "Lower body"),
+  CatalogEntry("goblet-squat", "Goblet Squat", "DB or KB single", "B", "Lower body"),
+  CatalogEntry("double-squat", "Double DB Front Squat", "DB pair", "I", "Lower body"),
+  CatalogEntry("sumo-squat", "Goblet Sumo Squat", "DB or KB single", "B", "Lower body"),
+  CatalogEntry("split-squat", "Stationary Split Squat", "BW or DB pair", "B", "Lower body"),
+  CatalogEntry("reverse-lunge", "Reverse Lunge", "BW or DB pair", "B", "Lower body"),
+  CatalogEntry("lateral-lunge", "Lateral Lunge", "BW or DB shared", "B", "Lower body"),
+  CatalogEntry("hinge-drill", "Bodyweight Hip Hinge", "BW", "B", "Lower body"),
+  CatalogEntry("rdl", "DB Romanian Deadlift", "DB pair", "B", "Lower body"),
+  CatalogEntry("single-rdl", "Supported Single-Leg RDL", "DB single, wall", "I", "Lower body"),
+  CatalogEntry("bridge", "Glute Bridge", "BW", "B", "Lower body"),
+  CatalogEntry("single-bridge", "Single-Leg Glute Bridge", "BW", "I", "Lower body"),
+  CatalogEntry("walkout", "Hamstring Walkout", "BW", "I", "Lower body"),
+  CatalogEntry("hip-abduction", "Side-Lying Hip Abduction", "BW", "B", "Lower body"),
+  CatalogEntry("hip-adduction", "Side-Lying Hip Adduction", "BW", "B", "Lower body"),
+  CatalogEntry("calf-raise", "Standing Calf Raise", "BW or DB pair", "B", "Lower body"),
+  CatalogEntry("bent-calf", "Bent-Knee Calf Raise", "BW, wall", "B", "Lower body"),
+  CatalogEntry("single-calf", "Supported Single-Leg Calf Raise", "BW or DB single, wall", "I", "Lower body"),
+  CatalogEntry("tibialis", "Wall Tibialis Raise", "BW, wall", "B", "Lower body"),
+  CatalogEntry("kb-deadlift", "Kettlebell Deadlift", "KB", "B", "Lower body"),
+  CatalogEntry("kb-swing", "Two-Hand Kettlebell Swing", "KB rated dynamic", "G", "Lower body"),
+  CatalogEntry("dead-bug", "Dead Bug", "BW", "B", "Core carry and conditioning"),
+  CatalogEntry("front-plank", "Forearm Plank", "BW", "B", "Core carry and conditioning"),
+  CatalogEntry("knee-side-plank", "Knee Side Plank", "BW", "B", "Core carry and conditioning"),
+  CatalogEntry("side-plank", "Side Plank", "BW", "I", "Core carry and conditioning"),
+  CatalogEntry("bird-dog", "Bird Dog", "BW", "B", "Core carry and conditioning"),
+  CatalogEntry("reverse-crunch", "Reverse Crunch", "BW", "B", "Core carry and conditioning"),
+  CatalogEntry("farmer-carry", "Farmer Carry", "DB pair", "B", "Core carry and conditioning"),
+  CatalogEntry("suitcase-carry", "Suitcase Carry", "DB or KB single", "B", "Core carry and conditioning"),
+  CatalogEntry("external-rotation", "Side-Lying External Rotation", "BW or light DB", "B", "Core carry and conditioning"),
+  CatalogEntry("wall-slide", "Wall Slide", "BW, wall", "B", "Core carry and conditioning"),
+  CatalogEntry("scap-push", "Scapular Push-Up", "BW, wall or floor", "B", "Core carry and conditioning"),
+  CatalogEntry("wall-sit", "Wall Sit", "BW, wall", "B", "Core carry and conditioning"),
+  CatalogEntry("single-balance", "Single-Leg Balance", "BW, wall nearby", "B", "Core carry and conditioning"),
+  CatalogEntry("short-foot", "Short Foot", "BW", "B", "Core carry and conditioning"),
+  CatalogEntry("march", "Marching in Place", "BW", "B", "Warm-up and mobility"),
+  CatalogEntry("walk", "Easy Walking", "BW", "B", "Warm-up and mobility"),
+  CatalogEntry("arm-circles", "Arm Circles", "BW", "B", "Warm-up and mobility"),
+  CatalogEntry("shoulder-rolls", "Shoulder Rolls", "BW", "B", "Warm-up and mobility"),
+  CatalogEntry("hip-circles", "Hip Circles", "BW", "B", "Warm-up and mobility"),
+  CatalogEntry("ankle-mobility", "Knee-to-Wall Ankle Mobility", "BW, wall", "B", "Warm-up and mobility"),
+  CatalogEntry("ankle-circles", "Ankle Circles", "BW", "B", "Warm-up and mobility"),
+  CatalogEntry("thoracic-rotation", "Standing Thoracic Rotation", "BW", "B", "Warm-up and mobility"),
+  CatalogEntry("dynamic-arm-swing", "Dynamic Arm Swing", "BW", "B", "Warm-up and mobility"),
+  CatalogEntry("chest-stretch", "Gentle Chest Stretch", "BW, wall", "B", "Warm-up and mobility"),
+  CatalogEntry("hip-flexor-stretch", "Half-Kneeling Hip Flexor Stretch", "BW, mat optional", "B", "Warm-up and mobility"),
+  CatalogEntry("calf-stretch", "Wall Calf Stretch", "BW, wall", "B", "Warm-up and mobility"),
+  CatalogEntry("cross-body-stretch", "Cross-Body Shoulder Stretch", "BW", "B", "Warm-up and mobility"),
+  CatalogEntry("breathing", "Relaxed Breathing", "BW", "B", "Warm-up and mobility"),
+  CatalogEntry("snap-down", "Snap Down", "BW", "G", "Volleyball and power"),
+  CatalogEntry("cmj", "Countermovement Jump", "BW", "G", "Volleyball and power"),
+  CatalogEntry("approach-footwork", "Volleyball Approach Footwork", "BW", "B", "Volleyball and power"),
+  CatalogEntry("approach-jump", "Volleyball Approach Jump", "BW", "G", "Volleyball and power"),
+  CatalogEntry("lateral-shuffle", "Lateral Shuffle", "BW", "B", "Volleyball and power"),
+  CatalogEntry("skater-bound", "Lateral Skater Bound", "BW", "G", "Volleyball and power"),
+  CatalogEntry("passing", "Volleyball Passing and Receive", "ball, court", "B", "Volleyball and power"),
+  CatalogEntry("spike-warmup", "Progressive Spike Warm-Up", "ball, court", "G", "Volleyball and power"),
+];
+List<CatalogEntry> searchCatalog(String query, {String? group}) {
+  final needle = query.trim().toLowerCase();
+  return sampleCatalog.where((e) => (group == null || e.group == group) &&
+      '${e.name} ${e.id} ${e.gear}'.toLowerCase().contains(needle)).toList(growable: false);
+}
+CatalogEntry? catalogById(String? id) {
+  for (final e in sampleCatalog) {
+    if (e.id == id) return e;
+  }
+  return null;
+}

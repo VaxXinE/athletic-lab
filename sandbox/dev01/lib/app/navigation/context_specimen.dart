@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import '../../core/design/lab_components.dart';
 import '../../core/design/app_tokens.dart';
 import 'context_registry.dart';
+import '../../features/catalog/presentation/catalog_preview.dart';
 import 'preview_navigation.dart';
 
 /// Context-specific synthetic display. No real data, input mutation or proof.
@@ -67,12 +68,8 @@ class ContextSpecimen extends StatelessWidget {
         LabExerciseFocus(name: 'Goblet Squat', mode: 'Shared implement', target: '8–12 reps (contoh)', previous: null),
         PreviewNotice(title: 'Target contoh', message: 'Bukan hasil evaluasi peralatan atau prescription.'),
       ],
-      'catalog' => const <Widget>[
-        PreviewPanel(child: Text('Goblet Squat · fixture nama; review konten belum diselesaikan.')),
-      ],
-      'guide' => const <Widget>[
-        PreviewNotice(title: 'Panduan belum diaktifkan', message: 'Exact variant, teknik dan hak konten memerlukan review.'),
-      ],
+      'catalog' => <Widget>[CatalogPreview(onGuide: (id) => change(() => nav.openCatalogGuide(id)))],
+      'guide' => <Widget>[CandidateGuide(id: nav.guideId)],
       'active' => const <Widget>[
         LabExerciseFocus(name: 'Goblet Squat', mode: 'Shared implement', target: '8–12 reps (contoh)', previous: '5 kg × 12 (contoh)'),
         LabSessionOverview(items: [
@@ -124,9 +121,7 @@ class ContextSpecimen extends StatelessWidget {
       'measurements' => const <Widget>[
         PreviewNotice(title: 'Pengukuran opsional', message: 'Tidak ada pengukuran atau tes maksimum yang dilakukan.'),
       ],
-      'equipment' => const <Widget>[
-        PreviewNotice(title: 'Peralatan belum diverifikasi', message: 'Inventaris dan rating tidak dianggap aman.'),
-      ],
+      'equipment' => const <Widget>[EquipmentPreview()],
       'preferences' => const <Widget>[
         PreviewPanel(child: Text('Tema dapat diubah dari top bar; preferensi hanya di memori.')),
       ],
