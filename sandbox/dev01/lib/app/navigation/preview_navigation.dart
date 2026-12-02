@@ -1,5 +1,7 @@
 import '../app_section.dart';
 import 'context_registry.dart';
+import '../../features/intelligence/domain/sample_review.dart';
+import '../../features/intelligence/domain/sample_assistant.dart';
 import '../../features/sport/domain/sample_sport.dart';
 import '../../features/readiness/domain/sample_readiness.dart';
 import '../../features/intelligence/domain/sample_evidence.dart';
@@ -29,6 +31,19 @@ class PreviewNavigation {
   bool _finished = false;
   final workout = SampleWorkout();
   final history = SampleHistory();
+  SampleReview? _review;
+  SampleReview? get review => ready && current == 'decision-review' ? _review : null;
+  ReviewStamp get reviewStamp => (history: history.revision, readiness: readiness.revision,
+    sport: sport.revision, run: _runSequence, session: _session.name);
+  bool captureReview(String slotId) {
+    if (!ready || current != 'decision-review' || !sampleTargets.any((t) => t.id == slotId)) return false;
+    _review = SampleReview(slotId: slotId, stamp: reviewStamp, assessment: assessSample(history, slotId));
+    return true;
+  }
+  bool respondReview(ReviewChoice choice) {
+    if (!ready || current != 'decision-review') return false;
+    return _review?.respond(reviewStamp, choice) ?? false;
+  }
   final _historySelections = <AppSection, int>{};
   int? get selectedHistory => ready ? _historySelections[_branch] : null;
   bool openHistoryDetail(int sequence) {
@@ -100,6 +115,7 @@ class PreviewNavigation {
     _branch = AppSection.home;
     _day = SampleDay.mon;
     _guideIds.clear();
+    _review = null;
     _historySelections.clear();
     for (final entry in roots.entries) {
       _stacks[entry.key] = [entry.value];

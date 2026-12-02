@@ -46,3 +46,7 @@ Default opens synthetic boot; choose Simulasi instalasi awal (three sequential s
 
 ## DEV04 synthetic training core
 Program and catalog expose exact candidate metadata, not prescriptions. Logger uses three independent sample slots (not full seed roster); integer grams/count input, partial completion/skip, explicit draft disposition, no durable save. Rest timer is an explicit 90-second demo, interrupted by navigation/pause/lifecycle, no cue or automatic restart. Summary in memory. To run every sandbox test on a freshly copied trial using existing cached SDK: `flutter analyze --no-pub` then `flutter test --no-pub` (remove any unrelated generated template test first; no tracked source removal). No SDK result for DEV04 yet. Use synthetic values only.
+
+
+## DEV05 synthetic intelligence
+Seven field-mode slots (not a complete reviewed roster). Finish explicit sessions, then Progres → Riwayat sesi / Rincian metrik & laporan; history exists only in memory. Corrections preserve original snapshot and effective revisions. Beranda → Tinjau rekomendasi provides descriptive HOLD assessment, capture review, acknowledge/decline/defer, stale invalidation; no approval of program changes. Readiness and volleyball scenarios are synthetic, not clearance. All data disappears on destructive reviewer reset/restart; no real data. Run all tests in a fresh temporary trial using existing offline SDK as in DEV04. No SDK results for DEV05.

@@ -5,7 +5,8 @@ import '../domain/sample_evidence.dart';
 import '../domain/sample_assistant.dart';
 
 class AssistantPreview extends StatefulWidget {
-  const AssistantPreview({super.key, required this.history});
+  const AssistantPreview({super.key, required this.history, required this.onReview});
+  final ValueChanged<String> onReview;
   final SampleHistory history;
   @override
   State<AssistantPreview> createState() => _AssistantPreviewState();
@@ -30,6 +31,7 @@ class _AssistantPreviewState extends State<AssistantPreview> {
       Text(result.latestPairSameFixtureLoad
         ? 'Dua sesi terakhir memiliki massa fixture sama; comparability production belum terbukti.'
         : 'Pasangan terakhir tidak tersedia atau tidak sama secara struktural.'),
+      LabAction(label: 'Ambil snapshot review contoh', primary: false, onPressed: () => widget.onReview(_slot)),
       LabSectionList(title: 'Mengapa HOLD', rows: [
         for (final reason in result.reasons) Text(reason),
       ]),

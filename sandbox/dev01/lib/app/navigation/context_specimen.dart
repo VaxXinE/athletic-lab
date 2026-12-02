@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import '../../core/design/lab_components.dart';
 import '../../core/design/app_tokens.dart';
 import 'context_registry.dart';
+import '../../features/intelligence/presentation/review_preview.dart';
 import '../../features/intelligence/presentation/history_preview.dart';
 import '../../features/sport/presentation/sport_preview.dart';
 import '../../features/readiness/presentation/readiness_preview.dart';
@@ -99,7 +100,11 @@ class ContextSpecimen extends StatelessWidget {
         const Text('Tidak menghasilkan workout aktual atau catatan tersimpan.'),
       ],
       'summary' => <Widget>[SampleSummary(workout: nav.workout)],
-      'decision-review' => <Widget>[AssistantPreview(history: nav.history)],
+      'decision-review' => <Widget>[
+        AssistantPreview(history: nav.history, onReview: (slot) => change(() => nav.captureReview(slot))),
+        ReviewPreview(review: nav.review, stamp: nav.reviewStamp,
+          onChoice: (choice) => change(() => nav.respondReview(choice))),
+      ],
       'metric-detail' => <Widget>[SampleMetricsPreview(history: nav.history)],
       'history' => <Widget>[HistoryPreview(history: nav.history, onOpen: (id) => change(() => nav.openHistoryDetail(id)))],
       'history-detail' => <Widget>[HistoryDetails(history: nav.history, sequence: nav.selectedHistory)],
