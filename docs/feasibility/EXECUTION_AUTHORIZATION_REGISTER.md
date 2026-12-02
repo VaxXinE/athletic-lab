@@ -172,3 +172,6 @@ Owner chose B — Controlled Parallel Feasibility on 2026-12-01. EA-CONTRACT app
 
 
 2026-12-02: [DEV06.0–06.1 delivery](../planning/DEV06_1_STORAGE_PORTS_AND_DELIVERY.md) limited to source reconciliation and synthetic ports/test double. No production admission, provider/native implementation, SDK evidence or gate closure; DEV06.2+ not authorized.
+
+
+2026-12-02: [DEV06.2 readiness authorization](../planning/DEV06_2_OWNER_AUTHORIZATION.md), read-only evidence reconciliation and documentation; no execution, acquisition, host diagnostics or admission.
